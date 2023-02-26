@@ -11,7 +11,7 @@ Garlic crops are planted in farmland and used to grow garlic.
 Novice-level farmer villagers have a chance to buy one emerald for 4 garlic.
 
 ### Natural generation
-
+Occassionally, savanna-type biomes can have small patches of wild garlic. Wild garlic only drops 1-2 garlic items, and does not spread or grow further.
 
 ### Farming
 The looting is calculated by a binomial distribution: 2 drops are fixed, then a drop is attempted three times with a success rate of around 57% to yield the extra 0–3 drops. Each level of the Fortune enchantment increases the number of attempts by one.
