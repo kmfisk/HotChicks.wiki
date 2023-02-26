@@ -14,14 +14,14 @@ The looting is calculated by a binomial distribution: 2 drops are fixed, then a 
 
 
 ### Mob loot
-Zombies have a 2.5% (1⁄40) chance of dropping cabbage when killed by a player or tamed wolf. This is increased by 1% (1⁄100) per level of looting. This gives cabbage the following chances of dropping:
-* 1⁄120 (about 0.83%)
-* 7⁄600 (about 1.17%) with Looting I
-* 9⁄600 (about 1.50%) with Looting II
-* 11⁄600 (about 1.83%) with Looting III
+Zombies have a 1.25% (1⁄80) chance of dropping cabbage when killed by a player. This is increased by 1% (1⁄100) per level of looting. This gives cabbage the following chances of dropping:
+* 1⁄80 (about 1.25%)
+* 9⁄400 (about 2.25%) with Looting I
+* 13/400 (about 3.25%) with Looting II
+* 17/400 (about 4.25%) with Looting III
 
 ## Usage
-To eat cabbage, press and hold use while the cabbage is selected in the hotbar. Eating cabbage restores 3 hunger and 3.6 hunger saturation.
+To eat cabbage, press and hold use while the cabbage is selected in the hotbar. Eating cabbage restores 3 hunger and 3.2 hunger saturation.
 
 ### Farming
 Cabbage can be farmed and harvested on farmland. Planted cabbage take 8 stages to grow, and go through 4 visually distinct stages. Mature cabbage crops drop 2 to 5 cabbage (over 3 per crop harvested on average). Using a tool enchanted with Fortune increases the maximum number of cabbage dropped by 1 per level. Planted cabbage require a light level of 9 or greater to continue growing. If the light level is 7 or below, the crops instantly un-plant themselves ("pop off"). It is not possible to plant cabbage if the light level is too low.
