@@ -17,13 +17,6 @@ Cabbage does not generate in the world naturally.
 ### Farming
 The looting is calculated by a binomial distribution: 2 drops are fixed, then a drop is attempted three times with a success rate of around 57% to yield the extra 0–3 drops. Each level of the Fortune enchantment increases the number of attempts by one.
 
-### Mob loot
-Zombies have a 1.25% (1⁄80) chance of dropping cabbage when killed by a player. This is increased by 1% (1⁄100) per level of looting. This gives cabbage the following chances of dropping:
-* 1⁄80 (about 1.25%)
-* 9⁄400 (about 2.25%) with Looting I
-* 13/400 (about 3.25%) with Looting II
-* 17/400 (about 4.25%) with Looting III
-
 ## Usage
 To eat cabbage, press and hold use while the cabbage is selected in the hotbar. Eating cabbage restores 3 hunger and 3.2 hunger saturation.
 
