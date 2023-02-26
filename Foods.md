@@ -1,3 +1,37 @@
+Cabbage
+Garlic
+Kale
+Lettuce
+Oats
+Corn
+Millet
+Rice
+Cucumber
+Grapes
+Kiwi
+Peas
+Tomatoes
+Banana
+Blueberry
+Cotton
+Okra
+Peppers
+Strawberry
+
+Peach
+Mango
+Pomegranate
+Fig
+Citron
+Pomelo
+Mandarin
+Papeda
+Orange
+Lemon
+Grapefruit
+Lime
+Yuzu
+
 #### [[Citrus cooler]]
 (gives health + cure status, yields 2): Any 3 citrus fruits, sugar, ice
 
