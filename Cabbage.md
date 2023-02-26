@@ -1,3 +1,7 @@
+| **Cabbage** |
+| --- |
+| <\img src="" height="200px"> |
+
 Cabbage is a food item obtained from cabbage crops that can be used to plant them, eaten or used as a crafting ingredient.
 
 Cabbage crops are planted in farmland and used to grow cabbage.
