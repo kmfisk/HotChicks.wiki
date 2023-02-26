@@ -41,7 +41,11 @@ Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 22 cabbage for
 ### Crafting ingredient
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Foods]] | [[Items]] + **Cabbage** | ![]() |
+| [[Cabbage rolls]] | Raw Pork + [[Rice]] + Mushroom + Carrot + **Cabbage** | ![]() |
+| [[Kimchi]] | **Cabbage** + [[Peppers]] + [[Garlic]] | ![]() |
+| [[Pork cutlet]] | Raw Pork + Wheat + Egg + [[Rice]] + **Cabbage** | ![]() |
+| [[Chinese chicken salad]] | Bowl + Chicken + **Cabbage** + Carrot + [[Mandarin]] | ![]() |
+| [[Power salad]] | Bowl + [[Lettuce]] + [[Kale]] + **Cabbage** + [[Peppers]] + Egg | ![]() |
 
 ### Composting
-Placing a cabbage into a composter has a 65% chance of raising the compost level by 1.
+Placing a cabbage into a composter has a 65% chance of raising the compost level by 1. (???)
