@@ -1,6 +1,6 @@
-| **Cabbage** | Description |
-| --- | --- |
-| <\img src="" height="200px"> | Rarity: Uncommon<br>Renewable: Yes<br>Stackable: Yes (64)<br>Restores: 3 |
+| **Cabbage** |
+| --- |
+| <\img src="" height="200px"> |
 
 Cabbage is a food item obtained from cabbage crops that can be used to plant them, eaten or used as a crafting ingredient.
 
