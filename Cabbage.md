@@ -14,7 +14,7 @@ Novice-level farmer villagers have a chance to buy one emerald for 4 cabbage.
 ### Natural generation
 Cabbage does not generate in the world naturally.
 
-### Farming
+### Harvesting
 The looting is calculated by a binomial distribution: 2 drops are fixed, then a drop is attempted three times with a success rate of around 57% to yield the extra 0–3 drops. Each level of the Fortune enchantment increases the number of attempts by one.
 
 ## Usage
