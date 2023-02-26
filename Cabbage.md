@@ -39,6 +39,9 @@ Villagers can pick up cabbage items to become willing, which allow them to breed
 Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 22 cabbage for an emerald. (???)
 
 ### Crafting ingredient
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| [[Foods]] | [[Items]] + **Cabbage** | ![]() |
 
 ### Composting
 Placing a cabbage into a composter has a 65% chance of raising the compost level by 1.
