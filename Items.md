@@ -4,7 +4,6 @@
 #### [[Livestock Crate]]
 #### [[Eggs]]
 #### [[Gelatin]]
-#### [[Butter]]
 #### [[Bottled milk]]
 #### [[Plant milk]]
 #### [[Cheese]]
