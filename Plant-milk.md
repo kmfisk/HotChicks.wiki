@@ -1,0 +1,1 @@
+* Surround water bucket with oats, peas or rice. Yields 4. You get your bucket back. Can be subbed for Bottled Milk in any recipe.
