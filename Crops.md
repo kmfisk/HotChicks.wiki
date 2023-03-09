@@ -58,9 +58,9 @@ Has 4 stages. Upon harvest, reverts back to stage 2. Produces 1 crop item at ful
 Vanilla sweet berries mechanics; reverts to an earlier stage after harvest instead of needing to regrow fully.
 
 #### [[Banana]]
-  * Grows wild in jungle biomes
-    * Biome dictionary type: jungle
-  * 2-block tall bush, craft 2 bananas into a bush block in order to plant.
+  * Bush block not yet in game, banana item unobtainable in survival.
+  * ~~Grows wild in jungle biomes *(Biome dictionary type: jungle)*~~
+  * ~~2-block tall bush, craft 2 bananas into a bush block in order to plant.~~
 #### [[Blueberry]]
   * Grows wild in extreme hills and taiga biomes at low light levels (under trees, etc)
     * Biome dictionary type: mountain, excluding hot; or coniferous, excluding snowy
