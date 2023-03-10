@@ -16,9 +16,13 @@ Chickens need to consume 1 food point every 12000 ticks (half of a minecraft day
 
 If not well-cared for, chickens will display black smoke particles. If neglected, hens will flee from the player, and roosters will charge at them. Roosters will also retaliate against the player if hit. If attacked by a chicken, players will take 2 points (1 heart) of damage.
 
-Chickens, including junglefowl, are bred with [[corn]].
+Chickens, including junglefowl, are bred with [[corn]]. Roosters have a breeding cooldown of 18000 ticks, while hens' breeding cooldown is affected by their [[growth rate stat|chicken#growth rate]]. 
+
+Chickens will lay eggs according to their [[egg speed|chicken#egg speed]] stat. If not bred, a chicken will generate an unviable egg in its "held" inventory and lay it. If bred, they will generate an egg with the stats of a chick. Hens do not need a rooster present, or need to be bred, to lay eggs, and can be kept in female-only flocks to avoid the safety risk and noise of handling roosters.
 
 To lay eggs, chickens need access to a [[nest]]. Chickens who don't have access to a nest block, or only have access to full nest blocks, will "hold" their egg in an inventory until one is available. If left in a nest, chicken eggs will hatch into baby chicks after 24000 ticks (one full minecraft day). If the player removes an egg to their inventory, the egg will become unviable, but stackable.
+
+Chickens make a variety of idle noises, including clucking, purring and squawking. Roosters, including rooster chicks, will occasionally crow.
 
 ## Stats
 
@@ -26,7 +30,25 @@ Chickens have a constant 8 points (4 hearts) base health. All of their other sta
 
 Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher yields on breeds that traditionally would not have them.
 
-****
+### 
+
+**Carcass quality** affects the grade of [[meat|livestock products#meat]] dropped by a chicken. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#meat]] item. Chickens with a higher carcass quality yield more meat.
+
+### 
+
+**Growth rate** affects how quickly a chicken grows up into an adult. It also affects the breeding cooldown time for mother animals. This is an important stat for efficient farming, especially of meat animals, because it means chickens can be harvested with a lower food input. This stat ranges from 0-4. 
+
+The breeding cooldown listed is only for hens. Roosters always have an 18000 tick cooldown.
+
+* Growth rate 0 chickens have a 60000 tick maturity time, and a 90000 tick breeding cooldown.
+* Growth rate 1 chickens have a 48000 tick maturity time, and a 72000 tick breeding cooldown.
+* Growth rate 2 chickens have a 32000 tick maturity time, and a 60000 tick breeding cooldown.
+* Growth rate 3 chickens have a 24000 tick maturity time, and a 48000 tick breeding cooldown.
+* Growth rate 4 chickens have a 12000 tick maturity time, and a 32000 tick breeding cooldown.
+
+### Egg speed
+
+**Egg speed** affects how often chickens lay eggs.
 
 ## Breeds
 As of the open beta, Hotchicks has 8 domestic chicken breeds. 
