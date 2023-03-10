@@ -28,7 +28,9 @@ Chickens make a variety of idle noises, including clucking, purring and squawkin
 
 Chickens have a constant 8 points (4 hearts) base health. All of their other stats depend on the breed, and the individual.
 
-Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher yields on breeds that traditionally would not have them.
+Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher stats on breeds that traditionally would not have them.
+
+When breeding, the parents' stats are averaged. There is a 20% chance that a stat will change in an offspring animal. 80% of this time, a stat will increase by 1, except tameness, which can increase by 1-10%. 20% of the time, a stat will decrease by 1, with tameness dropping by 1-5.  
 
 ### 
 
@@ -48,7 +50,25 @@ The breeding cooldown listed is only for hens. Roosters always have an 18000 tic
 
 ### Egg speed
 
-**Egg speed** affects how often chickens lay eggs.
+**Egg speed** affects how often chickens lay eggs. 
+
+Chickens will still lay eggs if they are not bred, but they will not be fertile. These eggs can be collected by the player, stacked for storage, and used in cooking [[food items]]. 
+
+If bred, the next egg a chicken lays will carry data to hatch a chick in a [[nest]]. 
+
+* Egg speed 0 chickens lay an egg every 30000 ticks.
+* Egg speed 1 chickens lay an egg every 24000 ticks.
+* Egg speed 2 chickens lay an egg every 18000 ticks.
+* Egg speed 3 chickens lay an egg every 12000 ticks.
+* Egg speed 4 chickens lay an egg every 6000 ticks.
+
+### Egg color
+
+**Egg color** is a purely aesthetic stat that affects the color of an [[egg|livestock products#egg]] laid by a hen.
+
+Egg color does not affect the usability or edibility of an egg. All colored eggs can be cooked in the same recipes. 
+
+There are five chicken egg colors available in Click For Hot Chicks. White, brown, blue, green and chocolate eggs are obtainable, with white and brown being the most common.
 
 ## Breeds
 As of the open beta, Hotchicks has 8 domestic chicken breeds. 
