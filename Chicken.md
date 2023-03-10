@@ -1,66 +1,26 @@
-Breed with corn, hen will lay an egg in an available nest; eggs will hatch in a full minecraft day by default (24,000 ticks); 85 tameness required for domestication.
+**Chickens** are a livestock mob added by Click For Hot Chicks.
 
-### Leghorn
-* plains biomes *(Biome dictionary type: plains, excluding hot, cold)*
-* Colors: white
-* White eggs
-* Carcass quality: 1
-* Growth rate: 2
-* Egg speed: 4
+Chickens are a potential source of [[chicken meat|livestock products#chicken]], [[eggs|livestock products#egg]], [[products|livestock drops#other]] and [[gelatin|livestock products#gelatin]].
 
-### Rhode island red
-* forest biomes *(Biome dictionary type: forest, excluding savanna, coniferous, jungle, wet)*
-* Colors: light red, red, deep red
-* Brown eggs
-* Carcass quality: 3
-* Growth rate: 2
-* Egg speed: 2
+## Spawning
 
-### Barred rock
-* dense forest biomes *(Biome dictionary type: forest and dense)*
-* Colors: black barred
-* White eggs
-* Carcass quality: 3
-* Growth rate: 3
-* Egg speed: 3
+Chickens' ancestor animal is the **junglefowl**. Junglefowl are small, timid pheasants with a dusty brown female and a rooster-like male. Junglefowl mobs have a moderate spawn rate of 16. They spawn in groups of 2-4 in jungles and special forest biomes, and have a gendered ratio of 1 male to every 3 females.
 
-### Orpington
-* desert biomes *(Biome dictionary type: hot and sandy)*
-* Colors: black, blue, buff, white
-* Brown eggs
-* Carcass quality: 3
-* Growth rate: 3
-* Egg speed: 1
+Junglefowl spawn with a random 0-2 in all stats, and lay white eggs. If a junglefowl chick is hatched with a tameness stat higher than 85, it will be born a [[domestic breed|chicken#breeds]].
 
-### Ameraucana
-* extreme hills biomes *(Biome dictionary type: mountain, excluding hot)*
-* Colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, white
-* Blue eggs
-* Carcass quality: 2
-* Growth rate: 1
-* Egg speed: 1
+Junglefowl can be lured with chicken feed items, and bred with [[corn]]. 
 
-### Olive egger
-(uses the same textures as ameraucana)
-* jungle biomes *(Biome dictionary type: jungle)*
-* Colors: black, blue, lavender, brown, wheaten, blue wheaten, buff, white
-* Green eggs
-* Carcass quality: 2
-* Growth rate: 1
-* Egg speed: 2
+## Care
 
-### Marans
-* swamp biomes *(Biome dictionary type: swamp)*
-* Colors: black copper, black birchen, cuckoo, golden cuckoo
-* Chocolate eggs
-* Carcass quality: 3
-* Growth rate: 1
-* Egg speed: 2
+Chickens need to consume 1 food point every 12000 ticks (half of a minecraft day), and 1 water point every 8000. They have a max hunger of 6 points (3 shanks). Chickens are able to eat all seeds, wheat, [[oats]], [[corn]] and [[peas]]. 
 
-### Silkie
-* snowy biomes *(Biome dictionary type: snowy)*
-* Colors: black, blue, partridge, buff, white
-* White eggs
-* Carcass quality: 3
-* Growth rate: 1
-* Egg speed: 1
+If not well-cared for, chickens will display black smoke particles. If neglected, hens will flee from the player, and roosters will charge at them. Roosters will also retaliate against the player if hit. If attacked by a chicken, players will take 2 points (1 heart) of damage.
+
+Chickens, including junglefowl, are bred with [[corn]].
+
+To lay eggs, chickens need access to a [[nest]]. 
+
+## Stats
+
+## Breeds
+As of the open beta, Hotchicks has 8 domestic chicken breeds. 
