@@ -8,7 +8,7 @@ Chickens' ancestor animal is the **junglefowl**. Junglefowl are small, timid phe
 
 Junglefowl spawn with a random 0-2 in all stats, and lay white eggs. If a junglefowl chick is hatched with a tameness stat higher than 85, it will be born a [[domestic breed|chicken#breeds]].
 
-Junglefowl can be lured with chicken feed items, and bred with [[corn]]. 
+Junglefowl can be lured with chicken feed items, and bred with [[corn]]. Unless lured or hit, both sexes of junglefowl flee from the player. 
 
 ## Care
 
@@ -18,9 +18,15 @@ If not well-cared for, chickens will display black smoke particles. If neglected
 
 Chickens, including junglefowl, are bred with [[corn]].
 
-To lay eggs, chickens need access to a [[nest]]. 
+To lay eggs, chickens need access to a [[nest]]. Chickens who don't have access to a nest block, or only have access to full nest blocks, will "hold" their egg in an inventory until one is available. If left in a nest, chicken eggs will hatch into baby chicks after 24000 ticks (one full minecraft day). If the player removes an egg to their inventory, the egg will become unviable, but stackable.
 
 ## Stats
+
+Chickens have a constant 8 points (4 hearts) base health. All of their other stats depend on the breed, and the individual.
+
+Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher yields on breeds that traditionally would not have them.
+
+****
 
 ## Breeds
 As of the open beta, Hotchicks has 8 domestic chicken breeds. 
