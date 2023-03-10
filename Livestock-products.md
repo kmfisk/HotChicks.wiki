@@ -2,4 +2,8 @@
 
 # Hides
 
+# Eggs
+
+# Milk
+
 # Other
