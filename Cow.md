@@ -1,81 +1,94 @@
-Breed with wheat, cow will immediately spawn a single baby; 75 tameness required for domestication.
+**Cows** are a livestock mob added by Click For Hot Chicks.
 
-### Holstein
-* plains biomes *(Biome dictionary type: plains, excluding hot, cold)*
-* Colors: skim, low-fat, whole, heavy
-* Carcass quality: 2
-* Hide quality: 2
-* Growth rate: 0
-* Milk yield: 4
+Chickens are a potential source of [[beef|livestock products#beef]], [[milk|livestock products#milk]], [[leather|livestock products#cowhide]] and [[gelatin|livestock products#gelatin]].
 
-### Jersey
-* forest biomes *(Biome dictionary type: forest, excluding savanna, coniferous, jungle, wet)*
-* Colors: tan
-* Carcass quality: 1
-* Hide quality: 3
-* Growth rate: 2
-* Milk yield: 3
+## Spawning
 
-### Guernsey
-* forest biomes *(Biome dictionary type: forest, excluding savanna, coniferous, jungle, wet)*
-* colors: tan, red
-* Carcass quality: 1
-* Hide quality: 2
-* Growth rate: 4
-* Milk yield: 3
+Cows' ancestor animal is the **aurochs**. Aurochs are large wild cattle, and are sexually dimorphic: males are much larger, with a black and tan coat, while females are smaller with a red and tan coat. Both sexes have horns. Aurochs have a moderate spawn rate of 16. They spawn in groups of 2-4 in flat biomes (biome dictionary: plains, excluding hot, cold; or savanna), and have a gendered ratio of 1 male to every 4 females.
 
-### Lakenvelder
-* extreme hills biomes *(Biome dictionary type: mountain, excluding hot)*
-* Colors: belted black, belted brown
-* Carcass quality: 1
-* Hide quality: 2
-* Growth rate: 3
-* Milk yield: 4
+Aurochs spawn with a random 0-2 in all stats. If a calf is born with a tameness stat higher than 75, it will be a [[domestic breed|cow#breeds]].
 
-### Brown swiss
-* taiga biomes *(Biome dictionary type: coniferous, excluding snowy)*
-* Colors: fawn
-* Carcass quality: 1
-* Hide quality: 3
-* Growth rate: 2
-* Milk yield: 4
+Aurochs can be lured with feed items, and bred with [[corn]]. 
 
-### Hereford
-* swamp biomes *(Biome dictionary type: swamp)*
-* Colors: skim, low-fat, whole, heavy
-* Carcass quality: 3
-* Hide quality: 3
-* Growth rate: 2
-* Milk yield: 0
+## Care
 
-### Angus
-* dense forest biomes *(Biome dictionary type: forest and dense)*
-* Colors: black, red
-* Carcass quality: 3
-* Hide quality: 4
-* Growth rate: 3
-* Milk yield: 1
+Cows need to consume 1 food point every 3000 ticks, and 1 water point every 8000. They have a max hunger of 16 points (8 shanks). Cattle are able to eat all seeds, wheat, [[oats]], [[corn]], [[lettuce]] and sapling roughage. 
 
-### Highland
-* ice plains biomes *(Biome dictionary type: snowy, excluding forest, mountain)*
-* Colors: white, Tan, red, black
-* Carcass quality: 3
-* Hide quality: 3
-* Growth rate: 0
-* Milk yield: 0
+If not well-cared for, cattle will display black smoke particles. If neglected, both sexes of cow will charge at the player. They will also retaliate if hit. If attacked by a cow, players will take x points (x heart) of damage.
 
-### Longhorn
-* savanna biomes *(Biome dictionary type: savanna)*
-* Colors: white, tan, red, gray, black
-* Carcass quality: 2
-* Hide quality: 4
-* Growth rate: 4
-* Milk yield: 1
+Cattle, including aurochs, are bred with wheat. Bulls have a breeding cooldown of 18000 ticks, while cows' breeding cooldown is affected by their [[growth rate stat|cow#growth rate]]. 
 
-### Brahma
-* desert biomes *(Biome dictionary type: hot and sandy)*
-* Colors: white, tan, gray, red, black
-* Carcass quality: 3
-* Hide quality: 1
-* Growth rate: 0
-* Milk yield: 2
+After being bred, cows can be [[milked|livestock products#milk]] for a certain number of buckets according to their [[milk yield|cow#milk yield]] stat. There is no timer on milking after a calf, and cows can be milked inevitably until they dry up. When a cow dries up, the player will need to breed them again to produce more. [[Milk|livestock products#milk]] is a valuable product used in [[food]] crafting.
+
+Cows make a variety of idle noises, including mooing, snorting and huffing.
+
+Cows can be color tagged with any dye, and will be given a colorful cow bell around their neck. A color tag can be removed with shears.
+
+## Breeding
+
+Cows, including aurochs, are bred with [[wheat]]. Bulls have a breeding cooldown of 18000 ticks, while cows' breeding cooldown is affected by their [[growth rate stat|cow#growth rate]]. Cows can only be bred when they are well-cared for, and when they are adults.
+
+When breeding, the parents' stats are averaged. There is a 20% chance that a stat will change in an offspring animal. 80% of this time, a stat will increase by 1, except tameness, which can increase by 1-10%. 20% of the time, a stat will decrease by 1, with tameness dropping by 1-5. 
+
+Cows will immediately spawn a single baby calf on being bred.
+
+Breeding cows is vital to producing [[milk|livestock products#milk]], as they can only be milked after calving.
+
+## Stats
+
+Cows have a constant 8 points (4 hearts) base health. All of their other stats depend on the breed, and the individual.
+
+Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher stats on breeds that traditionally would not have them. 
+
+### Carcass quality
+
+**Carcass quality** affects the grade of [[meat|livestock products#beef]] dropped by a cow. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#beef]] item. Cows with a higher carcass quality ultimately yield more meat.
+
+### Hide quality
+**Hide quality** affects the grade of [[cow hide|livestock products#cowhide]] dropped by a cow. This stat ranges from 0-4, and corresponds to each grade of [[cow hide|livestock products#cowhide]] item. Cows with a higher hide quality ultimately yield more leather.
+
+### Growth rate
+
+**Growth rate** affects how quickly a cow grows up into an adult. It also affects the breeding cooldown time for mother animals. This is an important stat for efficient farming, especially of meat animals, because it means cows can be harvested with a lower food input. This stat ranges from 0-4. 
+
+The breeding cooldown listed is only for cows. Bulls always have an 18000 tick cooldown.
+
+* Growth rate 0 cows have a 120000 tick maturity time, and a 90000 tick breeding cooldown.
+* Growth rate 1 cows have a 108000 tick maturity time, and a 72000 tick breeding cooldown.
+* Growth rate 2 cows have a 96000 tick maturity time, and a 60000 tick breeding cooldown.
+* Growth rate 3 cows have a 84000 tick maturity time, and a 48000 tick breeding cooldown.
+* Growth rate 4 cows have a 72000 tick maturity time, and a 32000 tick breeding cooldown.
+
+### Milk yield
+
+**Egg speed** affects how much milk a cow will yield after being bred and having a calf.
+
+After giving birth, a cow can be milked by the player with a bucket. Each milk yield has a set number of buckets before the cow "dries up" and must be bred again. 
+
+* Milk yield 0 cows do not yield any milk. 
+* Milk yield 1 cows yield 2 buckets of milk.
+* Milk yield 2 cows yield 4 buckets of milk.
+* Milk yield 3 cows yield 8 buckets of milk.
+* Milk yield 4 cows yield 16 buckets of milk.
+
+## Breeds
+As of the open beta, Hotchicks has 8 domestic chicken breeds. 
+
+The breed of a chicken is determined by biome. If a junglefowl chick is born with tameness 85 or above, it is much more likely to be born a certain breed if it is in a certain biome. A first-generation domestic chicken will be born with its breed's average stats.
+
+The color of a first-generation domestic chicken will be random. A cross-breed chicken has a 60% chance to be its mother's breed and color, and 40% to be its father's.
+
+### Ameraucana
+**Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
+
+Ameraucana chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Ameraucanas come in 9 colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, and white.
+
+With average carcass quality, a low growth rate and low egg speed, ameraucanas are primarily an egg-laying breed. Currently, ameraucanas are the only chicken breed in Click For Hot Chicks that lays blue [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
+
+The average stats of ameraucana chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: Blue
+* [[Carcass quality|chicken#carcass quality]]: 2
+* [[Growth rate|chicken#growth rate]]: 1
+* [[Egg speed|chicken#egg speed]]: 1
