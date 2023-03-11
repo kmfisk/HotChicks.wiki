@@ -1,6 +1,6 @@
 **Chickens** are a livestock mob added by Click For Hot Chicks.
 
-Chickens are a potential source of [[chicken meat|livestock products#chicken]], [[eggs|livestock products#egg]], [[feathers|livestock drops#other]] and [[gelatin|livestock products#gelatin]].
+Chickens are a potential source of [[chicken meat|livestock products#chicken]], [[eggs|livestock products#egg]], [[feathers|livestock products#other]] and [[gelatin|livestock products#gelatin]].
 
 ## Spawning
 
