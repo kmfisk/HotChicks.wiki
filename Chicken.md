@@ -86,13 +86,13 @@ The breed of a chicken is determined by biome. If a junglefowl chick is born wit
 The color of a first-generation domestic chicken will be random. A cross-breed chicken has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### Ameraucana
-**Ameraucana** are a cold-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
+**Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
 
 Ameraucana chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with an 80% chance to spawn from a junglefowl breeding. 
 
 Ameraucanas come in 9 colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, and white.
 
-With average carcass quality, a low growth rate and low egg speed, ameraucanas are primarily an egg-laying breed. Currently, ameraucanas are the only chicken breed in Click For Hot Chicks that lays blue [[eggs|livestock products#egg]]. They thrive in cold weather, and they receive stat debuffs and do not drop items when kept in too-hot climates.
+With average carcass quality, a low growth rate and low egg speed, ameraucanas are primarily an egg-laying breed. Currently, ameraucanas are the only chicken breed in Click For Hot Chicks that lays blue [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
 
 The average stats of ameraucana chickens (and the ones guaranteed for first-generation birds) are:
 * [[Egg color|chicken#egg color]]: Blue
@@ -131,12 +131,76 @@ The average stats of leghorn chickens (and the ones guaranteed for first-generat
 * [[Egg speed|chicken#egg speed]]: 4
 
 ### Marans
+**Marans** are a hot-weather chicken breed, named after the port city of Marans, France where they were developed. They come in two different pattern types: black and cuckoo. Marans also lay unique "chocolate" colored eggs.
+
+Marans are the most likely result in swamp (biome dictionary: swamp) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Marans come in four colors: black copper, black birchen, cuckoo and golden cuckoo.
+
+Marans are primarily an egg layer with higher-than-average carcass yield, and can be a good multi-purpose bird. While they have only a moderate egg speed, they are the only source of [[chocolate eggs|livestock products#egg]] and chocolate egg genetics in the mod.
+
+The average stats of marans chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: Chocolate
+* [[Carcass quality|chicken#carcass quality]]: 3
+* [[Growth rate|chicken#growth rate]]: 1
+* [[Egg speed|chicken#egg speed]]: 2
 
 ### Olive egger
+**Olive egger** is a term for a warm-weather mix between an [[ameraucana|chicken#ameraucana]] and any other breed or breeds. They generally are bred as a way to introduce interesting [[egg|livestock products#eggs]] into a small-scale flock, but also usually inherit some of the good-natured personality and unique looks of ameraucana parents.
+
+Olive egger chickens are the most likely result in jungle (biome dictionary: jungle) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Olive eggers share the same textures as ameraucana chickens, and come in 9 colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, and white.
+
+Functionally identical to ameraucanas, olive eggers are decent novelty egg layers with good temperature tolerance. Currently, olive egger are the only chicken breed in Click For Hot Chicks that lays green [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
+
+The average stats of olive egger chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: Blue
+* [[Carcass quality|chicken#carcass quality]]: 2
+* [[Growth rate|chicken#growth rate]]: 1
+* [[Egg speed|chicken#egg speed]]: 1
 
 ### Orpington
+**Orpingtons** are a warm-weather chicken breed originating in the South of England. Known for their large size, sweet personalities, and exceptionally fluffy shape, they are a popular pet for backyard farmers and easy dual-purpose bird.
+
+Orpington chickens are the most likely result in taiga (biome dictionary: x) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Orpingtons come in 4 colors: black, blue, buff and white.
+
+With a fantastic carcass quality and growth rate, the average orpington is the best choice for meat production. However, their egg speed is serviceable, and they can effectively serve a dual purpose, especially with crossbreeding. Orpingtons are a cold-weather breed, and see significant stat debuffs and a loss of drops if they get too hot.
+
+The average stats of orpington chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: Brown
+* [[Carcass quality|chicken#carcass quality]]: 3
+* [[Growth rate|chicken#growth rate]]: 3
+* [[Egg speed|chicken#egg speed]]: 1
 
 ### Rhode island red
+**Rhode island reds** are a warm-weather chicken breed originating the Northeastern united states. A good dual-purpose breed with a good temperament, adaptable nature and iconic look, they are a classic chicken breed for large farms and hobbyists alike.
+
+Rhode island chickens are the most likely result in forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Rhode island reds come in 3 colors: light red, red and deep red.
+
+Rhode island reds have solid average stats, and are a great dual-purpose chicken for [[eggs|livestock products#eggs]] and [[meat|livestock products#chicken]] alike. They have an average growth rate and egg rate with above-average carcass quality. Rhode islands are a warm-weather breed with good tolerance, but see a drop in productivity if they get too hot or cold.
+
+The average stats of rhode island chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: Brown
+* [[Carcass quality|chicken#carcass quality]]: 3
+* [[Growth rate|chicken#growth rate]]: 2
+* [[Egg speed|chicken#egg speed]]: 2
 
 ### Sikie
+**Silkie** chickens are a unique cold-weather chicken breed originating in China. Gentle, friendly and loving, silkies are a strange breed of chicken with fur-like feathers, black skin and bones, and often, extra toes. They are rarely kept as egg layers, occasionally kept for their unique meat, but most often as pets or as brooders.
 
+Silkies are the most likely result in snowy (biome dictionary: snowy) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Silkie chickens come in 3 colors: black, blue, partridge, buff and white.
+
+Silkies have poor stats other than an above-average [[meat|livestock products#chicken]] [[carcass quality|chicken#carcass quality]]. This is in reference to folkloric health benefits from their highly-pigmented meat and bones. They are not a serious production breed, and make better pets for a casual farmer whose needs are already met. Their middling stats are also dropped by temperature extremes: they are a cold-weather chicken and struggle in hot biomes.
+
+The average stats of silkie chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: White
+* [[Carcass quality|chicken#carcass quality]]: 3
+* [[Growth rate|chicken#growth rate]]: 1
+* [[Egg speed|chicken#egg speed]]: 1
