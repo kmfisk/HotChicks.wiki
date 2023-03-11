@@ -40,11 +40,11 @@ Chickens have a constant 8 points (4 hearts) base health. All of their other sta
 
 Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher stats on breeds that traditionally would not have them. 
 
-### 
+### Carcass quality
 
 **Carcass quality** affects the grade of [[meat|livestock products#meat]] dropped by a chicken. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#meat]] item. Chickens with a higher carcass quality yield more meat.
 
-### 
+### Growth rate
 
 **Growth rate** affects how quickly a chicken grows up into an adult. It also affects the breeding cooldown time for mother animals. This is an important stat for efficient farming, especially of meat animals, because it means chickens can be harvested with a lower food input. This stat ranges from 0-4. 
 
@@ -80,3 +80,63 @@ There are five chicken egg colors available in Click For Hot Chicks. White, brow
 
 ## Breeds
 As of the open beta, Hotchicks has 8 domestic chicken breeds. 
+
+The breed of a chicken is determined by biome. If a junglefowl chick is born with tameness 85 or above, it is much more likely to be born a certain breed if it is in a certain biome. A first-generation domestic chicken will be born with its breed's average stats.
+
+The color of a first-generation domestic chicken will be random. A cross-breed chicken has a 60% chance to be its mother's breed and color, and 40% to be its father's.
+
+### Ameraucana
+**Ameraucana** are a cold-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
+
+Ameraucana chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Ameraucanas come in 9 colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, and white.
+
+With average carcass quality, a low growth rate and low egg speed, ameraucanas are primarily an egg-laying breed. Currently, ameraucanas are the only chicken breed in Click For Hot Chicks that lays blue [[eggs|livestock products#egg]]. They thrive in cold weather, and they receive stat debuffs and do not drop items when kept in too-hot climates.
+
+The average stats of ameraucana chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: Blue
+* [[Carcass quality|chicken#carcass quality]]: 2
+* [[Growth rate|chicken#growth rate]]: 1
+* [[Egg speed|chicken#egg speed]]: 1
+
+### Barred rock
+**Barred rocks** are a cold-weather chicken breed, bred for the rough weather and extreme winters of the Northeast united states. Big, heavy-set and hardy, they are amicable but strong-spirited birds. They are notable for their "jail stripes," which they get their name from.
+
+Barred rock chickens are the most likely result in extreme hills (biome dictionary: forest, dense) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Barred rocks come in one black and white "barred" color.
+
+With solid all-around stats, barred rocks are a great all-purpose chicken that can be used for eggs and meat alike. They thrive in cold weather, and they receive stat debuffs and do not drop items when kept in too-hot climates.
+
+The average stats of barred rock chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: White
+* [[Carcass quality|chicken#carcass quality]]: 3
+* [[Growth rate|chicken#growth rate]]: 3
+* [[Egg speed|chicken#egg speed]]: 3
+
+### Leghorn
+**Leghorns** are a hot-weather chicken breed, named after Livorno, Italy were they were first exported. Leghorns are a small, sleek chicken breed which can be flighty and known for escaping enclosures. 
+
+Leghorns are the "default" white chicken, and are the most likely result in plains (biome dictionary: plains, excluding hot, cold) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+
+Barred rocks come in one white color.
+
+Leghorns are all-or-nothing egg layers, with poor stats otherwise. They grow slowly and have a poor carcass quality, and are the best choice only for players who need lots of eggs and fast. Leghorns are a hot-weather breed, and lay eggs slower and do not drop items if they are kept in a too-cold biome.
+
+The average stats of leghorn chickens (and the ones guaranteed for first-generation birds) are:
+* [[Egg color|chicken#egg color]]: White
+* [[Carcass quality|chicken#carcass quality]]: 1
+* [[Growth rate|chicken#growth rate]]: 1
+* [[Egg speed|chicken#egg speed]]: 4
+
+### Marans
+
+### Olive egger
+
+### Orpington
+
+### Rhode island red
+
+### Sikie
+
