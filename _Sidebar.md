@@ -1,11 +1,11 @@
+wip bear with me boys
+
 ### **[[Home]]**
 
 # **[[Livestock]]**
- - [[Spawns|Livestock#spawns]]
- - [[Stats|Livestock#stats]]
- - [[Care|Livestock#care]]
- - [[Drops|Livestock#drops]]
- - [[Breeding|Livestock#breeding]]
+ - [[Cows|cattle]]
+ - [[Chickens|chicken]]
+ - [[Rabbits|rabbit]]
 
 ### **[[Blocks]]**
  - [[Crops]]
