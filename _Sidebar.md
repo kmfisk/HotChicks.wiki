@@ -3,7 +3,7 @@ wip bear with me boys
 ### **[[Home]]**
 
 # **[[Livestock]]**
- - [[Cows|cattle]]
+ - [[Cows|cow]]
  - [[Chickens|chicken]]
  - [[Rabbits|rabbit]]
 
