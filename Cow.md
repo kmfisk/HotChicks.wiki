@@ -8,7 +8,7 @@ Cows' ancestor animal is the **aurochs**. Aurochs are large wild cattle, and are
 
 Aurochs spawn with a random 0-2 in all stats. If a calf is born with a tameness stat higher than 75, it will be a [[domestic breed|cow#breeds]].
 
-Aurochs can be lured with feed items, and bred with [[corn]]. 
+Aurochs can be lured with feed items, and bred with wheat. 
 
 ## Care
 
@@ -26,7 +26,7 @@ Cows can be color tagged with any dye, and will be given a colorful cow bell aro
 
 ## Breeding
 
-Cows, including aurochs, are bred with [[wheat]]. Bulls have a breeding cooldown of 18000 ticks, while cows' breeding cooldown is affected by their [[growth rate stat|cow#growth rate]]. Cows can only be bred when they are well-cared for, and when they are adults.
+Cows, including aurochs, are bred with wheat. Bulls have a breeding cooldown of 18000 ticks, while cows' breeding cooldown is affected by their [[growth rate stat|cow#growth rate]]. Cows can only be bred when they are well-cared for, and when they are adults.
 
 When breeding, the parents' stats are averaged. There is a 20% chance that a stat will change in an offspring animal. 80% of this time, a stat will increase by 1, except tameness, which can increase by 1-10%. 20% of the time, a stat will decrease by 1, with tameness dropping by 1-5. 
 
@@ -44,8 +44,12 @@ Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are 
 
 **Carcass quality** affects the grade of [[meat|livestock products#beef]] dropped by a cow. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#beef]] item. Cows with a higher carcass quality ultimately yield more meat.
 
+The highest-producing cattle yield x beef steak from a Prime carcass.
+
 ### Hide quality
 **Hide quality** affects the grade of [[cow hide|livestock products#cowhide]] dropped by a cow. This stat ranges from 0-4, and corresponds to each grade of [[cow hide|livestock products#cowhide]] item. Cows with a higher hide quality ultimately yield more leather.
+
+The highest-producing cattle yield x leather from a Prime cowhide.
 
 ### Growth rate
 
@@ -72,11 +76,11 @@ After giving birth, a cow can be milked by the player with a bucket. Each milk y
 * Milk yield 4 cows yield 16 buckets of milk.
 
 ## Breeds
-As of the open beta, Hotchicks has 8 domestic chicken breeds. 
+As of the open beta, Hotchicks has 10 domestic cattle breeds. 
 
-The breed of a chicken is determined by biome. If a junglefowl chick is born with tameness 85 or above, it is much more likely to be born a certain breed if it is in a certain biome. A first-generation domestic chicken will be born with its breed's average stats.
+The breed of a cow is determined by biome. If an aurochs calf is born with tameness 75 or above, it is much more likely to be born a certain breed if it is in a certain biome. A first-generation domestic cow will be born with its breed's average stats.
 
-The color of a first-generation domestic chicken will be random. A cross-breed chicken has a 60% chance to be its mother's breed and color, and 40% to be its father's.
+The color of a first-generation domestic cow will be random. A cross-breed cow has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### Ameraucana
 **Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
@@ -88,7 +92,7 @@ Ameraucanas come in 9 colors: black, blue, lavender, light brown, brown, wheaten
 With average carcass quality, a low growth rate and low egg speed, ameraucanas are primarily an egg-laying breed. Currently, ameraucanas are the only chicken breed in Click For Hot Chicks that lays blue [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
 
 The average stats of ameraucana chickens (and the ones guaranteed for first-generation birds) are:
-* [[Egg color|chicken#egg color]]: Blue
-* [[Carcass quality|chicken#carcass quality]]: 2
-* [[Growth rate|chicken#growth rate]]: 1
-* [[Egg speed|chicken#egg speed]]: 1
+* [[Carcass quality|cow#carcass quality]]: Blue
+* [[Hide quality|cow#hide quality]]: 2
+* [[Growth rate|cow#growth rate]]: 1
+* [[Milk yield|cow#milk yield]]: 1
