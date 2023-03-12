@@ -101,6 +101,10 @@ The average stats of ameraucana chickens (and the ones guaranteed for first-gene
 * [[Egg speed|chicken#egg speed]]: 1
 
 ### Barred rock
+![](https://i.imgur.com/KR5rWrZ.png)
+
+_(black and white barred rock rooster: credit SnazzyGator)_
+
 **Barred rocks** are a cold-weather chicken breed, bred for the rough weather and extreme winters of the Northeast united states. Big, heavy-set and hardy, they are amicable but strong-spirited birds. They are notable for their "jail stripes," which they get their name from.
 
 Barred rock chickens are the most likely result in extreme hills (biome dictionary: forest, dense) biomes, with an 80% chance to spawn from a junglefowl breeding. 
@@ -116,6 +120,10 @@ The average stats of barred rock chickens (and the ones guaranteed for first-gen
 * [[Egg speed|chicken#egg speed]]: 3
 
 ### Leghorn
+![](https://i.imgur.com/xpGomYk.png)
+
+_(white leghorn rooster: credit SnazzyGator)_
+
 **Leghorns** are a hot-weather chicken breed, named after Livorno, Italy were they were first exported. Leghorns are a small, sleek chicken breed which can be flighty and known for escaping enclosures. 
 
 Leghorns are the "default" white chicken, and are the most likely result in plains (biome dictionary: plains, excluding hot, cold) biomes, with an 80% chance to spawn from a junglefowl breeding. 
@@ -132,6 +140,7 @@ The average stats of leghorn chickens (and the ones guaranteed for first-generat
 
 ### Marans
 ![](https://i.imgur.com/6PWCRqH.png)
+
 _(golden cuckoo marans rooster: credit SnazzyGator)_
 
 **Marans** are a hot-weather chicken breed, named after the port city of Marans, France where they were developed. They come in two different pattern types: black and cuckoo. Marans also lay unique "chocolate" colored eggs.
@@ -150,7 +159,8 @@ The average stats of marans chickens (and the ones guaranteed for first-generati
 
 ### Olive egger
 ![](https://i.imgur.com/4WRole4.png)
-_(blue wheaten ameraucana rooster: credit SnazzyGator)_
+
+_(blue wheaten olive egger rooster: credit SnazzyGator)_
 
 **Olive egger** is a term for a warm-weather mix between an [[ameraucana|chicken#ameraucana]] and any other breed or breeds. They generally are bred as a way to introduce interesting [[egg|livestock products#eggs]] into a small-scale flock, but also usually inherit some of the good-natured personality and unique looks of ameraucana parents.
 
@@ -167,6 +177,10 @@ The average stats of olive egger chickens (and the ones guaranteed for first-gen
 * [[Egg speed|chicken#egg speed]]: 1
 
 ### Orpington
+![](https://i.imgur.com/K7i25ZK.png)
+
+_(buff orpington rooster: credit SnazzyGator)_
+
 **Orpingtons** are a warm-weather chicken breed originating in the South of England. Known for their large size, sweet personalities, and exceptionally fluffy shape, they are a popular pet for backyard farmers and easy dual-purpose bird.
 
 Orpington chickens are the most likely result in taiga (biome dictionary: x) biomes, with an 80% chance to spawn from a junglefowl breeding. 
@@ -183,6 +197,7 @@ The average stats of orpington chickens (and the ones guaranteed for first-gener
 
 ### Rhode island red
 ![](https://i.imgur.com/jnWdbdI.png)
+
 _(light red rhode island red rooster: credit SnazzyGator)_
 
 **Rhode island reds** are a warm-weather chicken breed originating the Northeastern united states. A good dual-purpose breed with a good temperament, adaptable nature and iconic look, they are a classic chicken breed for large farms and hobbyists alike.
@@ -200,6 +215,10 @@ The average stats of rhode island chickens (and the ones guaranteed for first-ge
 * [[Egg speed|chicken#egg speed]]: 2
 
 ### Sikie
+![](https://i.imgur.com/aESwZk6.png)
+
+_(blue silkie rooster: credit SnazzyGator)_
+
 **Silkie** chickens are a unique cold-weather chicken breed originating in China. Gentle, friendly and loving, silkies are a strange breed of chicken with fur-like feathers, black skin and bones, and often, extra toes. They are rarely kept as egg layers, occasionally kept for their unique meat, but most often as pets or as brooders.
 
 Silkies are the most likely result in snowy (biome dictionary: snowy) biomes, with an 80% chance to spawn from a junglefowl breeding. 
