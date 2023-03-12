@@ -70,3 +70,27 @@ Litter size directly corresponds to the numerical stat. For example, a rabbit wi
 * Litter size 2 rabbits have a 75% chance of having 2 kits, 25% of having 1, and 5% of having 3.
 * Litter size 3 rabbits have a 75% chance of having 3 kits, 25% of having 2, and 5% of having 4.
 * Litter size 4 rabbits have a 75% chance of having 4 kids, 25% of having 3, and 5% of having 5. Litter size 4 is the only circumstance where rabbits can have 5 kits.
+
+## Breeds
+
+As of the open beta, Hotchicks has 6 domestic rabbit breeds. Rabbits all have serviceable stats for meat and fur production, but with some weighted much more towards either. 
+
+The breed of a rabbit is determined by biome. If an cottontail kit is born with tameness 95 or above, it is much more likely to be born a certain breed if it is in a certain biome. A first-generation domestic rabbit will be born with its breed's average stats.
+
+The color of a first-generation domestic rabbit will be random. A cross-breed rabbit has a 60% chance to be its mother's breed and color, and 40% to be its father's.
+
+### California
+
+**California** rabbits are a hot-climate breed honed for meat production. With a good meat-to-bone ratio, a unique fur coat, and a workable temperament, they are a popular production breed as well as a house pet. They are sometimes known as California whites.
+
+California rabbits are the most likely result in jungle (biome dictionary: jungle) biomes, with an 80% chance to spawn from a cottontail breeding.
+
+California white rabbits come in a unique "Himalayan" color, with red eyes and black-tipped markings. 
+
+California rabbits have average stats across the board, with slightly below average [[hide quality|rabbit#hide quality]]. They are, however, a hot-climate breed with a high heat tolerance, and are the only rabbit breed with that trait. With crossbreeding, they are a great choice for players living in hot biomes.
+
+The average stats of angus cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|rabbit#carcass quality]]: 2
+* [[Hide quality|rabbit#carcass quality]]: 1
+* [[Growth rate|rabbit#growth rate]]: 2
+* [[Litter size|rabbit#litter size]]: 2
