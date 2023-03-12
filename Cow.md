@@ -99,6 +99,21 @@ The average stats of angus cattle (and the ones guaranteed for first-generation 
 * [[Growth rate|cow#growth rate]]: 3
 * [[Milk yield|cow#milk yield]]: 1
 
+### Brahma
+**Brahma** are a hot-weather cattle breed. They are the only breed in the mod from the Indicine domestication event, and thus, have different features from many other cattle: they have different markings, a fleshy hump to store fat, long ears, and a neck dewlap. 
+
+Brahmas are the most likely result in desert (biome dictionary: hot and sandy) biomes, with an 80% chance to spawn from an aurochs breeding. 
+
+Brahma cattle come in five different colors: white, tan, grey, red and black. Unlike most other breeds, brahma cattle have a neck hump on both sexes. Males can be distinguished from their thicker neck and horns, which cows lack.
+
+Brahma cattle are an interesting case, and theoretically, are a multi-purpose breed. With serviceable, if average, carcass quality and milk yield, they are possible to use for both beef and dairy production. However, their extremely slow growth rate means both can be tough. Brahma are one of only two cattle breeds in Hot Chicks with a hot weather tolerance, so players looking to live in hot climates may find crossbreeding them to increase their stats worthwhile.
+
+The average stats of brahma cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|cow#carcass quality]]: 3
+* [[Hide quality|cow#hide quality]]: 1
+* [[Growth rate|cow#growth rate]]: 0
+* [[Milk yield|cow#milk yield]]: 2
+
 ### Brown Swiss
 **Brown Swiss** are a warm-weather Swiss dairy cattle breed. With roots in the traditional multi-purpose braunvieh breed, the American brown Swiss cow is purely a dairy animal.
 
