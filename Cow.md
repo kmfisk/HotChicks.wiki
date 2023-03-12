@@ -38,7 +38,7 @@ Breeding cows is vital to producing [[milk|livestock products#milk]], as they ca
 
 ## Stats
 
-Cows have a constant 8 points (4 hearts) base health. All of their other stats depend on the breed, and the individual.
+Cows have a constant 16 points (8 hearts) base health. All of their other stats depend on the breed, and the individual.
 
 Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher stats on breeds that traditionally would not have them. 
 
