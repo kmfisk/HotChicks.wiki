@@ -91,7 +91,7 @@ Holsteins come in 4 spot types: skim, lowfat, whole and heavy.
 
 With an abysmal growth rate, average hide and carcass quality but fantastic milk yield, holsteins are an all-or-nothing dairy breed impractical for any other purpose. They are adaptable to a point, preferring temperate biomes, and have a debuff to their milk production and a cease in drops if they are too hot or cold.
 
-The average stats of holstein cattle (and the ones guaranteed for first-generation birds) are:
+The average stats of holstein cattle (and the ones guaranteed for first-generation cows) are:
 * [[Carcass quality|cow#carcass quality]]: 2
 * [[Hide quality|cow#hide quality]]: 2
 * [[Growth rate|cow#growth rate]]: 0
