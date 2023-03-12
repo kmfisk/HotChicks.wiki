@@ -93,33 +93,33 @@ Angus come in two different colors: red and black. Angus cattle have a slight de
 
 Angus cattle have solid meat, hide and growth stats, but poor milk yield. They are a single-purpose beef breed, and are fairly adaptable to different biomes: however, their productivity drops in biomes that are too hot or cold.
 
-The average stats of holstein cattle (and the ones guaranteed for first-generation cows) are:
+The average stats of angus cattle (and the ones guaranteed for first-generation cows) are:
 * [[Carcass quality|cow#carcass quality]]: 3
 * [[Hide quality|cow#hide quality]]: 4
 * [[Growth rate|cow#growth rate]]: 3
 * [[Milk yield|cow#milk yield]]: 1
 
-### Jersey
-**Jerseys** are a warm-weather dairy cattle breed originating on the small island of Jersey. Known for their petite size and high-fat milk good for cheese and butter, they are a common but controversial pick for dairy breeds.
+### Brown Swiss
+**Brown Swiss** are a warm-weather Swiss dairy cattle breed. With roots in the traditional multi-purpose braunvieh breed, the American brown Swiss cow is purely a dairy animal.
 
-Jersey cattle are the most likely result in plains (biome dictionary: plains) biomes, with an 80% chance to spawn from an aurochs breeding. 
+Brown Swiss are the most likely result in taiga (biome dictionary: coniferous, excluding snowy) biomes, with an 80% chance to spawn from an aurochs breeding. 
 
-Jerseys come in one tan color. Jersey bulls have horns, while cows don't.
+Brown Swiss cattle come in one brown-gray coat color.
 
-With a decent growth rate, great milk yield, and above-average hide quality, Jerseys are a good choice of dairy cow. Their carcass quality is terrible and there is little reason to use them as beef cows. Jerseys are an adaptable warm-weather cow, but still see a drop in production if kept in a biome that's too hot or cold.
+Brown Swiss cows have a high milk yield, with serviceable or below-average stats otherwise. They are a good choice for dairy production, with a higher growth rate than Holsteins. Temperate climates work best for Brown Swiss cows, who suffer debuffs in extreme climates.
 
-The average stats of jersey cattle (and the ones guaranteed for first-generation cows) are:
-* [[Carcass quality|cow#carcass quality]]: 0
+The average stats of Brown Swiss cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|cow#carcass quality]]: 1
 * [[Hide quality|cow#hide quality]]: 3
 * [[Growth rate|cow#growth rate]]: 2
-* [[Milk yield|cow#milk yield]]: 3
+* [[Milk yield|cow#milk yield]]: 4
 
 ### Guernsey
-**Guernseys** are a warm-weather dairy cattle breed hailing from the channel island of Guernsey. They are closely related to jersey cattle, with a larger size and darker color. Like jerseys, they have a unique, high butterfat milk.
+**Guernseys** are a warm-weather dairy cattle breed hailing from the channel island of Guernsey. They are related to Jersey cattle, with a larger size and pied colors. Like jerseys, they have a unique, high butterfat milk.
 
 Guernsey cattle and are the most likely result in birch forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from an aurochs breeding. 
 
-Guernseys come in one gray coat color.
+Guernseys come in two coat colors: tan and red.
 
 With a faster growth rate, but poorer hide quality than jerseys, guernsey cattle are a good choice for dairy production. They are impractical for meat or leather farming. They are adaptable and prefer temperate biomes, and suffer production drops in extremely hot or cold places.
 
@@ -128,6 +128,36 @@ The average stats of guernsey cattle (and the ones guaranteed for first-generati
 * [[Hide quality|cow#hide quality]]: 2
 * [[Growth rate|cow#growth rate]]: 4
 * [[Milk yield|cow#milk yield]]: 3
+
+### Hereford
+**Herefords** are a warm-weather beef cattle breed originating in Middle England. Stocky, heavy and adaptable to lots of different climates, they are a popular single-purpose beef breed across the world.
+
+Herefords are the most likely result in swamp (biome dictionary: swamp) biomes, with an 80% chance to spawn from an aurochs breeding. 
+
+Hereford cattle come in four red-and-white coats: skim, lowfat, full and heavy. Hereford cows don't have horns, but bulls do.
+
+Herefords have decent stats, but less in every aspect than angus cattle. Like angus cattle, they struggle in extremely hot or cold biomes. 
+
+The average stats of hereford cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|cow#carcass quality]]: 3
+* [[Hide quality|cow#hide quality]]: 3
+* [[Growth rate|cow#growth rate]]: 2
+* [[Milk yield|cow#milk yield]]: 0
+
+### Highland
+**Highlands** are a cold-weather beef cattle breed originating from the rugged highlands of Scotland. Shaggy and fluffy, with long horns on both sexes, they are a distinct but often impractical breed for modern farmers.
+
+Highland cattle are the most likely result in ice plains (biome dictionary: snowy, excluding forest, mountain) biomes, with an 80% chance to spawn from an aurochs breeding. 
+
+Highlands come in four coats: white, tan, red and black. Both sexes of highland cattle have long, shaggy corded fur, with long straight horns.
+
+With decent carcass quality and leather quality, but abysmal growth rate and no milk yield, highland cattle are a novelty or a necessity instead of a regular fixture. They are cold-weather cattle and thrive in extreme tundra and snowy biomes, but their polarizing stats get even worse in a too-hot pasture. They are a poor choice for most farmers, and without crossbreeding, are completely unsuitable for dairy.
+
+The average stats of highland cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|cow#carcass quality]]: 3
+* [[Hide quality|cow#hide quality]]: 3
+* [[Growth rate|cow#growth rate]]: 2
+* [[Milk yield|cow#milk yield]]: 0
 
 ### Jersey
 **Jerseys** are a warm-weather dairy cattle breed originating on the small island of Jersey. Known for their petite size and high-fat milk good for cheese and butter, they are a common but controversial pick for dairy breeds.
@@ -145,7 +175,7 @@ The average stats of jersey cattle (and the ones guaranteed for first-generation
 * [[Milk yield|cow#milk yield]]: 3
 
 ### Lakenvelder
-**Lakenvelder** are a cold-weather Swiss dairy cattle breed. Hardy, long-lived and unmistakable, these cows are often mistaken for Galloways, a similar meat-focused breed. The first person to import Dutch belted cattle to the United States was P. T. Barnum, of travelling circus fame.
+**Lakenvelder** are a cold-weather Swiss dairy cattle breed. Hardy, long-lived and uniquely marked, these cows are often mistaken for Galloways, a similar meat-focused breed. The first person to import Dutch belted cattle to the United States was P. T. Barnum, of travelling circus fame.
 
 Lakenvelders are the most likely result in extreme hills (biome dictionary: mountain, excluding hot) biomes, with an 80% chance to spawn from an aurochs breeding. 
 
@@ -158,3 +188,18 @@ The average stats of jersey cattle (and the ones guaranteed for first-generation
 * [[Hide quality|cow#hide quality]]: 2
 * [[Growth rate|cow#growth rate]]: 3
 * [[Milk yield|cow#milk yield]]: 4
+
+### Longhorn
+**Longhorn** are a hot-weather beef breed. With stunning colors and patterns, but average value otherwise, modern longhorns are bred more as decorations than for meat or milk. The loveliest longhorns with the biggest equipment can sell for hundreds of thousands of dollars as yard ornaments to ranchers and pet owners. They are known for being docile and easygoing.
+
+Longhorns are the most likely result in savanna (biome dictionary: savanna) biomes, with an 80% chance to spawn from an aurochs breeding. 
+
+Longhorn cattle come in five roaned colors: white, tan, red, gray and black. Bulls and cows both have long, straight horns.
+
+While longhorn cattle grow fast and have the highest possible [[hide quality|cow#hide quality]], they are below average as meat and dairy cattle. They are a great ornamental breed, or used for farming leather. They are one of two hot weather cattle breeds, alongside the brahma, and with smart crossing may be a good fit for players living in extreme heat.
+
+The average stats of longhorn cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|cow#carcass quality]]: 2
+* [[Hide quality|cow#hide quality]]: 4
+* [[Growth rate|cow#growth rate]]: 4
+* [[Milk yield|cow#milk yield]]: 1
