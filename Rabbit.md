@@ -1,49 +1,65 @@
-Breed with carrots, doe will immediately produce a litter; 95 tameness required for domestication.
+**Rabbits** are a livestock mob added by Click For Hot Chicks.
 
-### New Zealand
-* plains biomes *(Biome dictionary type: plains, excluding hot, cold)*
-* Colors: red eyed white, red, broken red
-* Carcass quality: 3
-* Hide quality: 1
-* Growth rate: 3
-* Litter size: 3
+Chickens are a potential source of [[rabbit meat|livestock products#rabbit]], [[rabbit hides|livestock products#rabbit hide]], [[rabbit feet|livestock products#other]] and [[gelatin|livestock products#gelatin]].
 
-### California
-* jungle biomes *(Biome dictionary type: jungle)*
-* Colors: siamese
-* Carcass quality: 2
-* Hide quality: 1
-* Growth rate: 2
-* Litter size: 2
+## Spawning
 
-### Rex
-* forest biomes *(Biome dictionary type: forest, excluding savanna, coniferous, jungle, wet)*
-* Colors: black, black otter, red, red otter, chocolate, chocolate otter, tan, white, broken
-* Carcass quality: 1
-* Hide quality: 4
-* Growth rate: 1
-* Litter size: 2
+Rabbits' ancestor animal is the **cottontail**. Cottontails are small, brown and tan rabbits. Cottontail mobs have a moderate spawn rate of 16. They spawn in groups of 2-4 in jungles and special forest biomes, and have an even gender ratio.
 
-### American chinchilla
-* all cold biomes *(Biome dictionary type: cold)*
-* Colors: gray, silver
-* Carcass quality: 2
-* Hide quality: 3
-* Growth rate: 2
-* Litter size: 1
+Cottontail rabbits spawn with a random 0-2 in all stats. If a cottontail baby is born with a tameness stat higher than 95, it will be a [[domestic breed|rabbit#breeds]].
 
-### Flemish giant
-* extreme hills biomes *(Biome dictionary type: mountain, excluding hot, cold)*
-* Colors: black, blue, steel gray, brown, white
-* Carcass quality: 4
-* Hide quality: 1
-* Growth rate: 0
-* Litter size: 1
+Cottontails can be lured with rabbit feed items, and bred with carrots. Unless lured, both sexes of cottontail are timid and will flee from the player. Wild cottontails are destructive, and if allowed access to farms, will destroy player crops and leave dead bushes behind.
 
-### Dutch
-* savanna or desert biomes *(Biome dictionary type: savanna; or hot and sandy)*
-* Colors: black, blue, brown, chocolate, tri, yellow
-* Carcass quality: 1
-* Hide quality: 1
-* Growth rate: 1
-* Litter size: 4
+## Care
+
+Rabbits need to consume 1 food point every 12000 ticks (half of a minecraft day), and 1 water point every 8000. They have a max hunger of 6 points (3 shanks). Rabbits are able to eat wheat, [[oats]], [[corn]], [[lettuce]] and [[kale]]. 
+
+If not well-cared for, rabbits will display black smoke particles. If neglected, rabbits will flee from the player. They will never attack the player, even if hit.
+
+Rabbits, including cottontails, are bred with [[carrots]]. While less dimorphic than other [[livestock]] mobs, male and female rabbits are different enough to be told apart. Female rabbits, or does, have a neck "ruff" called a dewlap, that they used to pull fur when making nests: bucks lack this. Rabbit bucks have a breeding cooldown of 18000 ticks, while does' breeding cooldown is affected by their [[growth rate stat|rabbit#growth rate]]. 
+
+Rabbits don't make idle noises, but scream when hit.
+
+Rabbits can be color tagged with dye, and will be given a colored ear tag. Color tags can be removed with shears.
+
+## Breeding
+
+Rabbits, including cottontails, are bred with [[carrots]]. Bucks have a breeding cooldown of 18000 ticks, while does' breeding cooldown is affected by their [[growth rate stat|rabbit#growth rate]]. Rabbits can only be bred when they are well-cared for, and when they are adults.
+
+When breeding, the parents' stats are averaged. There is a 20% chance that a stat will change in an offspring animal. 80% of this time, a stat will increase by 1, except tameness, which can increase by 1-10%. 20% of the time, a stat will decrease by 1, with tameness dropping by 1-5. 
+
+Rabbits are affected by a [[litter size|rabbit#litter size]] stat, and can be selectively bred for larger litters.
+
+## Stats
+
+Rabbits have a constant 8 points (4 hearts) base health. All of their other stats depend on the breed, and the individual.
+
+Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are set per-breed, production statistics are weighted and fluid for Hot Chicks livestock. With crossbreeding and luck, players can obtain higher stats on breeds that traditionally would not have them. 
+
+### Carcass quality
+
+**Carcass quality** affects the grade of [[meat|livestock products#rabbit]] dropped by a rabbit. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#rabbit]] item. Rabbits with a higher carcass quality yield more meat.
+
+### Growth rate
+
+**Growth rate** affects how quickly a rabbit grows up into an adult. It also affects the breeding cooldown time for mother animals. This is an important stat for efficient farming, especially of meat animals, because it means rabbits can be harvested with a lower food input. This stat ranges from 0-4. 
+
+The breeding cooldown listed is only for does. Bucks always have an 18000 tick cooldown.
+
+* Growth rate 0 rabbits have a 60000 tick maturity time, and a 90000 tick breeding cooldown.
+* Growth rate 1 rabbits have a 48000 tick maturity time, and a 72000 tick breeding cooldown.
+* Growth rate 2 rabbits have a 32000 tick maturity time, and a 60000 tick breeding cooldown.
+* Growth rate 3 rabbits have a 24000 tick maturity time, and a 48000 tick breeding cooldown.
+* Growth rate 4 rabbits have a 12000 tick maturity time, and a 32000 tick breeding cooldown.
+
+### Litter size
+
+**Litter size** affects how many kits a rabbit doe will have per litter.
+
+Litter size directly corresponds to the numerical stat. For example, a rabbit with litter size 4 will usually have 4 kits. Does have a 70% chance to have a litter size of their stat, 25% to go 1 lower, and 5% to go 1 higher. Rabbits with 0 or 1 litter size can have stillborn litters with no kits.
+
+* Litter size 0 rabbits will usually have 0 kits (a stillborn litter).
+* Litter size 1 rabbits have a 75% chance of having 1 kit, 25% of having 0 (stillborn), and 5% of having 2.
+* Litter size 2 rabbits have a 75% chance of having 2 kits, 25% of having 1, and 5% of having 3.
+* Litter size 3 rabbits have a 75% chance of having 3 kits, 25% of having 2, and 5% of having 4.
+* Litter size 4 rabbits have a 75% chance of having 4 kids, 25% of having 3, and 5% of having 5. Litter size 4 is the only circumstance where rabbits can have 5 kits.
