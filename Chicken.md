@@ -155,7 +155,7 @@ Olive eggers share the same textures as ameraucana chickens, and come in 9 color
 Functionally identical to ameraucanas, olive eggers are decent novelty egg layers with good temperature tolerance. Currently, olive egger are the only chicken breed in Click For Hot Chicks that lays green [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
 
 The average stats of olive egger chickens (and the ones guaranteed for first-generation birds) are:
-* [[Egg color|chicken#egg color]]: Blue
+* [[Egg color|chicken#egg color]]: Green
 * [[Carcass quality|chicken#carcass quality]]: 2
 * [[Growth rate|chicken#growth rate]]: 1
 * [[Egg speed|chicken#egg speed]]: 1
