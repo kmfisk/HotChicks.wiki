@@ -131,6 +131,8 @@ The average stats of leghorn chickens (and the ones guaranteed for first-generat
 * [[Egg speed|chicken#egg speed]]: 4
 
 ### Marans
+![](https://i.imgur.com/6PWCRqH.png)
+_(golden cuckoo marans rooster: credit SnazzyGator)_
 **Marans** are a hot-weather chicken breed, named after the port city of Marans, France where they were developed. They come in two different pattern types: black and cuckoo. Marans also lay unique "chocolate" colored eggs.
 
 Marans are the most likely result in swamp (biome dictionary: swamp) biomes, with an 80% chance to spawn from a junglefowl breeding. 
@@ -146,6 +148,8 @@ The average stats of marans chickens (and the ones guaranteed for first-generati
 * [[Egg speed|chicken#egg speed]]: 2
 
 ### Olive egger
+![](https://i.imgur.com/4WRole4.png)
+_(blue wheaten ameraucana rooster: credit SnazzyGator)_
 **Olive egger** is a term for a warm-weather mix between an [[ameraucana|chicken#ameraucana]] and any other breed or breeds. They generally are bred as a way to introduce interesting [[egg|livestock products#eggs]] into a small-scale flock, but also usually inherit some of the good-natured personality and unique looks of ameraucana parents.
 
 Olive egger chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with a split 40% chance to spawn from a junglefowl breeding. They appear as often as ameraucanas.
@@ -176,6 +180,8 @@ The average stats of orpington chickens (and the ones guaranteed for first-gener
 * [[Egg speed|chicken#egg speed]]: 1
 
 ### Rhode island red
+![](https://i.imgur.com/jnWdbdI.png)
+_(light red rhode island red rooster: credit SnazzyGator)_
 **Rhode island reds** are a warm-weather chicken breed originating the Northeastern united states. A good dual-purpose breed with a good temperament, adaptable nature and iconic look, they are a classic chicken breed for large farms and hobbyists alike.
 
 Rhode island chickens are the most likely result in forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from a junglefowl breeding. 
