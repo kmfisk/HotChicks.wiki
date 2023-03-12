@@ -82,6 +82,9 @@ The breed of a rabbit is determined by biome. If an cottontail kit is born with 
 The color of a first-generation domestic rabbit will be random. A cross-breed rabbit has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### American chinchilla
+![](https://i.imgur.com/o4fL1lG.png2)
+
+_(silver American chinchilla buck: credit SnazzyGator)_
 
 **American chinchilla** rabbits are a cold-climate breed. They have been selectively bred for fur production to resemble chinchillas, and reduce the strain on the then-endangered species. They are large, easygoing rabbits with soft, ticked fur. Rabbit keepers often call them "amchins."
 
@@ -136,6 +139,9 @@ The average stats for Dutch rabbits (and the ones guaranteed for first-generatio
 * [[Litter size|rabbit#litter size]]: 4
 
 ### Flemish giant
+![](https://i.imgur.com/kTiL4i9.png)
+
+_(blue Flemish doe: credit SnazzyGator)_
 
 **Flemish giant** rabbits are a cold-climate meat breed. They are the largest breed of domestic rabbit, with some adults growing to the size of a medium-breed dog. While large, bigger isn't always better, and due to their large bones they are impractical for production and often kept as farm novelties or pets.
 
