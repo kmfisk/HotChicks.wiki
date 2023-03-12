@@ -86,6 +86,10 @@ The breed of a chicken is determined by biome. If a junglefowl chick is born wit
 The color of a first-generation domestic chicken will be random. A cross-breed chicken has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### Ameraucana
+![](https://i.imgur.com/A3b0UHd.png)
+
+_(wheaten ameraucana rooster: credit SnazzyGator)
+
 **Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
 
 Ameraucana chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with a split 40% chance to spawn from a junglefowl breeding. They appear as often as olive eggers.
