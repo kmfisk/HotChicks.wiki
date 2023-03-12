@@ -111,6 +111,38 @@ The average stats of California rabbits (and the ones guaranteed for first-gener
 * [[Growth rate|rabbit#growth rate]]: 2
 * [[Litter size|rabbit#litter size]]: 2
 
+### Dutch
+
+**Dutch** rabbits are a warm-climate breed. They are rarely used in production, and instead, are a very popular pet or show breed. Dutch rabbits were once the most popular pet rabbit, until small dwarf breeds like the lionhead and miniature rex were developed.
+
+Dutch rabbits are the most likely in taiga (biome dictionary: x) biomes, with an 80% chance to spawn from a cottontail breeding.
+
+As a pet breed, Dutch rabbits have been bred in a variety of ornamental colors, and they have 6 colors: black, blue, brown, chocolate, tri, and yellow. All Dutch rabbits have a distinct pattern, with a dark head and ears, dark hindquarters, and white nose.
+
+Dutch rabbits are first and foremost a companion and show animal, and have poor production stats. However, they have the highest possible litter size of all domestic breeds, and are useful for crossbreeding to introduce better genetics. They are a warm-climate rabbit, and are theoretically adaptable.
+
+The average stats for Dutch rabbits (and the ones guaranteed for first-generation rabbits) are:
+* [[Carcass quality|rabbit#carcass quality]]: 1
+* [[Hide quality|rabbit#carcass quality]]: 1
+* [[Growth rate|rabbit#growth rate]]: 1
+* [[Litter size|rabbit#litter size]]: 4
+
+### Flemish giant
+
+**Flemish giant** rabbits are a cold-climate meat breed. They are the largest breed of domestic rabbit, with some adults growing to the size of a medium-breed dog. While large, bigger isn't always better, and due to their large bones they are impractical for production and often kept as farm novelties or pets.
+
+Flemish giant rabbits are the most likely in extreme hills (biome dictionary: mountain, excluding hot, cold) biomes, with an 80% chance to spawn from a cottontail breeding.
+
+Flemish giants come in 5 colors: black, blue, steel gray, brown and white.
+
+While they have a high carcass quality (due to their gigantic size), Flemish rabbits have incredibly poor stats otherwise. They are the slowest growing rabbit breed, with negligible hide quality and a meager 1 litter size. They are best kept as pets or for crossbreeding. Flemish rabbits are also a cold-weather breed and struggle in warm biomes.
+
+The average stats for Flemish rabbits (and the ones guaranteed for first-generation rabbits) are:
+* [[Carcass quality|rabbit#carcass quality]]: 4
+* [[Hide quality|rabbit#carcass quality]]: 1
+* [[Growth rate|rabbit#growth rate]]: 0
+* [[Litter size|rabbit#litter size]]: 1
+
 ### New Zealand
 
 **New Zealand** rabbits are a warm-climate meat breed. For both meat and fur farming, as well as laboratory animal and pet purposes, they are the most common rabbit breed in the world. Despite their name, these rabbits were developed in California.
@@ -126,3 +158,19 @@ The average stats New Zealands (and the ones guaranteed for first-generation rab
 * [[Hide quality|rabbit#carcass quality]]: 3
 * [[Growth rate|rabbit#growth rate]]: 3
 * [[Litter size|rabbit#litter size]]: 1
+
+### Rex
+
+**Rex** rabbits are a cold-climate fur breed. They are bred for a uniquely dense, soft and short fur coat, which is extremely valuable. Rex rabbits lose their special fur if crossbred. They are popular as pets and show rabbits.
+
+Rexes are the most likely in forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from a cottontail breeding.
+
+Rex rabbits come in 9 colors: black, black otter, red, red otter, chocolate, chocolate otter, tan, white and broken. 
+
+Rex rabbits have the highest average hide quality, with average or below average stats otherwise. They are slow growers, and need time for their unique fur to be thick and strong enough to be valuable. Prospective players should also remember that rexes are a cold-climate only breed, and will be functionally useless if kept outside of their comfort zone.
+
+The average stats for rexes (and the ones guaranteed for first-generation rabbits) are:
+* [[Carcass quality|rabbit#carcass quality]]: 2
+* [[Hide quality|rabbit#carcass quality]]: 4
+* [[Growth rate|rabbit#growth rate]]: 1
+* [[Litter size|rabbit#litter size]]: 2
