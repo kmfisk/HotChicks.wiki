@@ -79,6 +79,22 @@ The breed of a rabbit is determined by biome. If an cottontail kit is born with 
 
 The color of a first-generation domestic rabbit will be random. A cross-breed rabbit has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
+### American chinchilla
+
+**American chinchilla** rabbits are a cold-climate breed. They have been selectively bred for fur production to resemble chinchillas, and reduce the strain on the then-endangered species. They are large, easygoing rabbits with soft, ticked fur. Rabbit keepers often call them "amchins."
+
+Amchin rabbits are the most likely result in cold (biome dictionary: cold) biomes, with an 80% chance to spawn from a cottontail breeding.
+
+American chinchillas come in two colors: silver and gray. 
+
+Amchin rabbits are optimized for fur production, with decent carcass quality and growth rate and excellent fur quality. However, they have a low litter size. Their thick fur means they are a cold-weather rabbit, and struggle in biomes that are too hot or cold.
+
+The average stats of American chinchillas (and the ones guaranteed for first-generation rabbits) are:
+* [[Carcass quality|rabbit#carcass quality]]: 2
+* [[Hide quality|rabbit#carcass quality]]: 1
+* [[Growth rate|rabbit#growth rate]]: 2
+* [[Litter size|rabbit#litter size]]: 2
+
 ### California
 
 **California** rabbits are a hot-climate breed honed for meat production. With a good meat-to-bone ratio, a unique fur coat, and a workable temperament, they are a popular production breed as well as a house pet. They are sometimes known as California whites.
@@ -89,8 +105,24 @@ California white rabbits come in a unique "Himalayan" color, with red eyes and b
 
 California rabbits have average stats across the board, with slightly below average [[hide quality|rabbit#hide quality]]. They are, however, a hot-climate breed with a high heat tolerance, and are the only rabbit breed with that trait. With crossbreeding, they are a great choice for players living in hot biomes.
 
-The average stats of angus cattle (and the ones guaranteed for first-generation cows) are:
+The average stats of California rabbits (and the ones guaranteed for first-generation rabbits) are:
 * [[Carcass quality|rabbit#carcass quality]]: 2
 * [[Hide quality|rabbit#carcass quality]]: 1
 * [[Growth rate|rabbit#growth rate]]: 2
 * [[Litter size|rabbit#litter size]]: 2
+
+### New Zealand
+
+**New Zealand** rabbits are a warm-climate meat breed. For both meat and fur farming, as well as laboratory animal and pet purposes, they are the most common rabbit breed in the world. Despite their name, these rabbits were developed in California.
+
+New Zealand rabbits are the "default" rabbit breed, and the most likely in plains (biome dictionary: plains) biomes, with an 80% chance to spawn from a cottontail breeding.
+
+While known for their red-eyed white albino color, New Zealand rabbits come in three coats: red-eyed white, broken, and red.
+
+New Zealands have above-average stats in all production aspects, except for a poor litter size. They are great meat producers, fur bearers and fast growers, but may need outside genetics to reach their full potential. Players in extremely hot or cold biomes may want to choose another breed: New Zealands are warm-weather rabbits and struggle outside of temperate climates.
+
+The average stats New Zealands (and the ones guaranteed for first-generation rabbits) are:
+* [[Carcass quality|rabbit#carcass quality]]: 3
+* [[Hide quality|rabbit#carcass quality]]: 3
+* [[Growth rate|rabbit#growth rate]]: 3
+* [[Litter size|rabbit#litter size]]: 1
