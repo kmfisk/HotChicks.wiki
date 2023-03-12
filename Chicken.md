@@ -1,4 +1,6 @@
-![(a coop full of chickens: credit RaliaTheWolf)](https://i.imgur.com/RHYC539.png)
+![](https://i.imgur.com/RHYC539.png)
+_(a coop full of chickens: credit RaliaTheWolf)_
+
 **Chickens** are a livestock mob added by Click For Hot Chicks.
 
 Chickens are a potential source of [[chicken meat|livestock products#chicken]], [[eggs|livestock products#egg]], [[feathers|livestock products#other]] and [[gelatin|livestock products#gelatin]].
