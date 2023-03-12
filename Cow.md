@@ -10,6 +10,8 @@ Aurochs spawn with a random 0-2 in all stats. If a calf is born with a tameness 
 
 Aurochs can be lured with feed items, and bred with wheat. 
 
+Domestic cattle also spawn in villages and replace vanilla cows. The breed of cattle depends on the biome.
+
 ## Care
 
 Cows need to consume 1 food point every 3000 ticks, and 1 water point every 8000. They have a max hunger of 16 points (8 shanks). Cattle are able to eat all seeds, wheat, [[oats]], [[corn]], [[lettuce]] and sapling roughage. 
