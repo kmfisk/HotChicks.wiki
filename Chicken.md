@@ -45,7 +45,9 @@ Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are 
 
 ### Carcass quality
 
-**Carcass quality** affects the grade of [[meat|livestock products#meat]] dropped by a chicken. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#meat]] item. Chickens with a higher carcass quality yield more meat.
+**Carcass quality** affects the grade of [[meat|livestock products#chicken]] dropped by a chicken. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#chicken]] item. Chickens with a higher carcass quality yield more meat.
+
+The highest producing chickens yield 4 [[chicken quarters|livestock products#chicken]] from a Prime carcass.
 
 ### Growth rate
 
