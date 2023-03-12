@@ -88,7 +88,7 @@ The color of a first-generation domestic chicken will be random. A cross-breed c
 ### Ameraucana
 **Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
 
-Ameraucana chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+Ameraucana chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with a split 40% chance to spawn from a junglefowl breeding. They appear as often as olive eggers.
 
 Ameraucanas come in 9 colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, and white.
 
@@ -148,7 +148,7 @@ The average stats of marans chickens (and the ones guaranteed for first-generati
 ### Olive egger
 **Olive egger** is a term for a warm-weather mix between an [[ameraucana|chicken#ameraucana]] and any other breed or breeds. They generally are bred as a way to introduce interesting [[egg|livestock products#eggs]] into a small-scale flock, but also usually inherit some of the good-natured personality and unique looks of ameraucana parents.
 
-Olive egger chickens are the most likely result in jungle (biome dictionary: jungle) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+Olive egger chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with a split 40% chance to spawn from a junglefowl breeding. They appear as often as ameraucanas.
 
 Olive eggers share the same textures as ameraucana chickens, and come in 9 colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, and white.
 
