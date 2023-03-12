@@ -65,7 +65,7 @@ The breeding cooldown listed is only for cows. Bulls always have an 18000 tick c
 
 ### Milk yield
 
-**Egg speed** affects how much milk a cow will yield after being bred and having a calf.
+**Milk yield** affects how much milk a cow will yield after being bred and having a calf.
 
 After giving birth, a cow can be milked by the player with a bucket. Each milk yield has a set number of buckets before the cow "dries up" and must be bred again. 
 
@@ -76,23 +76,23 @@ After giving birth, a cow can be milked by the player with a bucket. Each milk y
 * Milk yield 4 cows yield 16 buckets of milk.
 
 ## Breeds
-As of the open beta, Hotchicks has 10 domestic cattle breeds. 
+As of the open beta, Hotchicks has 10 domestic cattle breeds. Cattle breeds are divided into meat vs. dairy breeds, though with crossbreeding, both can have workable stats for either purpose.
 
 The breed of a cow is determined by biome. If an aurochs calf is born with tameness 75 or above, it is much more likely to be born a certain breed if it is in a certain biome. A first-generation domestic cow will be born with its breed's average stats.
 
 The color of a first-generation domestic cow will be random. A cross-breed cow has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
-### Ameraucana
-**Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
+### Holstein
+**Holsteins** are a warm-weather cattle breed originating in Holland: sometimes, they are called Friesian holsteins, or holsteiners. They are iconic black-and-white spotted dairy cows, and are the most popular milking breed in the world.
 
-Ameraucana chickens are the most likely result in extreme hills (biome dictionary: mountains, excluding hot) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+Holsteins are the "default" classic cow breed, and are the most likely result in plains (biome dictionary: plains) biomes, with an 80% chance to spawn from an aurochs breeding. 
 
-Ameraucanas come in 9 colors: black, blue, lavender, light brown, brown, wheaten, blue wheaten, buff, and white.
+Holsteins come in 4 spot types: skim, lowfat, whole and heavy.
 
-With average carcass quality, a low growth rate and low egg speed, ameraucanas are primarily an egg-laying breed. Currently, ameraucanas are the only chicken breed in Click For Hot Chicks that lays blue [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
+With an abysmal growth rate, average hide and carcass quality but fantastic milk yield, holsteins are an all-or-nothing dairy breed impractical for any other purpose. They are adaptable to a point, preferring temperate biomes, and have a debuff to their milk production and a cease in drops if they are too hot or cold.
 
-The average stats of ameraucana chickens (and the ones guaranteed for first-generation birds) are:
-* [[Carcass quality|cow#carcass quality]]: Blue
+The average stats of holstein cattle (and the ones guaranteed for first-generation birds) are:
+* [[Carcass quality|cow#carcass quality]]: 2
 * [[Hide quality|cow#hide quality]]: 2
-* [[Growth rate|cow#growth rate]]: 1
-* [[Milk yield|cow#milk yield]]: 1
+* [[Growth rate|cow#growth rate]]: 0
+* [[Milk yield|cow#milk yield]]: 4
