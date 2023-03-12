@@ -40,6 +40,13 @@ Unlike [[Working Dogs|https://github.com/kmfisk/workdog/wiki]], where stats are 
 
 **Carcass quality** affects the grade of [[meat|livestock products#rabbit]] dropped by a rabbit. This stat ranges from 0-4, and corresponds to each grade of [[carcass|livestock products#rabbit]] item. Rabbits with a higher carcass quality yield more meat.
 
+The highest producing rabbits yield 4 [[rabbit quarters|livestock products#rabbit]] from a Prime carcass.
+
+### Hide quality
+**Hide quality** affects the grade of [[rabbit hide|livestock products#rabbit hide]] dropped by a rabbit. This stat ranges from 0-4, and corresponds to each grade of [[rabbit hide|livestock products#rabbit hide]] item. Rabbts with a higher hide quality ultimately yield more leather.
+
+The highest producing rabbits yield 4 [[rabbit hides|livestock products#rabbit hide]] from a Prime hide.
+
 ### Growth rate
 
 **Growth rate** affects how quickly a rabbit grows up into an adult. It also affects the breeding cooldown time for mother animals. This is an important stat for efficient farming, especially of meat animals, because it means rabbits can be harvested with a lower food input. This stat ranges from 0-4. 
