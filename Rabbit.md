@@ -10,7 +10,7 @@ Rabbits' ancestor animal is the **cottontail**. Cottontails are small, brown and
 
 Cottontail rabbits spawn with a random 0-2 in all stats. If a cottontail baby is born with a tameness stat higher than 95, it will be a [[domestic breed|rabbit#breeds]].
 
-Cottontails can be lured with rabbit feed items, and bred with carrots. Unless lured, both sexes of cottontail are timid and will flee from the player. Wild cottontails are destructive, and if allowed access to farms, will destroy player crops and leave dead bushes behind.
+Cottontails can be lured with rabbit feed items, and bred with **carrots.** Unless lured, both sexes of cottontail are timid and will flee from the player. Wild cottontails are destructive, and if allowed access to farms, will destroy player crops and leave dead bushes behind.
 
 ## Care
 
@@ -18,7 +18,7 @@ Rabbits need to consume 1 food point every 12000 ticks (half of a minecraft day)
 
 If not well-cared for, rabbits will display black smoke particles. If neglected, rabbits will flee from the player. They will never attack the player, even if hit.
 
-Rabbits, including cottontails, are bred with [[carrots]]. While less dimorphic than other [[livestock]] mobs, male and female rabbits are different enough to be told apart. Female rabbits, or does, have a neck "ruff" called a dewlap, that they used to pull fur when making nests: bucks lack this. Rabbit bucks have a breeding cooldown of 18000 ticks, while does' breeding cooldown is affected by their [[growth rate stat|rabbit#growth rate]]. 
+Rabbits, including cottontails, are bred with **carrots**. While less dimorphic than other [[livestock]] mobs, male and female rabbits are different enough to be told apart. Female rabbits, or does, have a neck "ruff" called a dewlap, that they used to pull fur when making nests: bucks lack this. Rabbit bucks have a breeding cooldown of 18000 ticks, while does' breeding cooldown is affected by their [[growth rate stat|rabbit#growth rate]]. 
 
 Rabbits don't make idle noises, but scream when hit.
 
@@ -26,7 +26,7 @@ Rabbits can be color tagged with dye, and will be given a colored ear tag. Color
 
 ## Breeding
 
-Rabbits, including cottontails, are bred with [[carrots]]. Bucks have a breeding cooldown of 18000 ticks, while does' breeding cooldown is affected by their [[growth rate stat|rabbit#growth rate]]. Rabbits can only be bred when they are well-cared for, and when they are adults.
+Rabbits, including cottontails, are bred with **carrots**. Bucks have a breeding cooldown of 18000 ticks, while does' breeding cooldown is affected by their [[growth rate stat|rabbit#growth rate]]. Rabbits can only be bred when they are well-cared for, and when they are adults.
 
 When breeding, the parents' stats are averaged. There is a 20% chance that a stat will change in an offspring animal. 80% of this time, a stat will increase by 1, except tameness, which can increase by 1-10%. 20% of the time, a stat will decrease by 1, with tameness dropping by 1-5. 
 
