@@ -1,6 +1,8 @@
 **Rabbits** are a livestock mob added by Click For Hot Chicks.
 
-Chickens are a potential source of [[rabbit meat|livestock products#rabbit]], [[rabbit hides|livestock products#rabbit hide]], [[rabbit feet|livestock products#other]] and [[gelatin|livestock products#gelatin]].
+Rabbits are a potential source of [[rabbit meat|livestock products#rabbit]], [[rabbit hides|livestock products#rabbit hide]], [[rabbit feet|livestock products#other]] and [[gelatin|livestock products#gelatin]].
+
+[[Hutch blocks]] are intended for use with rabbits, as are the [[water bottle]] and [[food crock]]. 
 
 ## Spawning
 
