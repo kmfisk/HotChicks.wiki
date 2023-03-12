@@ -84,12 +84,27 @@ The breed of a cow is determined by biome. If an aurochs calf is born with tamen
 
 The color of a first-generation domestic cow will be random. A cross-breed cow has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
+### Angus
+**Angus** are a warm-weather beef cattle breed originating in Scotland. Hardy, adaptable and productive, they are a popular breed for beef production and beef cross breeding. Angus beef, especially from black angus cattle, is often considered a fancier option than other breeds.
+
+Angus are the most likely result in dense forest (biome dictionary: forest, dense) biomes, with an 80% chance to spawn from an aurochs breeding. 
+
+Angus come in two different colors: red and black. Angus cattle have a slight dewlap, and neither sex has horns.
+
+Angus cattle have solid meat, hide and growth stats, but poor milk yield. They are a single-purpose beef breed, and are fairly adaptable to different biomes: however, their productivity drops in biomes that are too hot or cold.
+
+The average stats of holstein cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|cow#carcass quality]]: 3
+* [[Hide quality|cow#hide quality]]: 4
+* [[Growth rate|cow#growth rate]]: 3
+* [[Milk yield|cow#milk yield]]: 1
+
 ### Holstein
-**Holsteins** are a warm-weather cattle breed originating in Holland: sometimes, they are called Friesian holsteins, or holsteiners. They are iconic black-and-white spotted dairy cows, and are the most popular milking breed in the world.
+**Holsteins** are a warm-weather dairy cattle breed originating in Holland: sometimes, they are called Friesian holsteins, or holsteiners. They are iconic black-and-white spotted dairy cows, and are the most popular milking breed in the world.
 
 Holsteins are the "default" classic cow breed, and are the most likely result in plains (biome dictionary: plains) biomes, with an 80% chance to spawn from an aurochs breeding. 
 
-Holsteins come in 4 spot types: skim, lowfat, whole and heavy.
+Holsteins come in 4 spot types: skim, lowfat, whole and heavy. Holstein bulls have horns, while cows don't.
 
 With an abysmal growth rate, average hide and carcass quality but fantastic milk yield, holsteins are an all-or-nothing dairy breed impractical for any other purpose. They are adaptable to a point, preferring temperate biomes, and have a debuff to their milk production and a cease in drops if they are too hot or cold.
 
