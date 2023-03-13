@@ -24,11 +24,11 @@ Cabbage can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Cabbage rolls]] | Raw Pork + [[Rice]] + Mushroom + Carrot + **Cabbage** | ![]() |
-| [[Kimchi]] | **Cabbage** + [[Peppers]] + [[Garlic]] | ![]() |
-| [[Pork cutlet]] | Raw Pork + Wheat + Egg + [[Rice]] + **Cabbage** | ![]() |
-| [[Chinese chicken salad]] | Bowl + Chicken + **Cabbage** + Carrot + [[Mandarin]] | ![]() |
-| [[Power salad]] | Bowl + [[Lettuce]] + [[Kale]] + **Cabbage** + [[Peppers]] + Egg | ![]() |
+| [[Cabbage rolls|foods#cabbage rolls]] | Raw Pork + [[Rice]] + Mushroom + Carrot + **Cabbage** | ![]() |
+| [[Kimchi|foods#kimchi]] | **Cabbage** + [[Peppers]] + [[Garlic]] | ![]() |
+| [[Pork cutlet|foods#pork cutlet]] | Raw Pork + Wheat + Egg + [[Rice]] + **Cabbage** | ![]() |
+| [[Chinese chicken salad|foods#chinese chicken salad]] | Bowl + Chicken + **Cabbage** + Carrot + [[Mandarin]] | ![]() |
+| [[Power salad|foods#power salad]] | Bowl + [[Lettuce]] + [[Kale]] + **Cabbage** + [[Peppers]] + Egg | ![]() |
 
 ### Trading
 Novice-level Farmer villagers have a chance to sell 4 cabbage for 1 emerald. They are currently the only way to obtain cabbages.
