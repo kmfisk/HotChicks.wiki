@@ -94,6 +94,8 @@ Unlike vanilla eggs, Hot Chicks eggs cannot be hatched by throwing them. They ar
 
 Dairy animals can be milked for a set number of **milk buckets** depending on their [[milk yield|cow#milk yield]] stat. A dairy animal must be bred before it can give milk, and after it "dries up," it must be bred again.
 
+Buckets of milk can be crafted into [[milk bottles|dairy#milk bottle]] for cooking [[foods]] and making other [[dairy products|dairy]]. 
+
 Currently, [[cows|cow]] are the only [[livestock]] animal that can be milked. 
 
 # Other
