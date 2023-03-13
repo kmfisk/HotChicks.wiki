@@ -55,6 +55,15 @@ Chicken carcass can be crafted into a set number of quarters per grade. The grad
 * **Choice** chicken carcasses will craft into three chicken quarters.
 * **Prime** chicken carcasses will craft into four chicken quarters.
 
+Chicken quarters, as an equivalent to vanilla chicken, are used in cooking several [[foods]].
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| [[Chicken salad\|foods#chicken salad]] | Bowl + **Cooked Chicken** + [[Lettuce]] + [[Apple\|red apple]] + [[Grapes]] | ![](https://i.imgur.com/9G2sMkU.png) |
+| [[Chinese chicken salad\|foods#chinese chicken salad]] | Bowl + **Cooked Chicken** + [[Cabbage]] + Carrot + [[Mandarin]] | ![](https://i.imgur.com/NreoUkV.png) |
+| [[Chicken noodle soop\|foods#chicken noodle soup]] | Water Bucket + **Raw Chicken** + Carrot + [[Peas]] + [[Garlic]] + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
+
+
 ### Rabbit
 | **Rabbit carcasses** |
 | :---: |
