@@ -115,6 +115,17 @@ Unlike vanilla eggs, Hot Chicks eggs cannot be hatched by throwing them. They ar
 * Blue eggs are produced by [[ameraucana|chicken#ameraucana]] chickens. Currently, they are the only breed that can lay blue eggs.
 * Chocolate eggs are produced by [[marans|chicken#marans]] chickens. Chocolate colored eggs are exclusive to the marans breed.
 
+All colors of chicken egg are used in [[cooking|foods]], with no functional difference between types. They cannot be eaten on their own, but are a widely used crafting ingredient.
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| [[Berry protein shake\|foods#berry protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Strawberry]] + [[Blueberries]] + Sweet Berries | ![](https://i.imgur.com/dQjZltQ.png) |
+| [[Creamsicle protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Orange]] + [[Grapefruit]] + [[Mandarin]] | ![](https://i.imgur.com/U0f6Bga.png) |
+| [[Key lime protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Lime]] + [[Citron]] | ![](https://i.imgur.com/Mp6fuSI.png) |
+| [[Peach mango protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Peach]] + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
+| [[Superfood protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/OFm5iR7.png) |
+
+
 # Milk
 **Milk** is a livestock product used to craft [[dairy]] items.
 
