@@ -71,6 +71,10 @@ A rabbit carcass can be crafted into a set number of quarters per grade. The gra
 ### Rabbit hide
 
 # Eggs
+| **Chicken eggs** |
+| :---: |
+| <img src="https://i.imgur.com/v7R711x.png" height="150px"> |
+
 **Eggs** are a produce item created by some livestock.
 
 Eggs are an efficient source of food, and are laid constantly by birds, even if they are not bred. Bird livestock with a high [[egg speed|chicken#egg speed]] may lay more than one egg per every in-game day, as long as they are well-cared for. They are ubiquitous in crafting [[cooked foods|foods]]. 
