@@ -18,7 +18,7 @@ To craft bottled milk, place a **milk bucket** in the crafting bench. Crafting b
 | :---: |
 | <img src="https://i.imgur.com/vM6DARF.png" height="125px"> |
 
-**Plant milk** is a [[plant-based alternative|vegan alternatives]] ingredient.
+**Plant milk** is a [[plant-based alternative|vegan alternative]] ingredient.
 
 Plant milk can be used in crafting [[food items|foods]] as a [[bottled milk|dairy#bottled milk]] substitute, but currently cannot be used to create [[butter|dairy#butter]] or [[cheese|dairy#cheese]].
 
