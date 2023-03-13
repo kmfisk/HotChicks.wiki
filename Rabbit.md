@@ -82,7 +82,7 @@ The breed of a rabbit is determined by biome. If an cottontail kit is born with 
 The color of a first-generation domestic rabbit will be random. A cross-breed rabbit has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### American chinchilla
-| **Silver American chinchilla buck** |
+| **Silver American chinchilla doe** |
 | :---: |
 | <img src="https://i.imgur.com/o4fL1lG.png" height="200px"> |
 
@@ -101,9 +101,9 @@ The average stats of American chinchillas (and the ones guaranteed for first-gen
 * [[Litter size|rabbit#litter size]]: 2
 
 ### California
-![](https://i.imgur.com/xq4ZmPG.png)
-
-_(himalayan California rabbit doe: credit SnazzyGator)_
+| **Himalayan California doe** |
+| :---: |
+| <img src="https://i.imgur.com/xq4ZmPG.png" height="200px"> |
 
 **California** rabbits are a hot-climate breed honed for meat production. With a good meat-to-bone ratio, a unique fur coat, and a workable temperament, they are a popular production breed as well as a house pet. They are sometimes known as California whites.
 
@@ -120,9 +120,9 @@ The average stats of California rabbits (and the ones guaranteed for first-gener
 * [[Litter size|rabbit#litter size]]: 2
 
 ### Dutch
-![](https://i.imgur.com/CeRZsfW.png)
-
-_(chocolate Dutch doe: credit Snazzygator)_
+| **Chocolate Dutch doe** |
+| :---: |
+| <img src="https://i.imgur.com/CeRZsfW.png" height="200px"> |
 
 **Dutch** rabbits are a warm-climate breed. They are rarely used in production, and instead, are a very popular pet or show breed. Dutch rabbits were once the most popular pet rabbit, until small dwarf breeds like the lionhead and miniature rex were developed.
 
@@ -139,9 +139,9 @@ The average stats for Dutch rabbits (and the ones guaranteed for first-generatio
 * [[Litter size|rabbit#litter size]]: 4
 
 ### Flemish giant
-![](https://i.imgur.com/kTiL4i9.png)
-
-_(blue Flemish doe: credit SnazzyGator)_
+| **Blue Flemish doe** |
+| :---: |
+| <img src="https://i.imgur.com/kTiL4i9.png" height="200px"> |
 
 **Flemish giant** rabbits are a cold-climate meat breed. They are the largest breed of domestic rabbit, with some adults growing to the size of a medium-breed dog. While large, bigger isn't always better, and due to their large bones they are impractical for production and often kept as farm novelties or pets.
 
@@ -158,9 +158,9 @@ The average stats for Flemish rabbits (and the ones guaranteed for first-generat
 * [[Litter size|rabbit#litter size]]: 1
 
 ### New Zealand
-![](https://i.imgur.com/DHyz9uq.png)
-
-_(red-eyed white New Zealand buck: credit SnazzyGator)_
+| **Red-eyed white New Zealand buck** |
+| :---: |
+| <img src="https://i.imgur.com/DHyz9uq.png" height="200px"> |
 
 **New Zealand** rabbits are a warm-climate meat breed. For both meat and fur farming, as well as laboratory animal and pet purposes, they are the most common rabbit breed in the world. Despite their name, these rabbits were developed in California.
 
@@ -177,9 +177,9 @@ The average stats New Zealands (and the ones guaranteed for first-generation rab
 * [[Litter size|rabbit#litter size]]: 1
 
 ### Rex
-![](https://i.imgur.com/fDE07Fs.png)
-
-_(black otter buck: credit SnazzyGator)_
+| **Black otter rex buck** |
+| :---: |
+| <img src="https://i.imgur.com/fDE07Fs.png" height="200px"> |
 
 **Rex** rabbits are a cold-climate fur breed. They are bred for a uniquely dense, soft and short fur coat, which is extremely valuable. Rex rabbits lose their special fur if crossbred. They are popular as pets and show rabbits.
 
