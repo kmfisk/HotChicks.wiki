@@ -76,10 +76,21 @@ A rabbit carcass can be crafted into a set number of quarters per grade. The gra
 Chicken eggs come in five colors: white, brown, green, blue and chocolate. 
 
 # Milk
+**Milk** is a livestock product used to craft [[dairy]] items.
+
+Dairy animals can be milked for a set number of **milk buckets** depending on their [[milk yield|cow#milk yield]] stat. A dairy animal must be bred before it can give milk, and after it "dries up," it must be bred again.
+
+Currently, [[cows]] are the only [[livestock]] animal that can be milked. 
 
 # Other
 ### Feathers
 ***Feathers*** are dropped by bird livestock.
 
+[[Chickens|chicken]] drop 0-2 feather items when killed. 
+
 ### Gelatin
 ***Gelatin*** is an item dropped by most livestock animals.
+
+All [[livestock]] animals have a 25% chance to drop 1-2 gelatin on death. [[Cows|cow]] drop more than small livestock like [[chickens|chicken]] and [[rabbits]].
+
+Gelatin is used in crafting [[glue]], as well as in some [[foods]].
