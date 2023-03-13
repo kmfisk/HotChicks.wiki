@@ -1,6 +1,16 @@
+**Fruit trees** are a mechanic in Click For Hot Chicks. They are used to grow [[fruit]] for player consumption and cooking.
+
+Fruit trees can be grown from fruit tree seeds. A fruit tree seed can be crafted with 2 of any tree fruit in the crafting bench. Fruit tree seeds can be placed on dirt, grass, or gravel to create a sapling, which will eventually grow into a tree.
+
+| **Red apple seed ** |
+| :---: |
+| <img src="![image](![image](https://user-images.githubusercontent.com/54163331/224819052-cbac116e-e75c-47f7-940d-e21011d4deb4.png))" height="200px"> |
+
 Fruit leaves can be right-clicked to harvest 1-2 fruit items from them, which reverts the leaves back to stage 0.
 
-#### [[Apple]]
+## Fruit trees
+
+#### [[Red apple]]
 * Natural spawns: occasionally in forests *(Biome dictionary type: forest, excluding savanna, coniferous, jungle, wet)*
 * Uses Oak log and Apple Leaves
 * Fairly tall, “spready” large tree with some horizontal branches and leaves
@@ -15,7 +25,7 @@ Fruit leaves can be right-clicked to harvest 1-2 fruit items from them, which re
 * Uses Acacia log and Mango leaves
 * Large, tall and wide-growing tree with horizontal branches
 
-#### [[Pomegranate]
+#### [[Pomegranate]]
 * Natural spawn: very rarely in jungles and savannas *(Biome dictionary type: jungle; or savanna)*
 * Uses Dark Oak log and Pomegranate leaves
 * Short (about the same height as a large-ish vanilla oak tree) tree with very wide, spreading foliage and branches, even moreso than acacia
@@ -24,6 +34,8 @@ Fruit leaves can be right-clicked to harvest 1-2 fruit items from them, which re
 * Natural spawn: occasionally in jungles and savannas *(Biome dictionary type: jungle; or savanna)*
 * Uses Oak wood and Fig leaves
 * Small, short tree (same size as a vanilla oak) with compact foliage
+
+## Citrus trees
 
 #### [[Citron]]
 * Natural spawn: occasionally in savannas *(Biome dictionary type: savanna)*
