@@ -65,7 +65,7 @@ The breeding cooldown listed is only for hens. Roosters always have an 18000 tic
 
 **Egg speed** affects how often chickens lay eggs. 
 
-Chickens will still lay eggs if they are not bred, but they will not be fertile. These eggs can be collected by the player, stacked for storage, and used in cooking [[food items]]. 
+Chickens will still lay eggs if they are not bred, but they will not be fertile. These eggs can be collected by the player, stacked for storage, and used in cooking [[foods]]. 
 
 If bred, the next egg a chicken lays will carry data to hatch a chick in a [[nest]]. 
 
@@ -79,7 +79,7 @@ If bred, the next egg a chicken lays will carry data to hatch a chick in a [[nes
 
 **Egg color** is a purely aesthetic stat that affects the color of an [[egg|livestock products#egg]] laid by a hen.
 
-Egg color does not affect the usability or edibility of an egg. All colored eggs can be cooked in the same recipes. Like other stats, egg color is a trait that can be passed on by crossbreeding.
+Egg color does not affect the usability or edibility of an egg. All colored eggs can be cooked in the same [[recipes|foods]]. Like other stats, egg color is a trait that can be passed on by crossbreeding.
 
 There are five chicken egg colors available in Click For Hot Chicks. White, brown, blue, green and chocolate eggs are obtainable, with white and brown being the most common.
 
