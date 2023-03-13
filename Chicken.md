@@ -91,7 +91,6 @@ The breed of a chicken is determined by biome. If a junglefowl chick is born wit
 The color of a first-generation domestic chicken will be random. A cross-breed chicken has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### Ameraucana
-| **Cabbage** |
 | --- |
 | <img src="https://i.imgur.com/A3b0UHd.png" height="200px"> |
 
