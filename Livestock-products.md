@@ -2,6 +2,10 @@
 
 ### Beef
 ### Chicken
+| **Chicken carcasses** |
+| :---: |
+| <img src="https://i.imgur.com/cPqvPmG.png" height="200px"> |
+
 ### Rabbit
 
 # Hides
@@ -9,6 +13,9 @@
 ### Rabbit hide
 
 # Eggs
+**Eggs** are a produce item created by some livestock.
+
+Chicken eggs come in five colors: white, brown, green, blue and chocolate. 
 
 # Milk
 
