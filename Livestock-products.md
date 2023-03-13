@@ -12,10 +12,34 @@ Meat drops are split into five grades: **poor, fair, good, choice and prime.** T
 | :---: |
 | <img src="https://i.imgur.com/dPV9RDV.png" height="150px"> |
 
+**Beef primals** are dropped by [[cows|cow]]. 
+
+Beef primals can be crafted into *beef steaks*, which are Hot Chicks' equivalent of raw steak. Beef steaks can be cooked and eaten for 8 hunger points (4) shanks, with a high 0.8 saturation. They can also be used in [[cooked foods]].
+
+Beef primals can be crafted into a set number of steaks per grade. The grade of primal dropped corresponds directly to a [[cow's|cow]] [[carcass quality|cow#carcass quality]] stat.
+
+* **Poor** beef primals will disintegrate into two *rotten flesh**.
+* **Fair** beef primals will craft into two beef steaks.
+* **Good** beef primals will craft into four beef steaks.
+* **Choice** beef primals will craft into six beef steaks.
+* **Prime** beef primals will craft into eight beef steaks.
+
 ### Chicken
 | **Chicken carcasses** |
 | :---: |
 | <img src="https://i.imgur.com/cPqvPmG.png" height="150px"> |
+
+**Chicken carcasses** are dropped by [[chickens|chicken]]. 
+
+Chicken carcasses can be crafted into *chicken quarters*, which are Hot Chicks' equivalent of raw chicken. Chicken quarters can be cooked and eaten for 6 hunger points (3) shanks, with an average 0.6 saturation. They can also be used in [[cooked foods]].
+
+Chicken carcass can be crafted into a set number of quarters per grade. The grade of carcass dropped corresponds directly to a [[chickens's|chicken]] [[carcass quality|chicken#carcass quality]] stat.
+
+* **Poor** chicken carcasses will disintegrate into two *rotten flesh**.
+* **Fair** chicken carcasses will craft into one chicken quarter.
+* **Good** chicken carcasses will craft into two chicken quarters.
+* **Choice** chicken carcasses will craft into three chicken quarters.
+* **Prime** chicken carcasses will craft into four chicken quarters.
 
 ### Rabbit
 | **Rabbit carcasses** |
