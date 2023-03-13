@@ -24,7 +24,7 @@ Beef primals can be crafted into *beef steaks*, which are Hot Chicks' equivalent
 
 Beef primals can be crafted into a set number of steaks per grade. The grade of primal dropped corresponds directly to a [[cow's|cow]] [[carcass quality|cow#carcass quality]] stat.
 
-* **Poor** beef primals will disintegrate into two *rotten flesh**.
+* **Poor** beef primals will disintegrate into two **rotten flesh**.
 * **Fair** beef primals will craft into two beef steaks.
 * **Good** beef primals will craft into four beef steaks.
 * **Choice** beef primals will craft into six beef steaks.
@@ -41,7 +41,7 @@ Chicken carcasses can be crafted into *chicken quarters*, which are Hot Chicks' 
 
 Chicken carcass can be crafted into a set number of quarters per grade. The grade of carcass dropped corresponds directly to a [[chickens's|chicken]] [[carcass quality|chicken#carcass quality]] stat.
 
-* **Poor** chicken carcasses will disintegrate into two *rotten flesh**.
+* **Poor** chicken carcasses will disintegrate into two **rotten flesh**.
 * **Fair** chicken carcasses will craft into one chicken quarter.
 * **Good** chicken carcasses will craft into two chicken quarters.
 * **Choice** chicken carcasses will craft into three chicken quarters.
@@ -60,7 +60,7 @@ Rabbit meat has the unique property of being a crafting equivalent to [[chicken 
 
 A rabbit carcass can be crafted into a set number of quarters per grade. The grade of carcass dropped corresponds directly to a [[rabbit's|rabbit]] [[carcass quality|rabbit#carcass quality]] stat.
 
-* **Poor** rabbit carcasses will disintegrate into two *rotten flesh**.
+* **Poor** rabbit carcasses will disintegrate into two **rotten flesh**.
 * **Fair** rabbit carcasses will craft into one chicken quarter.
 * **Good** rabbit carcasses will craft into two chicken quarters.
 * **Choice** rabbit carcasses will craft into three chicken quarters.
