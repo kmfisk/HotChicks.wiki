@@ -124,6 +124,9 @@ All colors of chicken egg are used in [[cooking|foods]], with no functional diff
 | [[Key lime protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Lime]] + [[Citron]] | ![](https://i.imgur.com/Mp6fuSI.png) |
 | [[Peach mango protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Peach]] + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
 | [[Superfood protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/OFm5iR7.png) |
+| [[Farmer's breakfast\|foods#farmer's breakfast]] | Raw Porkchop + **2x Egg** + Bread + any fruit | ![](https://i.imgur.com/MmEtc8B.png) |
+| [[Pavlova\|foods#pavlova]] | **2x Egg** + [[Strawberry]] + [[Kiwi]] + Sugar + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/5TFgdbQ.png) |
+| [[Shakshuka\|foods#shakshuka]] | **2x Egg** + [[Tomato]] + [[Peppers]] + [[Garlic]] | ![](https://i.imgur.com/5TFgdbQ.png) |
 
 
 # Milk
