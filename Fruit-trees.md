@@ -2,11 +2,13 @@
 
 Fruit trees can be grown from fruit tree seeds. A fruit tree seed can be crafted with 2 of any tree fruit in the crafting bench. Fruit tree seeds can be placed on dirt, grass, or gravel to create a sapling, which will eventually grow into a tree.
 
-| **Red apple seed ** |
+| **Red apple seed** |
 | :---: |
-| <img src="![image](![image](https://user-images.githubusercontent.com/54163331/224819052-cbac116e-e75c-47f7-940d-e21011d4deb4.png))" height="200px"> |
+| <img src="https://i.imgur.com/p7KuRyD.png" height="200px"> |
 
-Fruit leaves can be right-clicked to harvest 1-2 fruit items from them, which reverts the leaves back to stage 0.
+When grown, a fruit tree will generate with some "normal" leaves, as well as fruit leaves, which actually grow fruit. Fruit leaves can be right-clicked to harvest 1-2 fruit items from them, which reverts the leaves back to stage 0.
+
+Fruiting leaves can be harvested with shears, and used to build custom trees or grafts.
 
 ## Fruit trees
 
