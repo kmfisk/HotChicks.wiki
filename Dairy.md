@@ -3,7 +3,7 @@
 ## Bottled milk
 | **Bottled milk** |
 | :---: |
-| <img src="https://i.imgur.com/VDExRiF.png" height="200px"> |
+| <img src="https://i.imgur.com/VDExRiF.png" height="125px"> |
 
 **Bottled milk** is an item used in [[food|foods]] crafting. It also allows players to store milk without wasting an iron bucket.
 
@@ -16,7 +16,7 @@ To craft bottled milk, place a **milk bucket** in the crafting bench. Crafting b
 ### Plant milk
 | **Plant milk** |
 | :---: |
-| <img src="https://i.imgur.com/vM6DARF.png" height="200px"> |
+| <img src="https://i.imgur.com/vM6DARF.png" height="125px"> |
 
 **Plant milk** is a [[plant-based alternative|vegan alternatives]] ingredient.
 
