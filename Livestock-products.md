@@ -73,14 +73,20 @@ A rabbit carcass can be crafted into a set number of quarters per grade. The gra
 # Eggs
 **Eggs** are a produce item created by some livestock.
 
-Chicken eggs come in five colors: white, brown, green, blue and chocolate. 
+**Chicken** eggs come in five colors: white, brown, green, blue and chocolate. All colors of chicken egg are functionally identical in crafting, but are a fun novelty for players to collect. In custom multiplayer servers, server owners may also want to set higher sale values for more specialty colors.
+
+* White eggs are produced by [[leghorn|chicken#leghorn]], [[barred rock|chicken#barred rock]] and [[silkie|chicken#silkie]] chickens.
+* Brown eggs are produced by [[Rhode Island red|chicken#rhode island red]] and [[orpington|chicken#orpington]] chickens.
+* Green eggs are produced by [[olive egger|chicken#olive egger]] chickens. Currently, they are the only breed that can lay green eggs.
+* Blue eggs are produced by [[ameraucana|chicken#ameraucana]] chickens. Currently, they are the only breed that can lay blue eggs.
+* Chocolate eggs are produced by [[marans|chicken#marans]] chickens. Chocolate colored eggs are exclusive to the marans breed.
 
 # Milk
 **Milk** is a livestock product used to craft [[dairy]] items.
 
 Dairy animals can be milked for a set number of **milk buckets** depending on their [[milk yield|cow#milk yield]] stat. A dairy animal must be bred before it can give milk, and after it "dries up," it must be bred again.
 
-Currently, [[cows]] are the only [[livestock]] animal that can be milked. 
+Currently, [[cows|cow]] are the only [[livestock]] animal that can be milked. 
 
 # Other
 ### Feathers
