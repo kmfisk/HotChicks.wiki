@@ -2,9 +2,9 @@
 | --- |
 | <img src="https://user-images.githubusercontent.com/36017380/221632998-d86992b3-4a5c-466b-a3be-f29e8fc86eac.gif" height="200px"> |
 
-Cabbage is a [[crop]] added by Click For Hot Chicks. 
+Cabbage is a [[crop|crops]] added by Click For Hot Chicks. 
 
-Cabbage is considered a [[basic crop]], which means it follows basic vanilla crop mechanics: it is planted on farmland, with 4 distinct stages. Mature cabbage crops yield 2-5 cabbage items when broken by the player, which can then be eaten or used in [[cooking|foods]].
+Cabbage is considered a [[basic crop|crops#basic crop]], which means it follows basic vanilla crop mechanics: it is planted on farmland, with 4 distinct stages. Mature cabbage crops yield 2-5 cabbage items when broken by the player, which can then be eaten or used in [[cooking|foods]].
 
 [[Rabbits|rabbit]] find and eat fully grown crops, destroying the crop entirely.
 
