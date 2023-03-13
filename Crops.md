@@ -1,3 +1,7 @@
+**Crops** are a major focus of Click For Hot Chicks.
+
+Hot Chicks adds several farmable food crops for players to use in [[cooking|foods]], [[livestock]] feeding, and decor. 
+
 ## Basic crops
 Vanilla crop mechanics. Produces average 3 crop items at full harvest.
 
