@@ -85,6 +85,8 @@ A rabbit carcass can be crafted into a set number of quarters per grade. The gra
 
 As an equivalent to vanilla rabbit meat, rabbit quarters can be used in cooking several [[dishes|foods]].
 
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
 | [[Braised rabbit\|foods#braised rabbit]] | Water Bucket + **Raw Rabbit** + Carrot + [[Mushroom]] + [[Peppers]] + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/nIjyftg.png) |
 | [[Rabbit tacos\|foods#rabbit tacos]] | **Raw Rabbit** + 2x [[Corn]] + [[Lettuce]] + Carrot + [[Lime]] | ![](https://i.imgur.com/GMD6EBM.png) |
 
