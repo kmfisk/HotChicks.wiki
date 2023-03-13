@@ -14,7 +14,7 @@ Meat drops are split into five grades: **poor, fair, good, choice and prime.** T
 
 **Beef primals** are dropped by [[cows|cow]]. 
 
-Beef primals can be crafted into *beef steaks*, which are Hot Chicks' equivalent of raw steak. Beef steaks can be cooked and eaten for 8 hunger points (4) shanks, with a high 0.8 saturation. They can also be used in [[cooked foods]].
+Beef primals can be crafted into *beef steaks*, which are Hot Chicks' equivalent of raw steak. Beef steaks can be cooked and eaten for 8 hunger points (4) shanks, with a high 0.8 saturation. They can also be used in [[cooked foods|foods]].
 
 Beef primals can be crafted into a set number of steaks per grade. The grade of primal dropped corresponds directly to a [[cow's|cow]] [[carcass quality|cow#carcass quality]] stat.
 
@@ -31,7 +31,7 @@ Beef primals can be crafted into a set number of steaks per grade. The grade of 
 
 **Chicken carcasses** are dropped by [[chickens|chicken]]. 
 
-Chicken carcasses can be crafted into *chicken quarters*, which are Hot Chicks' equivalent of raw chicken. Chicken quarters can be cooked and eaten for 6 hunger points (3) shanks, with an average 0.6 saturation. They can also be used in [[cooked foods]].
+Chicken carcasses can be crafted into *chicken quarters*, which are Hot Chicks' equivalent of raw chicken. Chicken quarters can be cooked and eaten for 6 hunger points (3) shanks, with an average 0.6 saturation. They can also be used in [[cooked foods|foods]].
 
 Chicken carcass can be crafted into a set number of quarters per grade. The grade of carcass dropped corresponds directly to a [[chickens's|chicken]] [[carcass quality|chicken#carcass quality]] stat.
 
@@ -45,6 +45,18 @@ Chicken carcass can be crafted into a set number of quarters per grade. The grad
 | **Rabbit carcasses** |
 | :---: |
 | <img src="https://i.imgur.com/KY6SASV.png" height="150px"> |
+
+**Rabbit carcasses** are dropped by [[rabbits|rabbit]]. 
+
+Rabbit carcasses can be crafted into *rabbit quarters*, which are Hot Chicks' equivalent of raw rabbit. Rabbit quarters can be cooked and eaten for 5 hunger points (2.5) shanks, with an average 0.6 saturation. They can also be used in [[cooked foods|foods]]. Rabbit meat has the unique property of being a crafting equivalent to [[chicken meat|livestock products#chicken]], and a raw rabbit quarter can be swapped for a chicken quarter in any recipe.
+
+A rabbit carcass can be crafted into a set number of quarters per grade. The grade of carcass dropped corresponds directly to a [[rabbit's|rabbit]] [[carcass quality|rabbit#carcass quality]] stat.
+
+* **Poor** rabbit carcasses will disintegrate into two *rotten flesh**.
+* **Fair** rabbit carcasses will craft into one chicken quarter.
+* **Good** rabbit carcasses will craft into two chicken quarters.
+* **Choice** rabbit carcasses will craft into three chicken quarters.
+* **Prime** rabbit carcasses will craft into four chicken quarters.
 
 # Hides
 ### Cowhide
