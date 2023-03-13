@@ -190,7 +190,7 @@ The average stats of jersey cattle (and the ones guaranteed for first-generation
 * [[Milk yield|cow#milk yield]]: 3
 
 ### Lakenvelder
-**Lakenvelder** are a cold-weather Swiss dairy cattle breed. Hardy, long-lived and uniquely marked, these cows are often mistaken for Galloways, a similar meat-focused breed. The first person to import Dutch belted cattle to the United States was P. T. Barnum, of travelling circus fame.
+**Lakenvelder** are a cold-weather Dutch dairy cattle breed. Hardy, long-lived and uniquely marked, these cows are often mistaken for Galloways, a similar meat-focused breed. The first person to import Dutch belted cattle to the United States was P. T. Barnum, of travelling circus fame.
 
 Lakenvelders are the most likely result in extreme hills (biome dictionary: mountain, excluding hot) biomes, with an 80% chance to spawn from an aurochs breeding. 
 
