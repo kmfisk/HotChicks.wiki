@@ -107,6 +107,6 @@ Currently, [[cows|cow]] are the only [[livestock]] animal that can be milked.
 ### Gelatin
 ***Gelatin*** is an item dropped by most livestock animals.
 
-All [[livestock]] animals have a 25% chance to drop 1-2 gelatin on death. [[Cows|cow]] drop more than small livestock like [[chickens|chicken]] and [[rabbits]].
+All [[livestock]] animals have a 25% chance to drop 1-2 gelatin on death. [[Cows|cow]] drop more than small livestock like [[chickens|chicken]] and [[rabbits|rabbit]].
 
 Gelatin is used in crafting [[glue]], as well as in some [[foods]].
