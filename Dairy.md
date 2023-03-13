@@ -36,7 +36,7 @@ As of the open beta, butter is not obtainable in survival.
 ## Cheese
 | **Soft Cheese and Hard Cheese** |
 | :---: |
-| <img src="hhttps://i.imgur.com/Y7z9h6m.png" height="200px"> |
+| <img src="https://i.imgur.com/Y7z9h6m.png" height="200px"> |
 
 **Cheese** is a dairy product, both edible on its own and used in [[cooking|foods]]. 
 
