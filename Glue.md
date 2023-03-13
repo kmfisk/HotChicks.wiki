@@ -1,4 +1,4 @@
-| **Gelatin** |
+| **Glue** |
 | :---: |
 | <img src="https://i.imgur.com/fCnIMbj.png" height="150px"> |
 
