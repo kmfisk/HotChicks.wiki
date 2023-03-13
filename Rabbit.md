@@ -82,9 +82,9 @@ The breed of a rabbit is determined by biome. If an cottontail kit is born with 
 The color of a first-generation domestic rabbit will be random. A cross-breed rabbit has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### American chinchilla
-![](https://i.imgur.com/o4fL1lG.png2)
-
-_(silver American chinchilla buck: credit SnazzyGator)_
+| **Silver American chinchilla buck** |
+| :---: |
+| <img src="https://i.imgur.com/o4fL1lG.png" height="200px"> |
 
 **American chinchilla** rabbits are a cold-climate breed. They have been selectively bred for fur production to resemble chinchillas, and reduce the strain on the then-endangered species. They are large, easygoing rabbits with soft, ticked fur. Rabbit keepers often call them "amchins."
 
