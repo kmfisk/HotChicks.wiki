@@ -92,7 +92,7 @@ The color of a first-generation domestic chicken will be random. A cross-breed c
 
 ### Ameraucana
 | **Wheaten ameraucana rooster** |
-| --- |
+| :---: |
 | <img src="https://i.imgur.com/A3b0UHd.png" height="200px"> |
 
 **Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
