@@ -125,7 +125,9 @@ All colors of chicken egg are used in [[cooking|foods]], with no functional diff
 | [[Peach mango protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Peach]] + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
 | [[Superfood protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/OFm5iR7.png) |
 | [[Farmer's breakfast\|foods#farmer's breakfast]] | Raw Porkchop + **2x Egg** + Bread + any fruit | ![](https://i.imgur.com/MmEtc8B.png) |
-| [[Pavlova\|foods#pavlova]] | **2x Egg** + [[Strawberry]] + [[Kiwi]] + Sugar + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/5TFgdbQ.png) |
+| [[Pavlova\|foods#pavlova]] | **2x Egg** + [[Strawberry]] + [[Kiwi]] + Sugar + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/FXcJH98.png) |
+| [[Pork cutlet\|foods#pork cutlet]] | Raw Pork + Wheat + **Egg** + [[Rice]] + [[Cabbage]] | ![](https://i.imgur.com/5TFgdbQ.png) |
+| [[Power salad\|foods#power salad]] | Bowl + [[Lettuce]] + [[Kale]] + [[Cabbage]] + [[Peppers]] + **Egg** | ![](https://i.imgur.com/CYNIC8r.png) |
 | [[Shakshuka\|foods#shakshuka]] | **2x Egg** + [[Tomato]] + [[Peppers]] + [[Garlic]] | ![](https://i.imgur.com/5TFgdbQ.png) |
 
 
@@ -134,7 +136,7 @@ All colors of chicken egg are used in [[cooking|foods]], with no functional diff
 
 Dairy animals can be milked for a set number of **milk buckets** depending on their [[milk yield|cow#milk yield]] stat. A dairy animal must be bred before it can give milk, and after it "dries up," it must be bred again.
 
-Buckets of milk can be crafted into [[milk bottles|dairy#milk bottle]] for cooking [[foods]] and making other [[dairy products|dairy]]. 
+Buckets of milk must be crafted into [[milk bottles|dairy#milk bottle]] for cooking [[foods]] and making other [[dairy products|dairy]]. 
 
 Currently, [[cows|cow]] are the only [[livestock]] animal that can be milked. 
 
