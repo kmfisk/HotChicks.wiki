@@ -13,6 +13,21 @@ To craft bottled milk, place a **milk bucket** in the crafting bench. Crafting b
 | :---: |
 | <img src="https://i.imgur.com/TO6BMEl.png" height="200px"> |
 
+Bottled milk can be consumed by the player for for 2 hunger points (1 shank) with a 0.2 saturation.
+
+Bottled milk is also a common ingredient in [[cooking|foods]].
+
+| [[Berry protein shake\|foods#berry protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Strawberry]] + [[Blueberries]] + Sweet Berries | ![](https://i.imgur.com/dQjZltQ.png) |
+| [[Creamsicle protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Orange]] + [[Grapefruit]] + [[Mandarin]] | ![](https://i.imgur.com/U0f6Bga.png) |
+| [[Key lime protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Lemon]] + [[Lime]] + [[Citron]] | ![](https://i.imgur.com/Mp6fuSI.png) |
+| [[Peach mango protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Lemon]] + [[Peach]] + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
+| [[Superfood protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Blueberries]] + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/OFm5iR7.png) |
+| [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x Raw Beef + **Bottled Milk** + 2x [[Mushroom]] + [[Garlic]] + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
+| [[Braised rabbit\|foods#braised rabbit]] | Water Bucket + Raw Rabbit + Carrot + [[Mushroom]] + [[Peppers]] + **Bottled Milk** | ![](https://i.imgur.com/nIjyftg.png) |
+| [[Oatmeal\|foods#oatmeal]] | Bowl + **Bottled Milk** + [[Oats]] + any fruit | ![](https://i.imgur.com/DQp344Q.png) |
+| [[Pavlova\|foods#pavlova]] | 2x Egg + [[Strawberry]] + [[Kiwi]] + Sugar + **Bottled Milk** | ![](https://i.imgur.com/FXcJH98.png) |
+| [[Potato soup\|foods#potato soup]] | Potato + Carrot + [[Garlic]] + **Bottled Milk** + [[Soft Cheese\|dairy#cheese]] | ![](https://i.imgur.com/FXcJH98.png) |
+
 ### Plant milk
 | **Plant milk** |
 | :---: |
