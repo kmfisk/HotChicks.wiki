@@ -29,6 +29,10 @@ Plant milk can be crafted with **8x [[peas]], [[oats]] or [[rice]] around a buck
 | <img src="https://i.imgur.com/p08JHZ3.png" height="200px"> |
 
 ## Butter
+| **Butter** |
+| :---: |
+| <img src="https://i.imgur.com/PJF6Ts4.png" height="125px"> |
+
 **Butter** is a dairy product used in [[cooking|foods]].
 
 As of the open beta, butter is not obtainable in survival.
