@@ -48,7 +48,9 @@ Chicken carcass can be crafted into a set number of quarters per grade. The grad
 
 **Rabbit carcasses** are dropped by [[rabbits|rabbit]]. 
 
-Rabbit carcasses can be crafted into *rabbit quarters*, which are Hot Chicks' equivalent of raw rabbit. Rabbit quarters can be cooked and eaten for 5 hunger points (2.5) shanks, with an average 0.6 saturation. They can also be used in [[cooked foods|foods]]. Rabbit meat has the unique property of being a crafting equivalent to [[chicken meat|livestock products#chicken]], and a raw rabbit quarter can be swapped for a chicken quarter in any recipe.
+Rabbit carcasses can be crafted into *rabbit quarters*, which are Hot Chicks' equivalent of raw rabbit. Rabbit quarters can be cooked and eaten for 5 hunger points (2.5) shanks, with an average 0.6 saturation. They can also be used in [[cooked foods|foods]]. 
+
+Rabbit meat has the unique property of being a crafting equivalent to [[chicken meat|livestock products#chicken]], and a raw rabbit quarter can be swapped for a chicken quarter in any recipe. Since rabbit quarters provide less hunger shanks than chicken when eaten plain, it is advantageous to use them in cooking instead.
 
 A rabbit carcass can be crafted into a set number of quarters per grade. The grade of carcass dropped corresponds directly to a [[rabbit's|rabbit]] [[carcass quality|rabbit#carcass quality]] stat.
 
