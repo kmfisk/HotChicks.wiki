@@ -1,6 +1,10 @@
 # Meat
 
 ### Beef
+| **Beef primals** |
+| :---: |
+| <img src="https://i.imgur.com/dPV9RDV.png" height="150px"> |
+
 ### Chicken
 | **Chicken carcasses** |
 | :---: |
