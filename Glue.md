@@ -6,7 +6,7 @@
 
 Glue is a crafting alternative to **slimeballs**, which may be difficult for players to find, or impossible in peaceful mode.
 
-Four glue can be crafted with **1x wheat and 1x [[gelatin|livestock products#gelatin]].**
+Four glue can be crafted with **1x wheat and 1x [[gelatin|livestock products#other]].**
 
 | **4x Glue** |
 | :---: |
