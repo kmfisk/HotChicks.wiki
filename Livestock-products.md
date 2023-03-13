@@ -7,6 +7,9 @@
 | <img src="https://i.imgur.com/cPqvPmG.png" height="200px"> |
 
 ### Rabbit
+| **Rabbit carcasses** |
+| :---: |
+| <img src="https://i.imgur.com/KY6SASV.png" height="200px"> |
 
 # Hides
 ### Cowhide
