@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/RHYC539.png)
-_(a coop full of chickens: credit RaliaTheWolf)_
+_(a coop full of chickens: credit RaliaTheWolf. all breed images on this page credit SnazzyGator)_
 
 **Chickens** are a livestock mob added by Click For Hot Chicks.
 
@@ -91,11 +91,9 @@ The breed of a chicken is determined by biome. If a junglefowl chick is born wit
 The color of a first-generation domestic chicken will be random. A cross-breed chicken has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### Ameraucana
-| **Wheaten Ameraucana rooster** |
+| **Wheaten ameraucana rooster** |
 | --- |
 | <img src="https://i.imgur.com/A3b0UHd.png" height="200px"> |
-
-_(credit SnazzyGator)_
 
 **Ameraucana** are a warm-weather chicken breed with origins in South American indigenous birds and hardy American dual-purpose birds. They have a short comb, stocky body type, and a gentle, easygoing personality. The most notable traits of ameraucana chickens are their fluffy beard feathers on both sexes, and their blue eggs.
 
@@ -116,8 +114,6 @@ The average stats of ameraucana chickens (and the ones guaranteed for first-gene
 | --- |
 | <img src="https://i.imgur.com/KR5rWrZ.png" height="200px"> |
 
-_(credit SnazzyGator)_
-
 **Barred rocks** are a cold-weather chicken breed, bred for the rough weather and extreme winters of the Northeast united states. Big, heavy-set and hardy, they are amicable but strong-spirited birds. They are notable for their "jail stripes," which they get their name from.
 
 Barred rock chickens are the most likely result in extreme hills (biome dictionary: forest, dense) biomes, with an 80% chance to spawn from a junglefowl breeding. 
@@ -137,8 +133,6 @@ The average stats of barred rock chickens (and the ones guaranteed for first-gen
 | --- |
 | <img src="https://i.imgur.com/xpGomYk.png" height="200px"> |
 
-_(credit SnazzyGator)_
-
 **Leghorns** are a hot-weather chicken breed, named after Livorno, Italy were they were first exported. Leghorns are a small, sleek chicken breed which can be flighty and known for escaping enclosures. 
 
 Leghorns are the "default" white chicken, and are the most likely result in plains (biome dictionary: plains, excluding hot, cold) biomes, with an 80% chance to spawn from a junglefowl breeding. 
@@ -154,9 +148,9 @@ The average stats of leghorn chickens (and the ones guaranteed for first-generat
 * [[Egg speed|chicken#egg speed]]: 4
 
 ### Marans
-![](https://i.imgur.com/6PWCRqH.png)
-
-_(golden cuckoo marans rooster: credit SnazzyGator)_
+| **Gold cuckoo marans rooster** |
+| --- |
+| <img src="https://i.imgur.com/6PWCRqH.png" height="200px"> |
 
 **Marans** are a hot-weather chicken breed, named after the port city of Marans, France where they were developed. They come in two different pattern types: black and cuckoo. Marans also lay unique "chocolate" colored eggs.
 
@@ -173,9 +167,9 @@ The average stats of marans chickens (and the ones guaranteed for first-generati
 * [[Egg speed|chicken#egg speed]]: 2
 
 ### Olive egger
-![](https://i.imgur.com/4WRole4.png)
-
-_(blue wheaten olive egger rooster: credit SnazzyGator)_
+| **Blue wheaten olive egger rooster** |
+| --- |
+| <img src="https://i.imgur.com/4WRole4.png" height="200px"> |
 
 **Olive egger** is a term for a warm-weather mix between an [[ameraucana|chicken#ameraucana]] and any other breed or breeds. They generally are bred as a way to introduce interesting [[egg|livestock products#eggs]] into a small-scale flock, but also usually inherit some of the good-natured personality and unique looks of ameraucana parents.
 
@@ -192,9 +186,9 @@ The average stats of olive egger chickens (and the ones guaranteed for first-gen
 * [[Egg speed|chicken#egg speed]]: 1
 
 ### Orpington
-![](https://i.imgur.com/K7i25ZK.png)
-
-_(buff orpington rooster: credit SnazzyGator)_
+| **Buff orpington rooster** |
+| --- |
+| <img src="https://i.imgur.com/K7i25ZK.png" height="200px"> |
 
 **Orpingtons** are a warm-weather chicken breed originating in the South of England. Known for their large size, sweet personalities, and exceptionally fluffy shape, they are a popular pet for backyard farmers and easy dual-purpose bird.
 
@@ -211,9 +205,9 @@ The average stats of orpington chickens (and the ones guaranteed for first-gener
 * [[Egg speed|chicken#egg speed]]: 1
 
 ### Rhode island red
-![](https://i.imgur.com/jnWdbdI.png)
-
-_(light red rhode island red rooster: credit SnazzyGator)_
+| **Light red Rhode Island rooster** |
+| --- |
+| <img src="https://i.imgur.com/jnWdbdI.png" height="200px"> |
 
 **Rhode island reds** are a warm-weather chicken breed originating the Northeastern united states. A good dual-purpose breed with a good temperament, adaptable nature and iconic look, they are a classic chicken breed for large farms and hobbyists alike.
 
@@ -230,9 +224,9 @@ The average stats of rhode island chickens (and the ones guaranteed for first-ge
 * [[Egg speed|chicken#egg speed]]: 2
 
 ### Sikie
-![](https://i.imgur.com/aESwZk6.png)
-
-_(blue silkie rooster: credit SnazzyGator)_
+| **Blue silkie rooster** |
+| --- |
+| <img src="https://i.imgur.com/aESwZk6.png" height="200px"> |
 
 **Silkie** chickens are a unique cold-weather chicken breed originating in China. Gentle, friendly and loving, silkies are a strange breed of chicken with fur-like feathers, black skin and bones, and often, extra toes. They are rarely kept as egg layers, occasionally kept for their unique meat, but most often as pets or as brooders.
 
