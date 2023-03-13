@@ -17,6 +17,9 @@ Bottled milk can be consumed by the player for for 2 hunger points (1 shank) wit
 
 Bottled milk is also a common ingredient in [[cooking|foods]].
 
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
 | [[Berry protein shake\|foods#berry protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Strawberry]] + [[Blueberries]] + Sweet Berries | ![](https://i.imgur.com/dQjZltQ.png) |
 | [[Creamsicle protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Orange]] + [[Grapefruit]] + [[Mandarin]] | ![](https://i.imgur.com/U0f6Bga.png) |
 | [[Key lime protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Lemon]] + [[Lime]] + [[Citron]] | ![](https://i.imgur.com/Mp6fuSI.png) |
