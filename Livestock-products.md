@@ -83,6 +83,13 @@ A rabbit carcass can be crafted into a set number of quarters per grade. The gra
 * **Choice** rabbit carcasses will craft into three chicken quarters.
 * **Prime** rabbit carcasses will craft into four chicken quarters.
 
+As an equivalent to vanilla rabbit meat, rabbit quarters can be used in cooking several [[dishes|foods]].
+
+| [[Braised rabbit\|foods#braised rabbit]] | Water Bucket + **Raw Rabbit** + Carrot + [[Mushroom]] + [[Peppers]] + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/nIjyftg.png) |
+| [[Rabbit tacos\|foods#rabbit tacos]] | **Raw Rabbit** + 2x [[Corn]] + [[Lettuce]] + Carrot + [[Lime]] | ![](https://i.imgur.com/GMD6EBM.png) |
+
+Raw and cooked rabbit quarters can also be substituted 1:1 for [[chicken|livestock products#chicken]] in any recipes.
+
 # Hides
 ### Cowhide
 ### Rabbit hide
