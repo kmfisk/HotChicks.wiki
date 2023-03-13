@@ -35,8 +35,8 @@ Beef steak, as a substitute for vanilla beef, is used to cook several [[food ite
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Beef chili\|foods#beef chili]] | Water bucket + 2x **Raw Beef** + [[Garlic]] + [[Peppers]] + [[Tomato]] | ![](https://i.imgur.com/GVE2Oyi.png) |
-| [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x **Raw Beef** + [[Bottled Milk|dairy#bottled milk]] + 2x [[Mushroom]] + [[Garlic]] + [[Butter|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
-| [[Short rib BBQ\|foods#short rib bbq]] | **Raw Beef** + Honey + [[Apple|red apple]] + [[Peppers]] + [[Garlic]] + [[Peppers]] | ![](https://i.imgur.com/iPdd6pP.png) |
+| [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x **Raw Beef** + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + [[Garlic]] + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
+| [[Short rib BBQ\|foods#short rib bbq]] | **Raw Beef** + Honey + [[Apple\|red apple]] + [[Peppers]] + [[Garlic]] + [[Peppers]] | ![](https://i.imgur.com/iPdd6pP.png) |
 
 ### Chicken
 | **Chicken carcasses** |
