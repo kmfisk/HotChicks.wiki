@@ -112,9 +112,11 @@ The average stats of ameraucana chickens (and the ones guaranteed for first-gene
 * [[Egg speed|chicken#egg speed]]: 1
 
 ### Barred rock
-![](https://i.imgur.com/KR5rWrZ.png)
+| **Black and white barred rock rooster** |
+| --- |
+| <img src="https://i.imgur.com/KR5rWrZ.png" height="200px"> |
 
-_(black and white barred rock rooster: credit SnazzyGator)_
+_(credit SnazzyGator)_
 
 **Barred rocks** are a cold-weather chicken breed, bred for the rough weather and extreme winters of the Northeast united states. Big, heavy-set and hardy, they are amicable but strong-spirited birds. They are notable for their "jail stripes," which they get their name from.
 
@@ -131,9 +133,11 @@ The average stats of barred rock chickens (and the ones guaranteed for first-gen
 * [[Egg speed|chicken#egg speed]]: 3
 
 ### Leghorn
-![](https://i.imgur.com/xpGomYk.png)
+| **White leghorn rooster** |
+| --- |
+| <img src="https://i.imgur.com/xpGomYk.png" height="200px"> |
 
-_(white leghorn rooster: credit SnazzyGator)_
+_(credit SnazzyGator)_
 
 **Leghorns** are a hot-weather chicken breed, named after Livorno, Italy were they were first exported. Leghorns are a small, sleek chicken breed which can be flighty and known for escaping enclosures. 
 
