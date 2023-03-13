@@ -1,3 +1,9 @@
+Hot Chicks' [[livestock]] mobs can be farmed, and selectively bred for **better drops and products.** 
+
+While it is an initial investment for the player, keeping and breeding domestic animals can be advantageous. Graded drops such as [[meat|livestock products#meat]] and [[hides|livestock products#hides]] provide as much meat or leather as vanilla animals at level 1 (fair), increasingly significantly from there.
+
+Animals can produce **meat** for food, **hides** for leather and fur, as well as **eggs** and **milk** for a consistent form of food without needing to slaughter them. All animals also drop **gelatin**, which can be used to craft slimeballs.
+
 # Meat
 **Meat** is a graded drop from livestock.
 
@@ -72,8 +78,8 @@ Chicken eggs come in five colors: white, brown, green, blue and chocolate.
 # Milk
 
 # Other
-### Gelatin
-***Gelatin*** is an item dropped by most livestock animals.
-
 ### Feathers
 ***Feathers*** are dropped by bird livestock.
+
+### Gelatin
+***Gelatin*** is an item dropped by most livestock animals.
