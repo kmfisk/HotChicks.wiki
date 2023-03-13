@@ -73,6 +73,10 @@ A rabbit carcass can be crafted into a set number of quarters per grade. The gra
 # Eggs
 **Eggs** are a produce item created by some livestock.
 
+Eggs are an efficient source of food, and are laid constantly by birds, even if they are not bred. Bird livestock with a high [[egg speed|chicken#egg speed]] may lay more than one egg per every in-game day, as long as they are well-cared for. They are ubiquitous in crafting [[cooked foods|foods]]. 
+
+Unlike vanilla eggs, Hot Chicks eggs cannot be hatched by throwing them. They are unviable the minute they are removed from a nest, and will lose their metadata and become stackable in the inventory. Players who would like to hatch eggs should leave them in the [[nest]]. 
+
 **Chicken** eggs come in five colors: white, brown, green, blue and chocolate. All colors of chicken egg are functionally identical in crafting, but are a fun novelty for players to collect. In custom multiplayer servers, server owners may also want to set higher sale values for more specialty colors.
 
 * White eggs are produced by [[leghorn|chicken#leghorn]], [[barred rock|chicken#barred rock]] and [[silkie|chicken#silkie]] chickens.
