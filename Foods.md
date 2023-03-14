@@ -1,8 +1,15 @@
+### Drinks
+**Drinks** are refreshing consumables that are made with fruit, sugar, and snow. 
+
+Citrus coolers and smoothies are functionally identical, just made with different ingredients. Both give the player a slight health recovery, as well as curing any status effects (positive or negative).
+
 #### [[Citrus cooler]]
-(gives health + cure status, yields 2): Any 3 citrus fruits, sugar, ice
+(gives health + cure status, yields 2): Any 3 citrus fruits, sugar, snow
 
 #### [[Smoothie]]
 (gives health + cure status, yields 2): any 3 fruits, sugar, snow
+
+### Meals
 
 #### [[Cabbage rolls]]
 Raw pork + 2x rice + mushroom + carrot + cabbage
@@ -50,7 +57,12 @@ Raw salmon + rice + carrot + yuzu + kelp
 Raw beef + honey + apple + peppers + garlic + rice
 
 ## Protein shakes
-(gives health + positive status, yields 2): 3 eggs + 3 bottled milk + 3 ingredients
+**Protein shakes** are a set of craftable drinks. 
+
+Each protein shake item restores some health, as well as inflicting a brief positive status effect.
+
+Because of their benefits, protein shakes can be costly to craft. All protein shake recipes include 3 [[eggs|livestock products#eggs]], and 3 [[bottled milk|dairy#bottled milk]], plus three other fruit or flavoring ingredients.
+
 #### [[Berry protein shake]]
 (gives haste for 2 minutes): strawberry + blueberry + sweet berry
 #### [[Creamsicle protein shake]]
@@ -67,7 +79,8 @@ Raw beef + honey + apple + peppers + garlic + rice
 (gives regeneration for 30 seconds): lemon, lime, citron
 
 ## Salads
-(all return bowl when eaten):
+Salads are crafted with a **bowl** and return it when eaten.
+
 #### [[Chicken salad]]
 Bowl + lettuce, cooked chicken, apple, grapes.
 #### [[Chinese chicken salad]]
@@ -79,8 +92,9 @@ Bowl + lettuce, corn, tomatoes, peppers.
 #### [[Power salad]]
 Bowl + lettuce, kale, cabbage, peppers, egg.
 
-## Soups
-(makes 4 portions, all return bucket): Water Bucket + ...
+## Soups and stews
+Soups and stews are crafted using a **water bucket**. These recipes always yield 4 items, and return an empty bucket.
+
 #### [[Beef chili]]
 2x Raw beef + garlic + pepper + tomato.
 #### [[Beef stroganoff]]
