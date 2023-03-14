@@ -20,10 +20,12 @@ Bottled milk is also a common ingredient in [[cooking|foods]].
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Berry protein shake\|foods#berry protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Strawberry]] + [[Blueberries]] + Sweet Berries | ![](https://i.imgur.com/dQjZltQ.png) |
+| [[Chocolate shake\|foods#chocolate protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + 2x Cocoa Beans + [[Banana]] | ![](https://i.imgur.com/z3czEu0.png) |
 | [[Creamsicle protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Orange]] + [[Grapefruit]] + [[Mandarin]] | ![](https://i.imgur.com/U0f6Bga.png) |
 | [[Key lime protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Lemon]] + [[Lime]] + [[Citron]] | ![](https://i.imgur.com/Mp6fuSI.png) |
 | [[Peach mango protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Lemon]] + [[Peach]] + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
 | [[Superfood protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Blueberries]] + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/Z9gMEpg.png) |
+| [[Tropical protein shake\|foods#tropical protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Banana]] + [[Mango]] + [[Kiwi]] | ![](https://i.imgur.com/lJxrfl8.png) |
 | [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x Raw Beef + **Bottled Milk** + 2x [[Mushroom]] + [[Garlic]] + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
 | [[Braised rabbit\|foods#braised rabbit]] | Water Bucket + Raw Rabbit + Carrot + [[Mushroom]] + [[Peppers]] + **Bottled Milk** | ![](https://i.imgur.com/nIjyftg.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + **Bottled Milk** + [[Oats]] + any fruit | ![](https://i.imgur.com/DQp344Q.png) |
