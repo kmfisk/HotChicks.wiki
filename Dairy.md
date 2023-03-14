@@ -29,7 +29,7 @@ Bottled milk is also a common ingredient in [[cooking|foods]].
 | [[Braised rabbit\|foods#braised rabbit]] | Water Bucket + Raw Rabbit + Carrot + [[Mushroom]] + [[Peppers]] + **Bottled Milk** | ![](https://i.imgur.com/nIjyftg.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + **Bottled Milk** + [[Oats]] + any fruit | ![](https://i.imgur.com/DQp344Q.png) |
 | [[Pavlova\|foods#pavlova]] | 2x Egg + [[Strawberry]] + [[Kiwi]] + Sugar + **Bottled Milk** | ![](https://i.imgur.com/FXcJH98.png) |
-| [[Potato soup\|foods#potato soup]] | Potato + Carrot + [[Garlic]] + **Bottled Milk** + [[Soft Cheese\|dairy#cheese]] | ![](https://i.imgur.com/FXcJH98.png) |
+| [[Potato soup\|foods#potato soup]] | Potato + Carrot + [[Garlic]] + **Bottled Milk** + [[Soft Cheese\|dairy#cheese]] | ![](https://i.imgur.com/jnsi1C4.png) |
 
 ### Plant milk
 | **Plant milk** |
@@ -75,6 +75,9 @@ Hard and soft cheeses have different hunger and saturation values, and are used 
 * Soft cheese gives 4 points (2 shanks) of hunger, with a 0.5 saturation.
 * Hard cheese gives 5 points (2.5 shanks) of hunger, with an extremely high 0.9 saturation.
 
-Cheese is used in crafting the following [[recipes|foods]]:
-*
+Both types of cheese are used as an ingredient in several [[foods]]. 
 
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| [[Cheese plate\|foods#cheese plate]] | **Hard Cheese** + **Soft Cheese** + [[Fig]] + [[Pomegranate]] + [[Grapes]] | ![](https://i.imgur.com/XzuqfJ8.png) |
+| [[Potato soup\|foods#potato soup]] | Potato + Carrot + [[Garlic]] + **Bottled Milk** + [[Soft Cheese\|dairy#cheese]] | ![](https://i.imgur.com/jnsi1C4.png) |
