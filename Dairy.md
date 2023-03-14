@@ -80,4 +80,4 @@ Both types of cheese are used as an ingredient in several [[foods]].
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Cheese plate\|foods#cheese plate]] | **Hard Cheese** + **Soft Cheese** + [[Fig]] + [[Pomegranate]] + [[Grapes]] | ![](https://i.imgur.com/XzuqfJ8.png) |
-| [[Potato soup\|foods#potato soup]] | Potato + Carrot + [[Garlic]] + **Bottled Milk** + [[Soft Cheese\|dairy#cheese]] | ![](https://i.imgur.com/jnsi1C4.png) |
+| [[Potato soup\|foods#potato soup]] | Potato + Carrot + [[Garlic]] + [[Bottled Milk\|dairy#bottled milk]] + **Soft Cheese** | ![](https://i.imgur.com/jnsi1C4.png) |
