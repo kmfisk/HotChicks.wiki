@@ -120,10 +120,12 @@ All colors of chicken egg are used in [[cooking|foods]], with no functional diff
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Berry protein shake\|foods#berry protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Strawberry]] + [[Blueberries]] + Sweet Berries | ![](https://i.imgur.com/dQjZltQ.png) |
+| [[Chocolate shake\|foods#chocolate protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + 2x Cocoa Beans + [[Banana]] | ![](https://i.imgur.com/z3czEu0.png) |
 | [[Creamsicle protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Orange]] + [[Grapefruit]] + [[Mandarin]] | ![](https://i.imgur.com/U0f6Bga.png) |
-| [[Key lime protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Lime]] + [[Citron]] | ![](https://i.imgur.com/Mp6fuSI.png) |
-| [[Peach mango protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Peach]] + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
-| [[Superfood protein shake\|foods#creamsicle protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/Z9gMEpg.png) |
+| [[Key lime protein shake\|foods#key lime protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Lime]] + [[Citron]] | ![](https://i.imgur.com/Mp6fuSI.png) |
+| [[Peach mango protein shake\|foods#peach mango protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Peach]] + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
+| [[Superfood protein shake\|foods#superfood protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/Z9gMEpg.png) |
+| [[Tropical protein shake\|foods#tropical protein shake]] | 3x **Egg** + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Banana]] + [[Mango]] + [[Kiwi]] | ![](https://i.imgur.com/lJxrfl8.png) |
 | [[Farmer's breakfast\|foods#farmer's breakfast]] | Raw Porkchop + **2x Egg** + Bread + any fruit | ![](https://i.imgur.com/MmEtc8B.png) |
 | [[Pavlova\|foods#pavlova]] | **2x Egg** + [[Strawberry]] + [[Kiwi]] + Sugar + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/FXcJH98.png) |
 | [[Pork cutlet\|foods#pork cutlet]] | Raw Pork + Wheat + **Egg** + [[Rice]] + [[Cabbage]] | ![](https://i.imgur.com/5TFgdbQ.png) |
