@@ -2,7 +2,7 @@
 
 Hot Chicks' fruit trees use vanilla wood types, and special leaves.
 
-Fruit trees can be grown from fruit tree seeds. A fruit tree seed can be crafted with 2 of any tree fruit in the crafting bench. Fruit tree seeds can be placed on dirt, grass, or gravel to create a sapling, which will eventually grow into a tree.
+Fruit trees can be grown from fruit tree seeds. A fruit tree seed can be crafted with 2 of any tree fruit in the crafting bench. Fruit tree seeds can be placed on dirt to create a sapling, which will eventually grow into a tree.
 
 | **Red apple seed** |
 | :---: |
