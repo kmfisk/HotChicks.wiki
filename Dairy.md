@@ -17,7 +17,6 @@ Bottled milk can be consumed by the player for for 2 hunger points (1 shank) wit
 
 Bottled milk is also a common ingredient in [[cooking|foods]].
 
-
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Berry protein shake\|foods#berry protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Strawberry]] + [[Blueberries]] + Sweet Berries | ![](https://i.imgur.com/dQjZltQ.png) |
@@ -57,6 +56,8 @@ As of the open beta, butter is not obtainable in survival.
 
 Butter is an ingredient in rich, hearty [[cooking|foods]].
 
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
 | [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x Raw Beef + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + [[Garlic]] + **Butter** | ![](https://i.imgur.com/nduSsqH.png) |
 
 ## Cheese
