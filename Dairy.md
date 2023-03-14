@@ -55,6 +55,10 @@ Plant milk can be crafted with **8x [[peas]], [[oats]] or [[rice]] around a buck
 
 As of the open beta, butter is not obtainable in survival.
 
+Butter is an ingredient in rich, hearty [[cooking|foods]].
+
+| [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x Raw Beef + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + [[Garlic]] + **Butter** | ![](https://i.imgur.com/nduSsqH.png) |
+
 ## Cheese
 | **Soft Cheese and Hard Cheese** |
 | :---: |
