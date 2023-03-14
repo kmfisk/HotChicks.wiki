@@ -19,7 +19,7 @@ Wooden troughs are crafted in sets of two, with **5x Planks and 2x Iron Nugget**
 
 | **2x Wooden Trough** |
 | :---: |
-| <img src="https://i.imgur.com/O83gPK4.png" height="200px"> |
+| <img src="https://i.imgur.com/O83gPK4.png" height="150px"> |
 
 ### Metal Trough
 **Metal troughs** are a more rugged, industrial option for more intensive needs. They use the vanilla cauldron texture.
@@ -30,4 +30,4 @@ Metal troughs are crafted in sets of two, with **5x Iron Ingot and 2x Iron Nugge
 
 | **2x Metal Trough** |
 | :---: |
-| <img src="https://i.imgur.com/AnZ667X.png" height="200px"> |
+| <img src="https://i.imgur.com/AnZ667X.png" height="150px"> |
