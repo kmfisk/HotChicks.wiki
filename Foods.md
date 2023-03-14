@@ -1,7 +1,15 @@
+Click For Hot Chicks adds many **food and drink items** that can be crafted with its fruit, vegetables, [[dairy]] items and [[meats|livestock products#meat]]. 
+
+Unless specified, food items are "cooked" in the crafting bench, and do not require a furnace or another special block. Crafting Hot Chicks foods often creates a finished meal item out of raw meat or other otherwise inedible or impractical items, and doesn't require fuel. 
+
+Craftable food items may use a bucket or bowl as a base, and if they use a bowl, they return it on consumption.
+
 ### Drinks
 **Drinks** are refreshing consumables that are made with fruit, sugar, and snow. 
 
 Citrus coolers and smoothies are functionally identical, just made with different ingredients. Both give the player a slight health recovery, as well as curing any status effects (positive or negative).
+
+Drinks have a maximum stack size of 4.
 
 #### [[Citrus cooler]]
 (gives health + cure status, yields 2): Any 3 citrus fruits, sugar, snow
@@ -10,6 +18,8 @@ Citrus coolers and smoothies are functionally identical, just made with differen
 (gives health + cure status, yields 2): any 3 fruits, sugar, snow
 
 ### Meals
+
+Meal items have a maximum stack size of 4.
 
 #### [[Cabbage rolls]]
 Raw pork + 2x rice + mushroom + carrot + cabbage
@@ -62,6 +72,8 @@ Raw beef + honey + apple + peppers + garlic + rice
 Each protein shake item restores some health, as well as inflicting a brief positive status effect.
 
 Because of their benefits, protein shakes can be costly to craft. All protein shake recipes include 3 [[eggs|livestock products#eggs]], and 3 [[bottled milk|dairy#bottled milk]], plus three other fruit or flavoring ingredients.
+
+Protein shakes have a maximum stack size of 4.
 
 #### [[Berry protein shake]]
 (gives haste for 2 minutes): strawberry + blueberry + sweet berry
