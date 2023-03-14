@@ -2,8 +2,16 @@
 
 Hot Chicks adds several farmable food crops for players to use in [[cooking|foods]], [[livestock]] feeding, and decor. 
 
+Crops come in four types: basic crops, tall crops, bush crops, and trellis crops. All crop types are grown differently and may be better suited for different play styles and environments.
+
+Novice farmer villagers will buy stacks of 22 cabbage from the player for 1 emerald.
+
 ## Basic crops
-Vanilla crop mechanics. Produces average 3 crop items at full harvest.
+**Basic crops** are 1 block tall and grow in 5 visually distinct stages.
+
+Basic crops must be planted on farmland, and be close to water with a good light level to grow. They will "break" if planted on unsuitable farmland. Basic crops yield 3 crop items on average when mature.
+
+Basic crop items are at risk from [[rabbits|rabbits]], who will break them completely. 
 
 #### [[Cabbage]]
   * Does not generate naturally
@@ -26,6 +34,12 @@ Vanilla crop mechanics. Produces average 3 crop items at full harvest.
   * Can very rarely drop from zombies
 
 ## Tall crops
+**Tall crops** are 2-3 blocks tall and have 5 distinct crop stages. 
+
+Tall crops, excluding rice, can be planted on un-tilled dirt or grass. Rice must be grown on dirt submerged in 1-block deep water. Unlike basic crops, corn and millet do not need to be grown near water.
+
+They drop anywhere from 2-4 crop items, with an average of 3.
+
 #### [[Corn]]
   * Grows wild occasionally in plains biomes in small patches
     * Biome dictionary type: plains, excluding hot, cold
@@ -40,7 +54,11 @@ Vanilla crop mechanics. Produces average 3 crop items at full harvest.
   * Needs to be grown in 1-block deep water. Grows 2 blocks tall. 5 crop stages.
 
 ## [[Trellis]] crops
-Has 4 stages. Upon harvest, reverts back to stage 2. Produces 1 crop item at full harvest.
+**Trellis crops** need to be grown on a [[trellis]] block. Trellis blocks have 4 distinct stages, and on being harvested, revert back to stage 2 instead of being "broken."
+
+Unlike basic crops, trellis crops do not need to be grown near water, and can be planted vertically to save space.
+
+Trellis crops produce 1 crop item at full maturity.
 
 #### [[Cucumbers]]
   * Does not generate naturally
@@ -59,7 +77,9 @@ Has 4 stages. Upon harvest, reverts back to stage 2. Produces 1 crop item at ful
     * Biome dictionary type: plains, excluding hot, cold
 
 ## Bush crops
-Vanilla sweet berries mechanics; reverts to an earlier stage after harvest instead of needing to regrow fully.
+**Bush crops** are unique, hardy crops that use vanilla sweet berries mechanics. They must be planted on dirt or grass, but do not need a high light level or access to water.
+
+When harvested at full maturity, bush crops produce 1-2 items. 
 
 #### [[Banana]]
   * Bush block not yet in game, banana item unobtainable in survival.
