@@ -192,7 +192,7 @@ The average stats of olive egger chickens (and the ones guaranteed for first-gen
 
 **Orpingtons** are a warm-weather chicken breed originating in the South of England. Known for their large size, sweet personalities, and exceptionally fluffy shape, they are a popular pet for backyard farmers and easy dual-purpose bird.
 
-Orpington chickens are the most likely result in taiga (biome dictionary: x) biomes, with an 80% chance to spawn from a junglefowl breeding. 
+Orpington chickens are the most likely result in taiga (biome dictionary: coniferous, excluding snowy) biomes, with an 80% chance to spawn from a junglefowl breeding. 
 
 Orpingtons come in 4 colors: black, blue, buff and white.
 
