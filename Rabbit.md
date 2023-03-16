@@ -127,9 +127,9 @@ The average stats of California rabbits (and the ones guaranteed for first-gener
 | :---: |
 | <img src="https://i.imgur.com/CeRZsfW.png" height="200px"> |
 
-**Dutch** rabbits are a warm-climate breed. They are rarely used in production, and instead, are a very popular pet or show breed. Dutch rabbits were once the most popular pet rabbit, until small dwarf breeds like the lionhead and miniature rex were developed.
+**Dutch** rabbits are a warm-climate breed. They are rarely used in production, and instead, are a popular pet or show animal. Dutch rabbits were once the most popular pet breed, until small dwarf breeds like the lionhead and miniature rex were developed.
 
-Dutch rabbits are the most likely in taiga (biome dictionary: x) biomes, with an 80% chance to spawn from a cottontail breeding.
+Dutch rabbits are the most likely in forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from a cottontail breeding.
 
 As a pet breed, Dutch rabbits have been bred in a variety of ornamental colors, and they have 6 colors: black, blue, brown, chocolate, tri, and yellow. All Dutch rabbits have a distinct pattern, with a dark head and ears, dark hindquarters, and white nose.
 
@@ -186,7 +186,7 @@ The average stats New Zealands (and the ones guaranteed for first-generation rab
 
 **Rex** rabbits are a cold-climate fur breed. They are bred for a uniquely dense, soft and short fur coat, which is extremely valuable. Rex rabbits lose their special fur if crossbred. They are popular as pets and show rabbits.
 
-Rexes are the most likely in forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from a cottontail breeding.
+Rexes are the most likely in taiga (biome dictionary: coniferous, excluding snowy) biomes, with an 80% chance to spawn from a cottontail breeding.
 
 Rex rabbits come in 9 colors: black, black otter, red, red otter, chocolate, chocolate otter, tan, white and broken. 
 
