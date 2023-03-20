@@ -1,3 +1,7 @@
+| **Food crock** |
+| --- |
+| <img src="https://i.imgur.com/vsPvChN.png" height="200px"> |
+
 **Food crocks** are an item used for [[livestock]] husbandry.
 
 Food crocks are a small equivalent to the [[trough]]. With a smaller footprint and hitbox, they may be a more practical item for small animals, such as [[rabbits|rabbit]]. Large livestock, like [[cattle|cow]], cannot use them.
