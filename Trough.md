@@ -11,6 +11,10 @@ Troughs do not take up a full block vertically, and are in between a full block 
 There are two types of trough block.
 
 ## Wooden Trough
+| **Wooden Trough** |
+| :---: |
+| <img src="https://i.imgur.com/cqtP3Vm.png" height="200px"> |
+
 **Wooden troughs** are a rustic, classic-looking option for farmers. They use the vanilla barrel texture.
 
 A single wooden trough has a 3-item inventory. A double wooden trough has a 6-item inventory.
@@ -22,6 +26,10 @@ Wooden troughs are crafted in sets of two, with **5x Planks and 2x Iron Nugget**
 | <img src="https://i.imgur.com/O83gPK4.png" height="150px"> |
 
 ## Metal Trough
+| **Metal Trough** |
+| :---: |
+| <img src="https://i.imgur.com/5dXtIS3.png" height="200px"> |
+
 **Metal troughs** are a more rugged, industrial option for more intensive needs. They use the vanilla cauldron texture.
 
 A single metal trough has a 6-item inventory. A double metal trough has a 12-item inventory. Since metal troughs have twice the possible space of their wooden counterparts, they may be a better investment for players who feed lots of [[animals|livestock]].
