@@ -10,7 +10,7 @@ Barn blocks come in four color variations: blue, green, red and white.
 
 | **Blue barn planks** | **Green barn planks** | **Red barn planks** | **White barn planks** |
 | --- | --- | --- | --- |
-| <img src="https://i.imgur.com/fgF0b6r.png" height="200px"> | <img src="https://i.imgur.com/TmPnLEP.png" height="200px"> | <img src="https://i.imgur.com/P4h4cl3.png" width="200px"> | <img src="https://i.imgur.com/0zCJ0ux.png" width="200px"> |
+| <img src="https://i.imgur.com/fgF0b6r.png" height="100px"> | <img src="https://i.imgur.com/TmPnLEP.png" height="100px"> | <img src="https://i.imgur.com/P4h4cl3.png" width="100px"> | <img src="https://i.imgur.com/0zCJ0ux.png" width="100px"> |
 
 ## Siding blocks
 
@@ -20,4 +20,4 @@ Siding blocks come in three color variations: dark, gray, and tan.
 
 | **Dark siding** | **Gray siding** | **Tan siding** |
 | --- | --- | --- |
-| <img src="https://i.imgur.com/D8N4Wfx.png" height="200px"> | <img src="https://i.imgur.com/kxSpVqS.png" height="200px"> | <img src="https://i.imgur.com/jOt0cTH.png" width="200px"> |
+| <img src="https://i.imgur.com/D8N4Wfx.png" height="100px"> | <img src="https://i.imgur.com/kxSpVqS.png" height="100px"> | <img src="https://i.imgur.com/jOt0cTH.png" width="100px"> |
