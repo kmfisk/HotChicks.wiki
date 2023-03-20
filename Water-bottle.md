@@ -12,4 +12,4 @@ Two water bottles can be crafted with **1x Glass Bottle + 1x Clay + 1 Iron Ingot
 
 | **2x Water Bottle** |
 | :---: |
-| <img src="https://i.imgur.com/4n1bFth.png" height="200px"> |
+| <img src="https://i.imgur.com/4n1bFth.png" height="150px"> |
