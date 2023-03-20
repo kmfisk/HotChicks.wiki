@@ -8,7 +8,7 @@ Water bottles are a small, permanent water source. With a smaller footprint and 
 
 Once placed, a water bottle acts as a permanent source of water for small livestock. It does not need to be refilled. 
 
-Two water bottles can be crafted with **1x Glass Bottle + 1x Clay + 1 Iron Ingot.*
+Two water bottles can be crafted with **1x Glass Bottle + 1x Clay + 1 Iron Ingot.**
 
 | **2x Water Bottle** |
 | :---: |
