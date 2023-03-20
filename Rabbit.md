@@ -23,6 +23,8 @@ If not well-cared for, rabbits will display black smoke particles. If neglected,
 
 Rabbits, including cottontails, are bred with **carrots**. While less dimorphic than other [[livestock]] mobs, male and female rabbits are different enough to be told apart. Female rabbits, or does, have a neck "ruff" called a dewlap, that they used to pull fur when making nests: bucks lack this. Rabbit bucks have a breeding cooldown of 18000 ticks, while does' breeding cooldown is affected by their [[growth rate stat|rabbit#growth rate]]. 
 
+If allowed near [[crops]], rabbits will destroy them. Their enclosures should be carefully built and monitored to protect farms. 
+
 Rabbits don't make idle noises, but scream when hit.
 
 Rabbits can be color tagged with dye, and will be given a colored ear tag. Color tags can be removed with shears.
