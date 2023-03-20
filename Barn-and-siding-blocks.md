@@ -12,6 +12,15 @@ Barn blocks come in four color variations: blue, green, red and white.
 | --- | --- | --- | --- |
 | <img src="https://i.imgur.com/fgF0b6r.png" height="100px"> | <img src="https://i.imgur.com/TmPnLEP.png" height="100px"> | <img src="https://i.imgur.com/P4h4cl3.png" width="100px"> | <img src="https://i.imgur.com/0zCJ0ux.png" width="100px"> |
 
+Barn plank blocks are crafted with four planks of any type, as well as a dye. Three variations can be made with [[crops]] as a color. Barn planks and siding blocks can also be re-dyed using this method.
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Blue barn planks | 4x Planks + [[Blueberries]] | ![](https://i.imgur.com/Ke4xxq6.png) |
+| Red barn planks | 4x Planks + [[Strawberry]] | ![](https://i.imgur.com/ofsg6d7.png) |
+| Green barn planks | 4x Planks + [[Kale]] | ![](https://i.imgur.com/XbPrDVU.png) |
+| White barn planks | 4x Planks + White dye | ![](https://i.imgur.com/QfiA5yx.png) |
+
 ## Siding blocks
 
 Siding blocks come in more muted, natural tones, and are meant to look like vinyl-coated weatherproof construction panels. Both are functionally identical, and can be mixed and matched in builds to create bright accents and trims.
