@@ -41,3 +41,22 @@ Siding blocks come in three color variations: dark, gray, and tan.
 | **Dark siding** | **Gray siding** | **Tan siding** |
 | --- | --- | --- |
 | <img src="https://i.imgur.com/D8N4Wfx.png" height="100px"> | <img src="https://i.imgur.com/kxSpVqS.png" height="100px"> | <img src="https://i.imgur.com/jOt0cTH.png" width="100px"> |
+
+Dark siding is crafted with 4x Planks, 4x Iron Nugget, and a dye. All variations use vanilla dyes. 
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Dark siding | 4x Planks + 4x Iron Nugget + Black dye | ![](https://i.imgur.com/xcFsefi.png) |
+| Gray siding | 4x Planks + 4x Iron Nugget + Gray dye | ![](https://i.imgur.com/3B12uqd.png) |
+| Tan siding | 4x Planks + 4x Iron Nugget + Light gray dye | ![](https://i.imgur.com/i4lseJE.png) |
+
+Wood-type building blocks can be made with all of the siding colors.
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Dark siding stairs | 6x Dark siding | ![](https://i.imgur.com/Z2akSEd.png) |
+| Dark siding slab | 3x Dark siding | ![](https://i.imgur.com/3H4PNoz.png) |
+| Dark siding pressure plate | 2x Dark siding | ![](https://i.imgur.com/HNtfiKP.png) |
+| Dark siding button | 1x Dark siding | ![](https://i.imgur.com/bWk13wV.png) |
+| Dark siding fence | 4x Dark siding + 2x Stick | ![](https://i.imgur.com/isumMjm.png) |
+| Dark siding fence gate | 2x Dark siding + 4x Stick | ![](https://i.imgur.com/fGkpTeU.png) |
