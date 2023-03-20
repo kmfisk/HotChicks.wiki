@@ -21,6 +21,17 @@ Barn plank blocks are crafted with four planks of any type, as well as a dye. Th
 | Green barn planks | 4x Planks + [[Kale]] | ![](https://i.imgur.com/XbPrDVU.png) |
 | White barn planks | 4x Planks + White dye | ![](https://i.imgur.com/QfiA5yx.png) |
 
+Wood-type building blocks can be made with all of the barn plank colors.
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Blue barn stairs | 6x Blue barn planks | ![](https://i.imgur.com/QtwzGA7.png) |
+| Blue barn slab | 3x Blue barn planks | ![](https://i.imgur.com/BUEuxC9.png) |
+| Blue barn pressure plate | 2x Blue barn planks | ![](https://i.imgur.com/mjbUb6H.png) |
+| Blue barn button | 1x Blue barn planks | ![](https://i.imgur.com/W1x9isM.png) |
+| Blue barn fence | 4x Blue barn planks + 2x Stick | ![](https://i.imgur.com/t4l9Wp3.png) |
+| Blue barn fence gate | 2x Blue barn planks + 4x Stick | ![](https://i.imgur.com/gY0iHo5.png) |
+
 ## Siding blocks
 
 Siding blocks come in more muted, natural tones, and are meant to look like vinyl-coated weatherproof construction panels. Both are functionally identical, and can be mixed and matched in builds to create bright accents and trims.
