@@ -1,3 +1,7 @@
+| **Food mill** |
+| --- |
+| <img src="https://i.imgur.com/Js2nKzI.png" height="200px"> |
+
 The **food mill** is a utility block in Click For Hot Chicks.
 
 Food mills are used to process raw [[crops]], [[dairy]] and [[livestock items|livestock products]] into more complex products.
