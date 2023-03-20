@@ -19,5 +19,5 @@ Siding blocks come in more muted, natural tones, and are meant to look like viny
 Siding blocks come in three color variations: dark, gray, and tan.
 
 | **Dark siding** | **Gray siding** | **Tan siding** |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | <img src="https://i.imgur.com/D8N4Wfx.png" height="200px"> | <img src="https://i.imgur.com/kxSpVqS.png" height="200px"> | <img src="https://i.imgur.com/jOt0cTH.png" width="200px"> |
