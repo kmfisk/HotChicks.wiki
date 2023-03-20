@@ -8,17 +8,18 @@ wip bear with me boys
  - [[Rabbits|rabbit]]
 
 ### **[[Blocks]]**
- - [[Barn blocks]]
+ - [[Barn blocks|barn and siding blocks#barn blocks]]
  - [[Food mill]]
  - [[Food crock]]
  - [[Fruit trees]]
  - [[Hutch blocks]]
  - [[Nests|nest]]
+ - [[Siding blocks|barn and siding blocks#siding blocks]]
  - [[Trellis]]
  - [[Troughs|trough]]
  - [[Water bottle]]
 
-### **[[Food]]**
+### **[[Food|foods]]**
  - [[Crops]]
  - [[Dairy]]
  - [[Foods]]
