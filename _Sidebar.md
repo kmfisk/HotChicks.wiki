@@ -7,7 +7,13 @@ wip bear with me boys
  - [[Chickens|chicken]]
  - [[Rabbits|rabbit]]
 
-### **[[Blocks]]**
+# **[[Crops]]**
+ - [[Crops]]
+ - [[Citrus trees|fruit trees#citrus trees]]
+ - [[Fruit trees|fruit trees]]
+ - [[Trellis crops|crops#trellis crops]]
+
+# **[[Blocks]]**
  - [[Barn blocks|barn and siding blocks#barn blocks]]
  - [[Food mill]]
  - [[Food crock]]
@@ -19,7 +25,7 @@ wip bear with me boys
  - [[Troughs|trough]]
  - [[Water bottle]]
 
-### **[[Food|foods]]**
+# **[[Food|foods]]**
  - [[Crops]]
  - [[Dairy]]
  - [[Foods]]
