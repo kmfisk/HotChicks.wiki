@@ -10,7 +10,7 @@ There are two variations of nest: the **Nest** and the **Nest Box**. Both are fu
 
 | **Nest** |
 | --- |
-| <img src="https://i.imgur.com/rPHSnrj.png" height="200px"> |
+| <img src="https://i.imgur.com/rPHSnrj.png" height="125px"> |
 
 Nests are soft, straw bedding for birds to lay eggs in. They can hold 5 eggs before needing to be emptied. Hens cannot lay eggs if all nests near them are full.
 
