@@ -9,10 +9,13 @@ Novice farmer villagers will buy stacks of 22 cabbage from the player for 1 emer
 ## Basic crops
 **Basic crops** are 1 block tall and grow in 5 visually distinct stages.
 
-Basic crops must be planted on farmland, and be close to water with a good light level to grow. They will "break" if planted on unsuitable farmland. Basic crops yield 3 crop items on average when mature.
+Basic crops must be planted on farmland, and be close to water with a good light level to grow. They will "break" if planted on unsuitable farmland. Basic crops yield 3 crop items on average when mature, and must be broken to be harvested.
 
 Basic crop items are at risk from [[rabbits|rabbits]], who will break them completely. 
 
+#### [[Banana]]
+  * Grows wild in jungle biomes *(Biome dictionary type: jungle)*
+  * 3-block tall tree
 #### [[Cabbage]]
   * Does not generate naturally
   * Can be traded from farmer villagers
@@ -81,10 +84,6 @@ Trellis crops produce 1 crop item at full maturity.
 
 When harvested at full maturity, bush crops produce 1-2 items. 
 
-#### [[Banana]]
-  * Bush block not yet in game, banana item unobtainable in survival.
-  * ~~Grows wild in jungle biomes *(Biome dictionary type: jungle)*~~
-  * ~~2-block tall bush, craft 2 bananas into a bush block in order to plant.~~
 #### [[Blueberry]]
   * Grows wild in extreme hills and taiga biomes at low light levels (under trees, etc)
     * Biome dictionary type: mountain, excluding hot; or coniferous, excluding snowy
