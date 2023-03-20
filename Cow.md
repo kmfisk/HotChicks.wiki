@@ -85,6 +85,10 @@ The breed of a cow is determined by biome. If an aurochs calf is born with tamen
 The color of a first-generation domestic cow will be random. A cross-breed cow has a 60% chance to be its mother's breed and color, and 40% to be its father's.
 
 ### Angus
+| **Black angus bull** |
+| :---: |
+| <img src="https://i.imgur.com/IpOsP1R.png" height="200px"> |
+
 **Angus** are a warm-weather beef cattle breed originating in Scotland. Hardy, adaptable and productive, they are a popular breed for beef production and beef cross breeding. Angus beef, especially from black angus cattle, is often considered a fancier option than other breeds.
 
 Angus are the most likely result in dense forest (biome dictionary: forest, dense) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -100,6 +104,10 @@ The average stats of angus cattle (and the ones guaranteed for first-generation 
 * [[Milk yield|cow#milk yield]]: 1
 
 ### Brahma
+| **White brahma bull** |
+| :---: |
+| <img src="https://i.imgur.com/4qWxdnK.png" height="200px"> |
+
 **Brahma** are a hot-weather cattle breed. They are the only breed in the mod from the Indicine domestication event, and thus, have different features from many other cattle: they have different markings, a fleshy hump to store fat, long ears, and a neck dewlap. 
 
 Brahmas are the most likely result in desert (biome dictionary: hot and sandy) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -115,6 +123,10 @@ The average stats of brahma cattle (and the ones guaranteed for first-generation
 * [[Milk yield|cow#milk yield]]: 2
 
 ### Brown Swiss
+| **Brown Swiss cow** |
+| :---: |
+| <img src="https://i.imgur.com/dnZqEio.png" height="200px"> |
+
 **Brown Swiss** are a warm-weather Swiss dairy cattle breed. With roots in the traditional multi-purpose braunvieh breed, the American brown Swiss cow is purely a dairy animal.
 
 Brown Swiss are the most likely result in taiga (biome dictionary: coniferous, excluding snowy) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -130,6 +142,10 @@ The average stats of Brown Swiss cattle (and the ones guaranteed for first-gener
 * [[Milk yield|cow#milk yield]]: 4
 
 ### Guernsey
+| **Tan Guernsey bull** |
+| :---: |
+| <img src="https://i.imgur.com/YLbqceD.png" height="200px"> |
+
 **Guernseys** are a warm-weather dairy cattle breed hailing from the channel island of Guernsey. They are related to Jersey cattle, with a larger size and pied colors. Like jerseys, they have a unique, high butterfat milk.
 
 Guernsey cattle and are the most likely result in birch forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -145,6 +161,10 @@ The average stats of guernsey cattle (and the ones guaranteed for first-generati
 * [[Milk yield|cow#milk yield]]: 3
 
 ### Hereford
+| **Heavy hereford cow** |
+| :---: |
+| <img src="https://i.imgur.com/wEXMSJf.png" height="200px"> |
+
 **Herefords** are a warm-weather beef cattle breed originating in Middle England. Stocky, heavy and adaptable to lots of different climates, they are a popular single-purpose beef breed across the world.
 
 Herefords are the most likely result in swamp (biome dictionary: swamp) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -160,6 +180,10 @@ The average stats of hereford cattle (and the ones guaranteed for first-generati
 * [[Milk yield|cow#milk yield]]: 0
 
 ### Highland
+| **Red highland bull** |
+| :---: |
+| <img src="https://i.imgur.com/z1XriBL.png" height="200px"> |
+
 **Highlands** are a cold-weather beef cattle breed originating from the rugged highlands of Scotland. Shaggy and fluffy, with long horns on both sexes, they are a distinct but often impractical breed for modern farmers.
 
 Highland cattle are the most likely result in ice plains (biome dictionary: snowy, excluding forest, mountain) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -174,7 +198,30 @@ The average stats of highland cattle (and the ones guaranteed for first-generati
 * [[Growth rate|cow#growth rate]]: 2
 * [[Milk yield|cow#milk yield]]: 0
 
+### Highland
+| **Light holstein bull** |
+| :---: |
+| <img src="https://i.imgur.com/JupyTOB.png" height="200px"> |
+
+**Holsteins** are an iconic warm-weather dairy breed. Hailing from Holland, these black and white spotted cows are possibly the most recognizable in the world, and are by far the most popular dairy production cows worldwide.
+
+Holsteins are the default cattle breed, and are the most likely result in plains (biome dictionary: plains) biomes, with an 80% chance to spawn from an aurochs breeding. 
+
+Holsteins come in four coats: skim, light, full, and heavy. Bulls have horns.
+
+Holstein cattle are a purely dairy breed, with the highest milk yield of all breeds. However, their growth rate is poor, and hide and carcass quality average. Farmers focusing on dairy would be wise to choose them, but they are subpar otherwise. Holsteins are an adaptable warm-weather breed, but will suffer considerable debuffs in extreme climates.
+
+The average stats of holstein cattle (and the ones guaranteed for first-generation cows) are:
+* [[Carcass quality|cow#carcass quality]]: 2
+* [[Hide quality|cow#hide quality]]: 2
+* [[Growth rate|cow#growth rate]]: 0
+* [[Milk yield|cow#milk yield]]: 4
+
 ### Jersey
+| **Jersey bull** |
+| :---: |
+| <img src="https://i.imgur.com/cmTIHgV.png" height="200px"> |
+
 **Jerseys** are a warm-weather dairy cattle breed originating on the small island of Jersey. Known for their petite size and high-fat milk good for cheese and butter, they are a common but controversial pick for dairy breeds.
 
 Jersey cattle are the most likely result in forest (biome dictionary: forest, excluding savanna, coniferous, jungle, wet) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -190,6 +237,10 @@ The average stats of jersey cattle (and the ones guaranteed for first-generation
 * [[Milk yield|cow#milk yield]]: 3
 
 ### Lakenvelder
+| **Black Lakenvelder bull** |
+| :---: |
+| <img src="https://i.imgur.com/mzsXlp8.png" height="200px"> |
+
 **Lakenvelder** are a cold-weather Dutch dairy cattle breed. Hardy, long-lived and uniquely marked, these cows are often mistaken for Galloways, a similar meat-focused breed. The first person to import Dutch belted cattle to the United States was P. T. Barnum, of travelling circus fame.
 
 Lakenvelders are the most likely result in extreme hills (biome dictionary: mountain, excluding hot) biomes, with an 80% chance to spawn from an aurochs breeding. 
@@ -205,6 +256,10 @@ The average stats of jersey cattle (and the ones guaranteed for first-generation
 * [[Milk yield|cow#milk yield]]: 4
 
 ### Longhorn
+| **Red longhorn bull** |
+| :---: |
+| <img src="https://i.imgur.com/t76NkLG.png" height="200px"> |
+
 **Longhorn** are a hot-weather beef breed. With stunning colors and patterns, but average value otherwise, modern longhorns are bred more as decorations than for meat or milk. The loveliest longhorns with the biggest equipment can sell for hundreds of thousands of dollars as yard ornaments to ranchers and pet owners. They are known for being docile and easygoing.
 
 Longhorns are the most likely result in savanna (biome dictionary: savanna) biomes, with an 80% chance to spawn from an aurochs breeding. 
