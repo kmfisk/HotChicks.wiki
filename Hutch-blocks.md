@@ -37,7 +37,7 @@ Hutch bars connect to themselves, as well as solid blocks, [[hutch doors|hutch b
 ## Hutch floor
 | **Hutch floor** |
 | :---: |
-| <img src="https://i.imgur.com/c3iRHCQ.png" height="200px"> |
+| <img src="https://i.imgur.com/c3iRHCQ.png" height="125px"> |
 
 **Hutch floors** are a flat, wire floor block. They are placed on the top edge of a block, and serve as a solid floor for animals to stand on. Hutch floors are transparent, but are considered solid, and can have blocks (such as [[food crocks|food crock]] placed on their top edge.
 
