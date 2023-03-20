@@ -7,7 +7,7 @@ All hutch style blocks are made from heavy-gauge wire, framed by wood planks. Cu
 ## Hutch bars
 | **Hutch bars** |
 | :---: |
-| <img src="https://i.imgur.com/cqtP3Vm.png" height="200px"> |
+| <img src="https://i.imgur.com/sritVlk.png" height="200px"> |
 
 **Hutch bars** are an iron-bars clone block with some unique properties. 
 
