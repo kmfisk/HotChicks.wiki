@@ -125,7 +125,7 @@ The average stats of California rabbits (and the ones guaranteed for first-gener
 * [[Litter size|rabbit#litter size]]: 2
 
 ### Dutch
-| **Chocolate Dutch doe** |
+| **Chocolate Dutch buck** |
 | :---: |
 | <img src="https://i.imgur.com/CeRZsfW.png" height="200px"> |
 
