@@ -11,7 +11,7 @@ Novice farmer villagers will buy stacks of 22 cabbage from the player for 1 emer
 
 Basic crops must be planted on farmland, and be close to water with a good light level to grow. They will "break" if planted on unsuitable farmland. Basic crops yield 3 crop items on average when mature, and must be broken to be harvested.
 
-Basic crop items are at risk from [[rabbits|rabbits]], who will break them completely. 
+Basic crop items are at risk from [[rabbits|rabbit]], who will break them completely. 
 
 #### [[Cabbage]]
   * Does not generate naturally
