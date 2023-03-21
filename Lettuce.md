@@ -25,6 +25,9 @@ Lettuce can be used in cooking several [[food|foods]] items.
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Chicken salad\|foods#chicken salad]] | Bowl + Cooked Chicken + **Lettuce** + [[Apple\|red apple]] + [[Grapes]] | ![](https://i.imgur.com/9G2sMkU.png) |
+| [[Garden salad\|foods#garden salad]] | Bowl + **Lettuce** + [[Corn]] + [[Tomato]] + [[Peppers]] | ![](https://i.imgur.com/nUdpZLo.png) |
+| [[Lettuce wraps\|foods#lettuce wraps]] | Cooked meat + [[Mushroom]] + Carrot + [[Peppers]] + **2x Lettuce** | ![](https://i.imgur.com/Rsjoenp.png) |
+| [[Power salad\|foods#power salad]] | Bowl + **Lettuce** + [[Kale]] + [[Cabbage]] + [[Peppers]] + Egg | ![](https://i.imgur.com/CYNIC8r.png) |
 | [[Rabbit tacos\|foods#rabbit tacos]] | Raw Rabbit + 2x [[Corn]] + **Lettuce** + Carrot + [[Lime]] | ![](https://i.imgur.com/GMD6EBM.png) |
 
 ### Trading
