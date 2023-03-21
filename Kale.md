@@ -24,7 +24,7 @@ Kale can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Power salad\|foods#power salad]] | Bowl + [[Lettuce]] + [[Kale]] + [[Cabbage]] + [[Peppers]] + **Egg** | ![](https://i.imgur.com/CYNIC8r.png) |
+| [[Power salad\|foods#power salad]] | Bowl + [[Lettuce]] + **Kale** + [[Cabbage]] + [[Peppers]] + Egg | ![](https://i.imgur.com/CYNIC8r.png) |
 | [[Superfood protein shake\|foods#superfood protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + **Kale** + [[Oats]] | ![](https://i.imgur.com/Z9gMEpg.png) |
 
 ### Trading
