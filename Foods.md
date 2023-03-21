@@ -4,7 +4,7 @@ Unless specified, food items are "cooked" in the crafting bench, and do not requ
 
 Craftable food items may use a bucket or bowl as a base, and if they use a bowl, they return it on consumption.
 
-### Drinks
+## Drinks
 **Drinks** are refreshing consumables that are made with fruit, sugar, and snow. 
 
 Citrus coolers and smoothies are functionally identical, just made with different ingredients. Both give the player a slight health recovery, as well as curing any status effects (positive or negative).
