@@ -28,11 +28,11 @@ Cabbage can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Beef chili\|foods#beef chili]] | Water bucket + 2x **Raw Beef** + [[Garlic]] + [[Peppers]] + [[Tomato]] | ![](https://i.imgur.com/GVE2Oyi.png) |
-| [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x **Raw Beef** + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + [[Garlic]] + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
-| [[Chicken noodle soup\|foods#chicken noodle soup]] | Water Bucket + **Raw Chicken** + Carrot + [[Peas]] + [[Garlic]] + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
+| [[Beef chili\|foods#beef chili]] | Water bucket + 2x Raw Beef + **Garlic** + [[Peppers]] + [[Tomato]] | ![](https://i.imgur.com/GVE2Oyi.png) |
+| [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x Raw Beef + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + **Garlic** + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
+| [[Chicken noodle soup\|foods#chicken noodle soup]] | Water Bucket + Raw Chicken + Carrot + [[Peas]] + **Garlic** + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
 | [[Kimchi\|foods#kimchi]] | 2x [[Cabbage]] + [[Peppers]] + **Garlic** | ![](https://i.imgur.com/XSIIKJ6.png) |
-| [[Short rib BBQ\|foods#short rib bbq]] | **Raw Beef** + Honey + [[Apple\|red apple]] + [[Peppers]] + [[Garlic]] + [[Peppers]] | ![](https://i.imgur.com/iPdd6pP.png) |
+| [[Short rib BBQ\|foods#short rib bbq]] | Raw Beef + Honey + [[Apple\|red apple]] + [[Peppers]] + **Garlic** + [[Peppers]] | ![](https://i.imgur.com/iPdd6pP.png) |
 
 ### Trading
 Novice-level Farmer villagers have a chance to sell 4 garlic for 1 emerald.
