@@ -11,13 +11,13 @@ Citrus coolers and smoothies are functionally identical, just made with differen
 
 Drinks have a maximum stack size of 4.
 
-#### [[Citrus cooler]]
+### Citrus cooler
 (gives health + cure status, yields 2): Any 3 citrus fruits, sugar, snow
 
-#### [[Smoothie]]
+### Smoothie
 (gives health + cure status, yields 2): any 3 fruits, sugar, snow
 
-### Meals
+## Meals
 
 Meal items have a maximum stack size of 4.
 
