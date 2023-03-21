@@ -17,7 +17,7 @@ Novice-level farmer villagers have a chance to sell 4 oats for 1 emerald.
 Oats, in the place of carrots or potatoes, can be an extremely rare drop from zombies.
 
 ## Usage
-Oats cannot be eaten raw, and must be used in [[food|foods]]. 
+Oats cannot be eaten raw, and must be used in [[cooking|foods]]. 
 
 Placing oats into a composter has a 65% chance of raising the compost level by 1.
 
