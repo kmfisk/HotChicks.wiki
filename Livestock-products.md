@@ -61,7 +61,7 @@ Chicken quarters, as an equivalent to vanilla chicken, are used in cooking sever
 | --- | --- | --- |
 | [[Chicken salad\|foods#chicken salad]] | Bowl + **Cooked Chicken** + [[Lettuce]] + [[Apple\|red apple]] + [[Grapes]] | ![](https://i.imgur.com/9G2sMkU.png) |
 | [[Chinese chicken salad\|foods#chinese chicken salad]] | Bowl + **Cooked Chicken** + [[Cabbage]] + Carrot + [[Mandarin]] | ![](https://i.imgur.com/NreoUkV.png) |
-| [[Chicken noodle soop\|foods#chicken noodle soup]] | Water Bucket + **Raw Chicken** + Carrot + [[Peas]] + [[Garlic]] + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
+| [[Chicken noodle soup\|foods#chicken noodle soup]] | Water Bucket + **Raw Chicken** + Carrot + [[Peas]] + [[Garlic]] + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
 
 
 ### Rabbit
