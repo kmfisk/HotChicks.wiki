@@ -36,6 +36,7 @@ Beef steak, as a substitute for vanilla beef, is used to cook several [[food ite
 | --- | --- | --- |
 | [[Beef chili\|foods#beef chili]] | Water bucket + 2x **Raw Beef** + [[Garlic]] + [[Peppers]] + [[Tomato]] | ![](https://i.imgur.com/GVE2Oyi.png) |
 | [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x **Raw Beef** + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + [[Garlic]] + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
+| [[Lettuce wraps\|foods#lettuce wraps]] | **Cooked meat** + [[Mushroom]] + Carrot + [[Peppers]] + 2x [[Lettuce]] | ![](https://i.imgur.com/Rsjoenp.png) |
 | [[Short rib BBQ\|foods#short rib bbq]] | **Raw Beef** + Honey + [[Apple\|red apple]] + [[Peppers]] + [[Garlic]] + [[Peppers]] | ![](https://i.imgur.com/iPdd6pP.png) |
 
 ### Chicken
@@ -62,6 +63,7 @@ Chicken quarters, as an equivalent to vanilla chicken, are used in cooking sever
 | [[Chicken salad\|foods#chicken salad]] | Bowl + **Cooked Chicken** + [[Lettuce]] + [[Apple\|red apple]] + [[Grapes]] | ![](https://i.imgur.com/9G2sMkU.png) |
 | [[Chinese chicken salad\|foods#chinese chicken salad]] | Bowl + **Cooked Chicken** + [[Cabbage]] + Carrot + [[Mandarin]] | ![](https://i.imgur.com/NreoUkV.png) |
 | [[Chicken noodle soup\|foods#chicken noodle soup]] | Water Bucket + **Raw Chicken** + Carrot + [[Peas]] + [[Garlic]] + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
+| [[Lettuce wraps\|foods#lettuce wraps]] | **Cooked meat** + [[Mushroom]] + Carrot + [[Peppers]] + 2x [[Lettuce]] | ![](https://i.imgur.com/Rsjoenp.png) |
 
 
 ### Rabbit
@@ -88,6 +90,7 @@ As an equivalent to vanilla rabbit meat, rabbit quarters can be used in cooking 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Braised rabbit\|foods#braised rabbit]] | Water Bucket + **Raw Rabbit** + Carrot + [[Mushroom]] + [[Peppers]] + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/nIjyftg.png) |
+| [[Lettuce wraps\|foods#lettuce wraps]] | **Cooked meat** + [[Mushroom]] + Carrot + [[Peppers]] + 2x [[Lettuce]] | ![](https://i.imgur.com/Rsjoenp.png) |
 | [[Rabbit tacos\|foods#rabbit tacos]] | **Raw Rabbit** + 2x [[Corn]] + [[Lettuce]] + Carrot + [[Lime]] | ![](https://i.imgur.com/GMD6EBM.png) |
 
 Raw and cooked rabbit quarters can also be substituted 1:1 for [[chicken|livestock products#chicken]] in any recipes.
