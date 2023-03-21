@@ -21,50 +21,54 @@ Drinks have a maximum stack size of 4.
 
 Meal items have a maximum stack size of 4.
 
-#### [[Cabbage rolls]]
+### [[Cabbage rolls]]
 Raw pork + 2x rice + mushroom + carrot + cabbage
 
-#### [[Cheese plate]]
+### [[Cheese plate]]
 (yields 2): Hard cheese + soft cheese + grapes + pomegranate + fig
 
-#### [[Farmer’s breakfast]]
+### [[Farmer’s breakfast]]
 Raw pork + bread + 2 eggs + any fruit
 
-#### [[Fruit bowl]]
+### [[Fruit bowl]]
 4 of any non-citrus fruit (apple, melon slice, strawberry, blueberry, grape, kiwi) + bowl (returns bowl when eaten)
 
-#### [[Glazed pork chop]]
+### [[Glazed pork chop]]
 Raw pork + honey + peach + potato + peppers
 
-#### [[Shakshuka]]
+### [[Shakshuka]]
 2x egg + tomato + pepper + garlic
 
-#### [[Kimchi]]
-(yields 3): 2x cabbage + peppers + garlic
-
-#### [[Lettuce wraps]]
+### [[Lettuce wraps]]
 (yields 2): Any meat + mushroom + carrot + peppers + 2x lettuce.
 
-#### [[Oatmeal]]
+### [[Oatmeal]]
 Bowl + any fruit + bottled milk + oats (returns bowl when eaten).
 
-#### [[Pavlova]]
-(yields 4 slices): 2x egg + strawberry + kiwi + sugar + bottled milk
-
-#### [[Pickles]]
-(yields 3): 2x cucumber + seeds + garlic
-
-#### [[Pork cutlet]]
+### [[Pork cutlet]]
 Raw pork + wheat + egg + rice + cabbage
 
-#### [[Rabbit tacos]]
+### [[Rabbit tacos]]
 (yields 2): Raw rabbit + 2x corn + lettuce + carrot + lime
 
-#### [[Salmon rice bowl]]
+### [[Salmon rice bowl]]
 Raw salmon + rice + carrot + yuzu + kelp
 
-#### [[Short rib BBQ]]
+### [[Short rib BBQ]]
 Raw beef + honey + apple + peppers + garlic + rice
+
+## Pickles
+**Pickles** are a prepared food meant to preserve crops in an edible form.
+
+Pickles restore hunger.
+
+Unlike [[meals|foods#meals]], pickles can be stacked up to 64, making them a practical choice to carry for traveling players.
+
+### [[Kimchi]]
+(yields 3): 2x cabbage + peppers + garlic
+
+### [[Pickles]]
+(yields 3): 2x cucumber + seeds + garlic
 
 ## Protein shakes
 **Protein shakes** are a set of craftable drinks. 
@@ -75,53 +79,64 @@ Because of their benefits, protein shakes can be costly to craft. All protein sh
 
 Protein shakes have a maximum stack size of 4.
 
-#### [[Berry protein shake]]
+### [[Berry protein shake]]
 (gives haste for 2 minutes): strawberry + blueberry + sweet berry
-#### [[Creamsicle protein shake]]
+### [[Creamsicle protein shake]]
 (gives strength for 2 minutes): orange + grapefruit + mandarin
-#### [[Tropical protein shake]]
+### [[Tropical protein shake]]
 (gives luck for 2 minutes): banana + mango + kiwi
-#### [[Chocolate protein shake]]
+### [[Chocolate protein shake]]
 (gives health boost for 2 minutes): 2 cocoa beans + banana
-#### [[Peach mango protein shake]]
+### [[Peach mango protein shake]]
 (gives jump boost for 2 minutes): lemon + peach + mango
-#### [[Superfood protein shake]]
+### [[Superfood protein shake]]
 (gives resistance for 2 minutes): blueberry + kale + oats
-#### [[Key lime protein shake]]
+### [[Key lime protein shake]]
 (gives regeneration for 30 seconds): lemon, lime, citron
 
 ## Salads
 Salads are crafted with a **bowl** and return it when eaten.
 
-#### [[Chicken salad]]
+Salad items have a maximum stack size of 8.
+
+### [[Chicken salad]]
 Bowl + lettuce, cooked chicken, apple, grapes.
-#### [[Chinese chicken salad]]
+### [[Chinese chicken salad]]
 Bowl + chicken + cabbage + carrot + mandarin
-#### [[Dandelion salad]]
+### [[Dandelion salad]]
 Bowl + 2x lettuce, dandelion, garlic.
-#### [[Garden salad]]
+### [[Garden salad]]
 Bowl + lettuce, corn, tomatoes, peppers.
-#### [[Power salad]]
+### [[Power salad]]
 Bowl + lettuce, kale, cabbage, peppers, egg.
+
+## Snacks and desserts
+
+Snack and dessert items have a maximum stack size of 16.
+
+### [[Pavlova]]
+(yields 4 slices): 2x egg + strawberry + kiwi + sugar + bottled milk
 
 ## Soups and stews
 Soups and stews are crafted using a **water bucket**. These recipes always yield 4 items, and return an empty bucket.
 
-#### [[Beef chili]]
+Soup items have a maximum stack size of 8.
+
+### [[Beef chili]]
 2x Raw beef + garlic + pepper + tomato.
-#### [[Beef stroganoff]]
+### [[Beef stroganoff]]
 2x raw beef + bottled milk + 2 of any mushroom + garlic + butter.
-#### [[Braised rabbit]]
+### [[Braised rabbit]]
 Raw rabbit + carrot + mushroom + peppers + bottled milk.
-#### [[Chicken noodle soup]]
+### [[Chicken noodle soup]]
 Raw chicken + carrot + peas + garlic + wheat.
-#### [[Gumbo]]
+### [[Gumbo]]
 Chicken +  pork + garlic + pepper + okra + rice.
-#### [[Potato soup]]
+### [[Potato soup]]
 Potato + carrot + garlic + bottled milk + soft cheese.
-#### [[Split pea soup]]
+### [[Split pea soup]]
 Carrot + peas + garlic + cooked pork.
-#### [[Veggie soup]]
+### [[Veggie soup]]
 Carrot + potato + garlic + peas + tomato + corn.
-#### [[Wild mushroom soup]]
+### [[Wild mushroom soup]]
 3 of any mushroom + carrot + potato + garlic.
