@@ -1,50 +1,40 @@
 | **Garlic** |
 | --- |
-| <\img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/221632998-d86992b3-4a5c-466b-a3be-f29e8fc86eac.gif" height="200px"> |
 
-Garlic is a food item obtained from garlic crops that can be used to plant them, eaten or used as a crafting ingredient.
+Garlic is a [[crop|crops]] added by Click For Hot Chicks. 
 
-Garlic crops are planted in farmland and used to grow garlic.
+Garlic is considered a [[basic crop|crops#basic crop]], which means it follows basic vanilla crop mechanics: it is planted on farmland, with 4 distinct stages. Mature garlic crops yield 2-5 garlic items when broken by the player, which can then be eaten or used in [[cooking|foods]].
+
+[[Rabbits|rabbit]] find and eat fully grown crops, destroying the crop entirely.
 
 ## Obtaining
-### Trading
-Novice-level farmer villagers have a chance to buy one emerald for 4 garlic.
 
-### Natural generation
-Occassionally, savanna-type biomes can have small patches of wild garlic. Wild garlic only drops 1-2 garlic, and does not spread or grow further.
+Garlic has a chance to grow wild in savanna biomes (biome dictionary type: savanna).
 
-### Harvesting
-The looting is calculated by a binomial distribution: 2 drops are fixed, then a drop is attempted three times with a success rate of around 57% to yield the extra 0–3 drops. Each level of the Fortune enchantment increases the number of attempts by one.
+Novice-level farmer villagers have a chance to sell 4 garlic for 1 emerald.
 
-### Mob loot
-Zombies have a 1.25% (1⁄80) chance of dropping garlic when killed by a player. This is increased by 1% (1⁄100) per level of looting. This gives garlic the following chances of dropping:
-* 1⁄80 (about 1.25%)
-* 9⁄400 (about 2.25%) with Looting I
-* 13/400 (about 3.25%) with Looting II
-* 17/400 (about 4.25%) with Looting III
+Garlic, in the place of carrots or potatoes, can be an extremely rare drop from zombies.
 
 ## Usage
-To eat garlic, press and hold use while the garlic is selected in the hotbar. Eating garlic restores 1 hunger and 1.1 hunger saturation.
+Eating garlic restores 1 hunger and 0.1 hunger saturation.
 
-### Farming
-Garlic can be farmed and harvested on farmland. Planted garlic take 8 stages to grow, and go through 4 visually distinct stages. Mature garlic crops drop 2 to 5 garlic (over 3 per crop harvested on average). Using a tool enchanted with Fortune increases the maximum number of garlic dropped by 1 per level. Planted garlic require a light level of 9 or greater to continue growing. If the light level is 7 or below, the crops instantly un-plant themselves ("pop off"). It is not possible to plant garlic if the light level is too low.
+Placing a head of garlic into a composter has a 65% chance of raising the compost level by 1.
 
-Crops grow faster if the farmland they are planted in is hydrated. Using bone meal on crops also increases the speed of growth by randomly increasing their growth stage by 2 to 5.
-
-Crops break if pushed by a piston or if their supporting farmland breaks or turns to dirt (i.e. by being trampled), dropping their usual drops.
-
-Rabbits find and eat fully grown crops, destroying the crop entirely. (NOT IN-GAME YET)
-
-### Breeding
-Villagers can pick up garlic items to become willing, which allow them to breed. Villagers require 12 garlic to become willing. (???)
+Garlic, like most other [[crops]], can be used to breed villagers.
 
 ### Crafting ingredient
+Cabbage can be used in cooking several [[food|foods]] items. 
+
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Foods]] | Items | ![]() |
+| [[Beef chili\|foods#beef chili]] | Water bucket + 2x **Raw Beef** + [[Garlic]] + [[Peppers]] + [[Tomato]] | ![](https://i.imgur.com/GVE2Oyi.png) |
+| [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x **Raw Beef** + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + [[Garlic]] + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
+| [[Chicken noodle soop\|foods#chicken noodle soup]] | Water Bucket + **Raw Chicken** + Carrot + [[Peas]] + [[Garlic]] + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
+| [[Kimchi\|foods#kimchi]] | 2x [[Cabbage]] + [[Peppers]] + **Garlic** | ![](https://i.imgur.com/XSIIKJ6.png) |
+| [[Short rib BBQ\|foods#short rib bbq]] | **Raw Beef** + Honey + [[Apple\|red apple]] + [[Peppers]] + [[Garlic]] + [[Peppers]] | ![](https://i.imgur.com/iPdd6pP.png) |
 
 ### Trading
-Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 22 garlic for an emerald. (NOT IN-GAME YET)
+Novice-level Farmer villagers have a chance to sell 4 garlic for 1 emerald.
 
-### Composting
-Placing a garlic into a composter has a 65% chance of raising the compost level by 1. (???)
+Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 22 garlic for an emerald.
