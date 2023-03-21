@@ -198,7 +198,7 @@ The average stats of highland cattle (and the ones guaranteed for first-generati
 * [[Growth rate|cow#growth rate]]: 2
 * [[Milk yield|cow#milk yield]]: 0
 
-### Highland
+### Holstein
 | **Light holstein bull** |
 | :---: |
 | <img src="https://i.imgur.com/JupyTOB.png" height="200px"> |
