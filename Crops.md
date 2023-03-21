@@ -13,9 +13,6 @@ Basic crops must be planted on farmland, and be close to water with a good light
 
 Basic crop items are at risk from [[rabbits|rabbits]], who will break them completely. 
 
-#### [[Banana]]
-  * Grows wild in jungle biomes *(Biome dictionary type: jungle)*
-  * 3-block tall tree
 #### [[Cabbage]]
   * Does not generate naturally
   * Can be traded from farmer villagers
@@ -39,10 +36,12 @@ Basic crop items are at risk from [[rabbits|rabbits]], who will break them compl
 ## Tall crops
 **Tall crops** are 2-3 blocks tall and have 5 distinct crop stages. 
 
-Tall crops, excluding rice, can be planted on un-tilled dirt or grass. Rice must be grown on dirt submerged in 1-block deep water. Unlike basic crops, corn and millet do not need to be grown near water.
+Tall crops, excluding rice, can be planted on un-tilled dirt or grass. Rice must be grown on dirt submerged in 1-block deep water. Unlike basic crops, corn and millet do not need to be grown near water. Tall crops are immune from animal damage.
 
 They drop anywhere from 2-4 crop items, with an average of 3.
-
+#### [[Banana]]
+  * Grows wild in jungle biomes *(Biome dictionary type: jungle)*
+  * 3-block tall tree
 #### [[Corn]]
   * Grows wild occasionally in plains biomes in small patches
     * Biome dictionary type: plains, excluding hot, cold
@@ -59,9 +58,9 @@ They drop anywhere from 2-4 crop items, with an average of 3.
 ## [[Trellis]] crops
 **Trellis crops** need to be grown on a [[trellis]] block. Trellis blocks have 4 distinct stages, and on being harvested, revert back to stage 2 instead of being "broken."
 
-Unlike basic crops, trellis crops do not need to be grown near water, and can be planted vertically to save space.
+Unlike basic crops, trellis crops do not need to be grown near water, and can be planted vertically to save space. Trellis crops are immune from animal damage.
 
-Trellis crops produce 1 crop item at full maturity.
+Trellis crops produce 1 crop item at full maturity. 
 
 #### [[Cucumbers]]
   * Does not generate naturally
