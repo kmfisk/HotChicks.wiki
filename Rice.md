@@ -27,6 +27,7 @@ Rice can be used in cooking several [[food|foods]] items.
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
 | [[Cabbage rolls\|foods#cabbage rolls]] | Raw Pork + 2x [[Rice]] + Mushroom + Carrot + **Cabbage** | ![](https://i.imgur.com/BERmF8Y.png) |
+| [[Gumbo\|foods#gumbo]] | Cooked chicken + Cooked Pork + [[Garlic]] + [[Peppers]] + [[Okra]] + **Rice** | ![](https://i.imgur.com/4HgmTzJ.png) |
 | [[Pork cutlet\|foods#pork cutlet]] | Raw Pork + Wheat + Egg + **Rice** + Cabbage | ![](https://i.imgur.com/3KtusmG.png) |
 | [[Salmon rice bowl\|foods#salmon rice bowl]] | Raw Salmon + **Rice** + Carrot + [[Yuzu]] + Kelp | ![](https://i.imgur.com/cOGAtzB.png) |
 | [[Short rib BBQ\|foods#short rib bbq]] | Raw Beef + Honey + [[Apple\|red apple]] + [[Peppers]] + [[Garlic]] + **Rice** | ![](https://i.imgur.com/iPdd6pP.png) |
