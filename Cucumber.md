@@ -15,7 +15,7 @@ As a [[trellis crop|crops#trellis crop]], cucumbers are immune to animal damage.
 Cucumbers doe not generate in the world naturally, and must be traded from villagers. Novice-level farmer villagers have a chance to sell 4 cucumbers for 1 emerald.
 
 ## Usage
-Eating cabbage restores 2 hunger and 0.2 hunger saturation.
+Eating a cucumber restores 2 hunger and 0.2 hunger saturation.
 
 Placing a cucumber into a composter has a 65% chance of raising the compost level by 1.
 
