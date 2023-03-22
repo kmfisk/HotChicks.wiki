@@ -84,7 +84,7 @@ Novice Farmer villagers may buy 16 trellis crop items for 1 emerald.
     * Biome dictionary type: plains, excluding hot, cold
 
 ## Bush crops
-**Bush crops** are unique, hardy crops that use vanilla sweet berries mechanics. They must be planted on dirt or grass, but do not need tilled farmland, high light levels or access to water. Bush crops are vulnerable to animal damage, and should be protected from herbivores.
+**Bush crops** are unique, hardy crops that use vanilla sweet berries mechanics. They must be planted on dirt or grass, but do not need tilled farmland, high light levels or access to water. Bush crops are vulnerable to animal damage, and shouldn't need to be protected from smaller herbivores.
 
 When harvested at full maturity, bush crops produce 1-2 items. 
 
