@@ -6,7 +6,7 @@ Kiwis are a [[crop|crops]] added by Click For Hot Chicks.
 
 Kiwi is considered a [[trellis crop|crops#trellis crop]], which means they can only be grown using a [[trellis]]. Trellis crops, however, do not require the player to plant them on farmland or connected to water, and can be placed vertically to save space. 
 
-Kiwis are harvested by right-clicking them, after which they return to an earlier crop stage instead of breaking. Mature kiwi crops yield 1 cucumber when harvested by the player, which can then be eaten or used in [[cooking|foods]].
+Kiwis are harvested by right-clicking them, after which they return to an earlier crop stage instead of breaking. Mature kiwi crops yield 1 kiwi when harvested by the player, which can then be eaten or used in [[cooking|foods]].
 
 As a [[trellis crop|crops#trellis crop]], kiwis are immune to animal damage.
 
