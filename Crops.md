@@ -101,7 +101,7 @@ Novice Farmer villagers may buy 20 basic crop items for 1 emerald.
   * Does not generate naturally
   * Can be traded from farmer villagers
   * Can very rarely drop from zombies
-#### [[Pepper]]
+#### [[Peppers]]
   * Grows wild in jungle and forest biomes
     * Biome dictionary type: jungle; or forest, excluding savanna, coniferous, jungle, wet
 #### [[Strawberry]]
