@@ -6,7 +6,7 @@ Lettuce is a [[crop|crops]] added by Click For Hot Chicks.
 
 Lettuce is considered a [[basic crop|crops#basic crop]], which means it follows basic vanilla crop mechanics: it is planted on farmland, with 4 distinct stages. Mature lettuce crops yield 2-5 garlic items when broken by the player, which can then be eaten or used in [[cooking|foods]].
 
-[[Rabbits|rabbit]] find and eat fully grown crops, destroying the crop entirely.
+[[Rabbits|rabbit]] find and eat lettuce, destroying it completely.
 
 ## Obtaining
 
