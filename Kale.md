@@ -6,7 +6,7 @@ Kale is a [[crop|crops]] added by Click For Hot Chicks.
 
 Kale is considered a [[basic crop|crops#basic crop]], which means it follows basic vanilla crop mechanics: it is planted on farmland, with 4 distinct stages. Mature kale crops yield 2-5 kale items when broken by the player, which can then be eaten or used in [[cooking|foods]].
 
-[[Rabbits|rabbit]] find and eat fully grown crops, destroying the crop entirely.
+[[Rabbits|rabbit]] find and eat kale, destroying it completely.
 
 ## Obtaining
 
