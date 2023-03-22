@@ -12,7 +12,7 @@ As a [[trellis crop|crops#trellis crop]], kiwis are immune to animal damage.
 
 ## Obtaining
 
-Kiwi vines have a chance to generate as a tree-climbing vine in dense forest and jungle biomes (biome dictionary type: jungle; forest and dense). They can only grow on wood blocks, not on leaves. They must generate in a low-light area.
+Kiwi vines have a chance to generate as a tree-climbing vine in dense forest and jungle biomes (biome dictionary type: jungle; forest and dense). They can only grow on wood blocks, not on leaves. They only generate in a low-light area.
 
 ## Usage
 Eating a kiwi restores 1 hunger and 0.3 hunger saturation.
