@@ -13,7 +13,7 @@ Cabbage is considered a [[basic crop|crops#basic crop]], which means it follows 
 Cabbage does not generate in the world naturally, and must be traded from villagers. Novice-level farmer villagers have a chance to sell 4 cabbages for 1 emerald.
 
 ## Usage
-Eating cabbage restores 3 hunger and 3.2 hunger saturation.
+Eating cabbage restores 3 hunger and 0.2 hunger saturation.
 
 Placing a cabbage into a composter has a 65% chance of raising the compost level by 1.
 
