@@ -28,6 +28,4 @@ Kale can be used in cooking several [[food|foods]] items.
 | [[Superfood protein shake\|foods#superfood protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + **Kale** + [[Oats]] | ![](https://i.imgur.com/Z9gMEpg.png) |
 
 ### Trading
-Novice-level Farmer villagers have a chance to sell 4 kale for 1 emerald.
-
 Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 22 kale for an emerald.
