@@ -12,25 +12,23 @@ Corn, as a tall crop, is immune from damage by [[rabbits|rabbit]].
 
 ## Obtaining
 
-Banana trees have a chance to grow wild in jungle biomes (biome dictionary type: jungle).
+Corn has a chance to grow wild in plains biomes (biome dictionary type: plains, excluding hot, cold). It usually grows in small patches close to water.
 
 ## Usage
-Eating a banana restores 2 hunger and 0.5 hunger saturation.
+Eating corn restores 3 hunger and 0.5 hunger saturation.
 
-Placing a banana into a composter has a 65% chance of raising the compost level by 1.
+Placing corn into a composter has a 65% chance of raising the compost level by 1.
 
-Bananas, like most other [[crops]], can be used to breed villagers.
+Corn, like most other [[crops]], can be used to breed villagers.
 
 ### Crafting ingredient
-Bananas can be used in cooking several [[food|foods]] items. 
+Corn can be used in cooking several [[food|foods]] items. 
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Chocolate shake\|foods#chocolate protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + 2x Cocoa Beans + **Banana** | ![](https://i.imgur.com/z3czEu0.png) |
-| [[Farmer's breakfast\|foods#farmer's breakfast]] | Raw Porkchop + 2x Egg + Bread + **Banana** | ![](https://i.imgur.com/MmEtc8B.png) |
-| [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Banana** | ![](https://i.imgur.com/DQp344Q.png) |
-| [[Tropical protein shake\|foods#tropical protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + **Banana** + [[Mango]] + [[Kiwi]] | ![](https://i.imgur.com/lJxrfl8.png) |
+| [[Garden salad\|foods#garden salad]] | Bowl + [[Lettuce]] + **Corn** + [[Tomato]] + [[Peppers]] | ![](https://i.imgur.com/nUdpZLo.png) |
+| [[Rabbit tacos\|foods#rabbit tacos]] | Raw Rabbit + 2x **Corn** + [[Lettuce]] + Carrot + [[Lime]] | ![](https://i.imgur.com/GMD6EBM.png) |
 
 ### Trading
 
-Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 28 bananas for an emerald.
+Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 28 corn for an emerald.
