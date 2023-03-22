@@ -32,6 +32,7 @@ Cabbage can be used in cooking several [[food|foods]] items.
 | [[Beef stroganoff\|foods#beef stroganoff]] | Water bucket + 2x Raw Beef + [[Bottled Milk\|dairy#bottled milk]] + 2x [[Mushroom]] + **Garlic** + [[Butter\|dairy#butter]] | ![](https://i.imgur.com/nduSsqH.png) |
 | [[Chicken noodle soup\|foods#chicken noodle soup]] | Water Bucket + Raw Chicken + Carrot + [[Peas]] + **Garlic** + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
 | [[Kimchi\|foods#kimchi]] | 2x [[Cabbage]] + [[Peppers]] + **Garlic** | ![](https://i.imgur.com/XSIIKJ6.png) |
+| [[Pickles\|foods#pickles]] | 2x [[Cucumber]] + Seeds + **Garlic** | ![](https://i.imgur.com/2j9OM0k.png) |
 | [[Short rib BBQ\|foods#short rib bbq]] | Raw Beef + Honey + [[Apple\|red apple]] + [[Peppers]] + **Garlic** + [[Rice]] | ![](https://i.imgur.com/iPdd6pP.png) |
 
 ### Trading
