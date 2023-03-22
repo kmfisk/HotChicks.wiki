@@ -12,8 +12,6 @@ Oats are considered a [[basic crop|crops#basic crop]], which means it follows ba
 
 Oats have a chance to grow wild in plains and savanna biomes (biome dictionary type: plains, excluding hot, cold; or savanna).
 
-Novice-level farmer villagers have a chance to sell 4 oats for 1 emerald.
-
 Oats, in the place of carrots or potatoes, can be an extremely rare drop from zombies.
 
 ## Usage
@@ -33,6 +31,4 @@ Oats can be used in cooking several [[food|foods]] items. They are a possible so
 | [[Superfood protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Blueberries]] + [[Kale]] + **Oats** | ![](https://i.imgur.com/Z9gMEpg.png) |
 
 ### Trading
-Novice-level Farmer villagers have a chance to sell 4 oats for 1 emerald.
-
 Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 22 oats for an emerald.
