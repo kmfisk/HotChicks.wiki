@@ -4,6 +4,8 @@ Hot Chicks adds several farmable food crops for players to use in [[cooking|food
 
 Crops come in four types: basic crops, tall crops, bush crops, and trellis crops. All crop types are grown differently and may be better suited for different play styles and environments.
 
+Some crops are vulnerable to being eaten and destroyed by animals, including roaming domestic creatures.
+
 ## Basic crops
 **Basic crops** are 1 block tall and grow in 5 visually distinct stages.
 
