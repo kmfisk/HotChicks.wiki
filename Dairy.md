@@ -1,4 +1,4 @@
-**Dairy products** are foods and items created from [[milk|livestock products#milk]].
+**Dairy products** are foods and items created from [[milk|livestock products#milk]], they also typically have [[plant-based alternatives|vegan alternative]].
 
 ## Bottled milk
 | **Bottled milk** |
@@ -39,7 +39,7 @@ Bottled milk is also a common ingredient in [[cooking|foods]].
 
 **Plant milk** is a [[plant-based alternative|vegan alternative]] ingredient.
 
-Plant milk can be used in crafting [[food items|foods]] as a [[bottled milk|dairy#bottled milk]] substitute, but currently cannot be used to create [[butter|dairy#butter]] or [[cheese|dairy#cheese]].
+Plant milk can be used in crafting [[food items|foods]] as a [[bottled milk|dairy#bottled milk]] substitute, but currently cannot be used to create [[butter|dairy#butter]].
 
 Plant milk can be crafted with **8x [[peas]], [[oats]] or [[rice]] around a bucket of water**. The plant milk recipe, like bottled milk, returns the bucket back to the player.
 
@@ -54,7 +54,7 @@ Plant milk can be crafted with **8x [[peas]], [[oats]] or [[rice]] around a buck
 
 **Butter** is a dairy product used in [[cooking|foods]].
 
-As of the open beta, butter is not obtainable in survival.
+Butter can be crafted via churning **3x [[bottled milk|dairy#bottled milk]]** in a [[food mill]].
 
 Butter is an ingredient in rich, hearty [[cooking|foods]].
 
@@ -72,8 +72,6 @@ Butter is an ingredient in rich, hearty [[cooking|foods]].
 Cheese comes in two varieties: **soft cheese** and **hard cheese**. 
 
 To make cheese, the player needs to place [[bottled milk]] in a [[cheese mold]]. The type of cheese the player gets depends on how long the milk is left in the mold.
-
-Cheese cannot currently be made with [[plant milk|dairy#plant milk]]. 
 
 * If left for 12000-72000 ticks, mold turns milk into Soft Cheese.
 * If left for 72000+ ticks, mold turns contents into Hard Cheese.
