@@ -1,0 +1,36 @@
+| **Peas** |
+| --- |
+| <img src="" height="200px"> |
+
+Peas are a [[crop|crops]] added by Click For Hot Chicks. 
+
+Peas are considered a [[trellis crop|crops#trellis crop]], which means it can only be grown using a [[trellis]]. Trellis crops, however, do not require the player to plant them on farmland or connected to water, and can be placed vertically to save space. 
+
+Peas are harvested by right-clicking them, after which they return to an earlier crop stage instead of breaking. Mature pea crops yield 1 peas item when harvested by the player, which can then be eaten or used in [[cooking|foods]].
+
+As a [[trellis crop|crops#trellis crop]], peas are immune to animal damage.
+
+## Obtaining
+
+Peas do not generate in the world naturally, and must be traded from villagers. Novice-level farmer villagers have a chance to sell 4 peas for 1 emerald.
+
+## Usage
+Eating peas restores 1 hunger and 0.2 hunger saturation.
+
+Placing a pea into a composter has a 65% chance of raising the compost level by 1.
+
+Peas, like most other [[crops]], can be used to breed villagers.
+
+### Crafting ingredient
+Peas can be used in cooking several [[food|foods]] items. 
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| [[Chicken noodle soup\|foods#Chicken noodle soup]] | Raw Chicken + Carrot + **Peas** + Garlic + Wheat | ![]() |
+| [[Split pea soup\|foods#Split pea soup]] | Carrot + **Peas** + Garlic + Cooked Pork | ![]() |
+| [[Veggie soup\|foods#Veggie soup]] | Carrot + Potato + Garlic + **Peas** + Tomato + Corn | ![]() |
+
+### Trading
+Novice-level Farmer villagers have a chance to sell 4 peas for 1 emerald. They are currently the only way to obtain peas.
+
+Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 16 peas for an emerald.
