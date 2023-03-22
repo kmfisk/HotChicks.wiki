@@ -14,4 +14,4 @@ The food mill is used as a multi-purpose tool, for several recipes that involve 
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Butter\|dairy#butter]] | [[Bottled milk\|dairy#bottled milk]] x 3 | ![](https://i.imgur.com/BERmF8Y.png) |
+| [[Butter\|dairy#butter]] | [[Bottled milk\|dairy#bottled milk]] x 3 | ![]() |
