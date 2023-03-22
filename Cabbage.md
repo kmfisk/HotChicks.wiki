@@ -24,7 +24,7 @@ Cabbage can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Cabbage rolls\|foods#cabbage rolls]] | Raw Pork + 2x [[Rice]] + Mushroom + Carrot + **Cabbage** | ![](https://i.imgur.com/BERmF8Y.png) |
+| [[Cabbage rolls\|foods#cabbage rolls]] | Raw Pork + 2x [[Rice]] + [[Mushroom]] + Carrot + **Cabbage** | ![](https://i.imgur.com/BERmF8Y.png) |
 | [[Kimchi\|foods#kimchi]] | **2x Cabbage** + [[Peppers]] + [[Garlic]] | ![](https://i.imgur.com/XSIIKJ6.png) |
 | [[Pork cutlet\|foods#pork cutlet]] | Raw Pork + Wheat + Egg + [[Rice]] + **Cabbage** | ![](https://i.imgur.com/3KtusmG.png) |
 | [[Chinese chicken salad\|foods#chinese chicken salad]] | Bowl + Chicken + **Cabbage** + Carrot + [[Mandarin]] | ![](https://i.imgur.com/YM222iy.png) |
