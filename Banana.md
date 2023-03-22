@@ -28,6 +28,7 @@ Bananas can be used in cooking several [[food|foods]] items.
 | --- | --- | --- |
 | [[Chocolate shake\|foods#chocolate protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + 2x Cocoa Beans + **Banana** | ![](https://i.imgur.com/z3czEu0.png) |
 | [[Farmer's breakfast\|foods#farmer's breakfast]] | Raw Porkchop + 2x Egg + Bread + **Banana** | ![](https://i.imgur.com/MmEtc8B.png) |
+| [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Grapes**) | ![](https://i.imgur.com/ND7Ibqr.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Banana** | ![](https://i.imgur.com/DQp344Q.png) |
 | [[Tropical protein shake\|foods#tropical protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + **Banana** + [[Mango]] + [[Kiwi]] | ![](https://i.imgur.com/lJxrfl8.png) |
 
