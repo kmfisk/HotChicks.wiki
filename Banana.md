@@ -17,7 +17,7 @@ Banana trees have a chance to grow wild in jungle biomes (biome dictionary type:
 Novice-level farmer villagers have a chance to sell 4 bananas for 1 emerald.
 
 ## Usage
-Eating cabbage restores 2 hunger and 0.5 hunger saturation.
+Eating a banana restores 2 hunger and 0.5 hunger saturation.
 
 Placing a banana into a composter has a 65% chance of raising the compost level by 1.
 
