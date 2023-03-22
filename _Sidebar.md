@@ -25,7 +25,7 @@ wip bear with me boys
  - [[Troughs|trough]]
  - [[Water bottle]]
 
-# **[[Food|foods]]**
+# **[[FoodS]]**
  - [[Crops]]
  - [[Dairy]]
  - [[Foods]]
