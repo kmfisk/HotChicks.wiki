@@ -2,7 +2,7 @@
 
 Hot Chicks adds wild-type ancestor animals that can be domesticated into different breeds. Livestock animals have dynamic stats, which can be selectively bred by the player for better traits.
 
-Instead of finding fully tame, docile farm animals in the wild, players will need to capture and domesticate their progenitors, and spend time breeding them into something useful. While this is an investment, domestic livestock breeds provide much more meat, leather and other products than vanilla counterparts.
+Instead of finding fully tame, docile farm animals in the wild, players will need to capture and domesticate their progenitors, and spend time breeding them into something useful. While this is an investment, domestic livestock breeds provide much more [[meat, leather and other products|livestock products]] than vanilla counterparts.
 
 ### Care basics
 Each animal needs to eat regularly and have access to fresh water. Animals that aren’t well taken care of will have no drops, and hungry or unhappy animals can’t be milked or lay eggs. Unhappy animals cannot be bred. Some animals will even get extra testy when neglected and attack players and pets.
