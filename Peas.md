@@ -12,7 +12,7 @@ As a [[trellis crop|crops#trellis crop]], peas are immune to animal damage.
 
 ## Obtaining
 
-Peas do not generate in the world naturally, and must be traded from villagers. Novice-level farmer villagers have a chance to sell 4 peas for 1 emerald.
+Pea vines have a chance to generate as a tree-climbing vine in forest biomes (biome dictionary type: forest, excluding savanna, coniferous, jungle, wet). They can only grow on wood blocks, not on leaves. They must generate in a low-light area.
 
 ## Usage
 Eating peas restores 1 hunger and 0.2 hunger saturation.
