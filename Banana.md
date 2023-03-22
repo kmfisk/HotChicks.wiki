@@ -14,8 +14,6 @@ Bananas, as tall crops, are immune from damage by [[rabbits|rabbit]].
 
 Banana trees have a chance to grow wild in jungle biomes (biome dictionary type: jungle).
 
-Novice-level farmer villagers have a chance to sell 4 bananas for 1 emerald.
-
 ## Usage
 Eating a banana restores 2 hunger and 0.5 hunger saturation.
 
@@ -34,6 +32,5 @@ Bananas can be used in cooking several [[food|foods]] items.
 | [[Tropical protein shake\|foods#tropical protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + **Banana** + [[Mango]] + [[Kiwi]] | ![](https://i.imgur.com/lJxrfl8.png) |
 
 ### Trading
-Novice-level Farmer villagers have a chance to sell 4 bananas for 1 emerald.
 
 Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 28 bananas for an emerald.
