@@ -1,6 +1,6 @@
 | **Cabbage** |
 | --- |
-| <img src="https://user-images.githubusercontent.com/36017380/221632998-d86992b3-4a5c-466b-a3be-f29e8fc86eac.gif" height="200px"> |
+| <img src="" height="200px"> |
 
 Cucumbers are a [[crop|crops]] added by Click For Hot Chicks. 
 
