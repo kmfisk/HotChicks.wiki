@@ -62,7 +62,7 @@ Unlike basic crops, trellis crops do not need to be grown near water, and can be
 
 Trellis crops produce 1 crop item at full maturity. 
 
-#### [[Cucumbers]]
+#### [[Cucumber]]
   * Does not generate naturally
   * Can be traded from farmer villagers
 #### [[Grapes]]
@@ -74,7 +74,7 @@ Trellis crops produce 1 crop item at full maturity.
 #### [[Peas]]
   * Generates occasionally in forest biomes, on trees growing on wood blocks (wood only, not leaves), low light only
     * Biome dictionary type: forest, excluding savanna, coniferous, jungle, wet
-#### [[Tomatoes]]
+#### [[Tomato]]
   * Generates occasionally in plains biomes
     * Biome dictionary type: plains, excluding hot, cold
 
@@ -83,7 +83,7 @@ Trellis crops produce 1 crop item at full maturity.
 
 When harvested at full maturity, bush crops produce 1-2 items. 
 
-#### [[Blueberry]]
+#### [[Blueberries]]
   * Grows wild in extreme hills and taiga biomes at low light levels (under trees, etc)
     * Biome dictionary type: mountain, excluding hot; or coniferous, excluding snowy
 #### [[Cotton]]
