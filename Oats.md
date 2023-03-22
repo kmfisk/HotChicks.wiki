@@ -6,7 +6,7 @@ Oats are a [[crop|crops]] added by Click For Hot Chicks.
 
 Oats are considered a [[basic crop|crops#basic crop]], which means it follows basic vanilla crop mechanics: it is planted on farmland, with 4 distinct stages. Mature oat crops yield 2-5 cabbage items when broken by the player, which can then be eaten or used in [[cooking|foods]].
 
-[[Rabbits|rabbit]] find and eat fully grown crops, destroying the crop entirely.
+[[Rabbits|rabbit]] find and eat oats, destroying them completely.
 
 ## Obtaining
 
