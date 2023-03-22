@@ -13,6 +13,8 @@ Basic crops must be planted on farmland, and be close to water with a good light
 
 Basic crop items are at risk from [[rabbits|rabbit]], who will break them completely. 
 
+Novice Farmer villagers may buy 22 basic crop items for 1 emerald.
+
 #### [[Cabbage]]
   * Does not generate naturally
   * Can be traded from farmer villagers
@@ -39,6 +41,9 @@ Basic crop items are at risk from [[rabbits|rabbit]], who will break them comple
 Tall crops, excluding rice, can be planted on un-tilled dirt or grass. Rice must be grown on dirt submerged in 1-block deep water. Unlike basic crops, corn and millet do not need to be grown near water. Tall crops are immune from animal damage.
 
 They drop anywhere from 2-4 crop items, with an average of 3.
+
+Novice Farmer villagers may buy 28 tall crop items for 1 emerald.
+
 #### [[Banana]]
   * Grows wild in jungle biomes *(Biome dictionary type: jungle)*
   * 3-block tall tree
@@ -62,6 +67,8 @@ Unlike basic crops, trellis crops do not need to be grown near water, and can be
 
 Trellis crops produce 1 crop item at full maturity. 
 
+Novice Farmer villagers may buy 16 trellis crop items for 1 emerald.
+
 #### [[Cucumber]]
   * Does not generate naturally
   * Can be traded from farmer villagers
@@ -82,6 +89,8 @@ Trellis crops produce 1 crop item at full maturity.
 **Bush crops** are unique, hardy crops that use vanilla sweet berries mechanics. They must be planted on dirt or grass, but do not need a high light level or access to water.
 
 When harvested at full maturity, bush crops produce 1-2 items. 
+
+Novice Farmer villagers may buy 20 basic crop items for 1 emerald.
 
 #### [[Blueberries]]
   * Grows wild in extreme hills and taiga biomes at low light levels (under trees, etc)
