@@ -1,6 +1,6 @@
 | **Rice** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227117510-96bbc8a8-3279-4482-b6be-afb865b53ccf.gif" height="400px"> |
 
 Rice is a [[crop|crops]] added by Click For Hot Chicks. 
 
