@@ -1,6 +1,6 @@
 | **Kiwi** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227107991-0e852b4a-9b97-47f1-bbf2-be4ed598a0ba.gif" height="200px"> |
 
 Kiwis are a [[crop|crops]] added by Click For Hot Chicks. 
 
