@@ -1,6 +1,6 @@
 | **Red apple** |
 | --- |
-| <img src="https://user-images.githubusercontent.com/36017380/227101490-a8e8790b-5f79-4041-a077-d19c9f54e169.gif" height="200px"> |
+| <img src="" height="200px"> |
 
 Red apples are a [[tree fruit|fruit trees]] added by Click For Hot Chicks. Hot Chicks does not add a red apple item: instead, it provides a way for players to grow vanilla apples without harvesting oak leaves.
 
