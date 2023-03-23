@@ -1,6 +1,6 @@
 | **Peas** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227107758-f7f64c38-c35b-44f3-bb9d-e3b653a719d3.gif" height="200px"> |
 
 Peas are a [[crop|crops]] added by Click For Hot Chicks. 
 
