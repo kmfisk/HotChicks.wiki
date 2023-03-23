@@ -1,6 +1,6 @@
 | **Cucumber** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227107837-5fb79815-43e2-4f7f-b935-c1f1e0b8f443.gif" height="200px"> |
 
 Cucumbers are a [[crop|crops]] added by Click For Hot Chicks. 
 
