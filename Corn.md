@@ -1,6 +1,6 @@
 | **Corn** |
 | --- |
-| <img src="https://user-images.githubusercontent.com/36017380/227110120-0c438289-23ea-4321-926d-6cfaf0b570e6.gif" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227110120-0c438289-23ea-4321-926d-6cfaf0b570e6.gif" height="600px"> |
 
 Corn is a [[crop|crops]] added by Click For Hot Chicks. 
 
