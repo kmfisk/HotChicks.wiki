@@ -31,6 +31,7 @@ Grapes can be used in cooking several [[food|foods]] items.
 | [[Farmer's breakfast\|foods#farmer's breakfast]] | Raw Porkchop + 2x Egg + Bread + **Grapes** | ![](https://i.imgur.com/MmEtc8B.png) |
 | [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Grapes**) | ![](https://i.imgur.com/ND7Ibqr.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Grapes** | ![](https://i.imgur.com/DQp344Q.png) |
+| [[Smoothie\|foods#smoothie]] | Any 4 fruit (including **Grapes**) + Sugar + Snowball | ![]() |
 
 ### Trading
 Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 16 grapes for an emerald.
