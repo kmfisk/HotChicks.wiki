@@ -1,6 +1,6 @@
 | **Kale** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227101523-66f71691-891b-4cf3-b4b0-66445ce8a192.gif" height="200px"> |
 
 Kale is a [[crop|crops]] added by Click For Hot Chicks. 
 
