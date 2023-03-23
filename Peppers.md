@@ -1,6 +1,6 @@
 | **Peppers** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227096001-86a644c7-aa18-4e91-bba3-1a55681de56c.gif" height="200px"> |
 
 Peppers are a [[crop|crops]] added by Click For Hot Chicks. 
 
