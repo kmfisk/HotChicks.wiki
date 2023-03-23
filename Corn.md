@@ -28,6 +28,7 @@ Corn can be used in cooking several [[food|foods]] items.
 | --- | --- | --- |
 | [[Garden salad\|foods#garden salad]] | Bowl + [[Lettuce]] + **Corn** + [[Tomato]] + [[Peppers]] | ![](https://i.imgur.com/nUdpZLo.png) |
 | [[Rabbit tacos\|foods#rabbit tacos]] | Raw Rabbit + 2x **Corn** + [[Lettuce]] + Carrot + [[Lime]] | ![](https://i.imgur.com/GMD6EBM.png) |
+| [[Veggie soup\|foods#Veggie soup]] | Carrot + Potato + [[Garlic]] + **Peas** + [[Tomato]] + [[Corn]] | ![](https://i.imgur.com/J8GB8CK.png) |
 
 ### Trading
 
