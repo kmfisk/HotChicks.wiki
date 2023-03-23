@@ -26,9 +26,9 @@ Peas can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Chicken noodle soup\|foods#Chicken noodle soup]] | Raw Chicken + Carrot + **Peas** + Garlic + Wheat | ![]() |
-| [[Split pea soup\|foods#Split pea soup]] | Carrot + **Peas** + Garlic + Cooked Pork | ![]() |
-| [[Veggie soup\|foods#Veggie soup]] | Carrot + Potato + Garlic + **Peas** + Tomato + Corn | ![]() |
+| [[Chicken noodle soup\|foods#Chicken noodle soup]] | Raw Chicken + Carrot + **Peas** + [[Garlic]] + Wheat | ![](https://i.imgur.com/UzAGimb.png) |
+| [[Split pea soup\|foods#Split pea soup]] | Carrot + **Peas** + [[Garlic]] + Cooked Pork | ![](https://i.imgur.com/47lUqrp.png) |
+| [[Veggie soup\|foods#Veggie soup]] | Carrot + Potato + [[Garlic]] + **Peas** + [[Tomato]] + [[Corn]] | ![](https://i.imgur.com/J8GB8CK.png) |
 
 ### Trading
 Novice-level Farmer villagers have a chance to sell 4 peas for 1 emerald. They are currently the only way to obtain peas.
