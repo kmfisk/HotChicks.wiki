@@ -1,6 +1,6 @@
 | **Grapes** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227107896-42efc571-1f0f-452f-8150-a1e0f30657ff.gif" height="200px"> |
 
 Grapes are a [[crop|crops]] added by Click For Hot Chicks. 
 
