@@ -31,7 +31,7 @@ Peppers can be used in cooking several [[food|foods]] items.
 | [[Beef chili\|foods#Beef chili]] | 2x Raw Beef + [[Garlic]] + **Peppers** + [[Tomato]] | ![](https://i.imgur.com/GVE2Oyi.png) |
 | [[Braised rabbit\|foods#braised rabbit]] | Water Bucket + Raw Rabbit + Carrot + [[Mushroom]] + **Peppers** + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/nIjyftg.png) |
 | [[Garden salad\|foods#Garden salad]] | Bowl + [[Lettuce]] + [[Corn]] + [[Tomato]] + **Peppers** | ![](https://i.imgur.com/nUdpZLo.png) |
-| [[Glazed pork chop\|foods#Glazed pork chop]] | Raw pork + Honey + [[Peach]] + [[Potato]] + **Peppers** | ![](https://i.imgur.com/nUdpZLo.png) |
+| [[Glazed pork chop\|foods#Glazed pork chop]] | Raw pork + Honey + [[Peach]] + Potato + **Peppers** | ![](https://i.imgur.com/nUdpZLo.png) |
 | [[Gumbo\|foods#gumbo]] | Cooked chicken + Cooked Pork + [[Garlic]] + **Peppers** + [[Okra]] + [[Rice]] | ![](https://i.imgur.com/4HgmTzJ.png) |
 | [[Kimchi\|foods#kimchi]] | 2x [[Cabbage]] + **Peppers** + [[Garlic]] | ![](https://i.imgur.com/XSIIKJ6.png) |
 | [[Lettuce wraps\|foods#lettuce wraps]] | Cooked meat + [[Mushroom]] + Carrot + **Peppers** + 2x [[Lettuce]] | ![](https://i.imgur.com/Rsjoenp.png) |
