@@ -30,6 +30,7 @@ Kiwis can be used in cooking several [[food|foods]] items.
 | [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Kiwi**) | ![](https://i.imgur.com/ND7Ibqr.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Kiwi** | ![](https://i.imgur.com/DQp344Q.png) |
 | [[Pavlova\|foods#pavlova]] | 2x Egg + [[Strawberry]] + **Kiwi** + Sugar + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/FXcJH98.png) |
+| [[Smoothie\|foods#smoothie]] | Any 4 fruit (including **Kiwi**) + Sugar + Snowball | ![]() |
 | [[Tropical protein shake\|foods#tropical protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Banana]] + [[Mango]] + **Kiwi** | ![](https://i.imgur.com/lJxrfl8.png) |
 
 ### Trading
