@@ -1,6 +1,6 @@
 | **Oats** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227102008-b4342991-b42b-477c-b3a1-9c293e622a56.gif" height="200px"> |
 
 Oats are a [[crop|crops]] added by Click For Hot Chicks. 
 
