@@ -1,6 +1,6 @@
 | **Banana** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227114924-e4249f9f-0b6c-4cb9-8b43-70910027fafa.gif" height="600px"> |
 
 Bananas are a [[crop|crops]] added by Click For Hot Chicks. 
 
