@@ -26,10 +26,10 @@ Tomatoes can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Shakshuka\|foods#Shakshuka]] | 2x Egg + **Tomato** + Pepper + Garlic | ![]() |
-| [[Garden salad\|foods#Garden salad]] | Bowl + Lettuce + Corn + **Tomato** + Peppers | ![]() |
-| [[Beef chili\|foods#Beef chili]] | 2x Raw Beef + Garlic + Pepper + **Tomato** | ![]() |
-| [[Veggie soup\|foods#Veggie soup]] | Carrot + Potato + Garlic + Peas + **Tomato** + Corn | ![]() |
+| [[Shakshuka\|foods#Shakshuka]] | 2x Egg + **Tomato** + Pepper + Garlic | ![](https://i.imgur.com/5TFgdbQ.png) |
+| [[Garden salad\|foods#Garden salad]] | Bowl + Lettuce + Corn + **Tomato** + Peppers | ![](https://i.imgur.com/nUdpZLo.png) |
+| [[Beef chili\|foods#Beef chili]] | 2x Raw Beef + Garlic + Pepper + **Tomato** | ![](https://i.imgur.com/GVE2Oyi.png) |
+| [[Veggie soup\|foods#Veggie soup]] | Carrot + Potato + Garlic + Peas + **Tomato** + Corn | ![](https://i.imgur.com/J8GB8CK.png) |
 
 ### Trading
 Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 16 Tomatoes for an emerald.
