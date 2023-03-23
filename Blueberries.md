@@ -30,7 +30,7 @@ Blueberries can be used in cooking several [[food|foods]] items.
 | [[Farmer's breakfast\|foods#farmer's breakfast]] | Raw Porkchop + 2x Egg + Bread + **Blueberries** | ![](https://i.imgur.com/MmEtc8B.png) |
 | [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Blueberries**) | ![](https://i.imgur.com/ND7Ibqr.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy]] + [[Oats]] + **Blueberries** | ![](https://i.imgur.com/DQp344Q.png) |
-| [[Smoothie\|foods#smoothie]] | Any 4 fruit (including **Strawberries**) + Snowball | ![]() |
+| [[Smoothie\|foods#smoothie]] | Any 4 fruit (including **Blueberries**) + Sugar + Snowball | ![]() |
 | [[Superfood protein shake\|foods#superfood protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + **Blueberries** + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/Z9gMEpg.png) |
 
 ### Trading
