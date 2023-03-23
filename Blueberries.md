@@ -33,4 +33,4 @@ Blueberries can be used in cooking several [[food|foods]] items.
 | [[Superfood protein shake\|foods#superfood protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + **Blueberries** + [[Kale]] + [[Oats]] | ![](https://i.imgur.com/Z9gMEpg.png) |
 
 ### Trading
-Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 16 Tomatoes for an emerald.
+Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 20 blueberries for an emerald.
