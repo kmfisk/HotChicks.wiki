@@ -1,6 +1,6 @@
 | **Cotton** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227096146-e3422a61-e8ac-48bc-8d28-70388c634728.gif" height="200px"> |
 
 Cotton is considered a [[crop|crops]] added by Click For Hot Chicks. 
 
