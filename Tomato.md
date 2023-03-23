@@ -12,7 +12,7 @@ As a [[trellis crop|crops#trellis crop]], tomatoes are immune to animal damage.
 
 ## Obtaining
 
-Wild tomato plants have a chance to generate in plains biomes (biome dictionary type: plains, excluding hot, cold).
+Wild tomato plants have a chance to generate in plains biomes (biome dictionary type: plains, excluding hot, cold). While tomatoes are a trellis crop, wild tomatoes spawn as a small bush with small, red fruit in open, sunny areas.
 
 ## Usage
 Eating a tomato restores 2 hunger and 0.2 hunger saturation.
