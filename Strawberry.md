@@ -31,7 +31,7 @@ Strawberries can be used in cooking several [[food|foods]] items.
 | [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Strawberries**) | ![](https://i.imgur.com/ND7Ibqr.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy]] + [[Oats]] + **Strawberries** | ![](https://i.imgur.com/DQp344Q.png) |
 | [[Pavlova\|foods#pavlova]] | 2x Egg + **Strawberry** + [[Kiwi]] + Sugar + [[Bottled Milk\|dairy#bottled milk]] | ![](https://i.imgur.com/FXcJH98.png) |
-| [[Smoothie\|foods#smoothie]] | Any 4 fruit (including **Strawberries**) + Snowball | ![]() |
+| [[Smoothie\|foods#smoothie]] | Any 3 fruit (including **Strawberries**) + Sugar + Snowball | ![]() |
 
 ### Trading
 Novice-level Farmer villagers have a 40% (2⁄5)‌ chance to buy 20 blueberries for an emerald.
