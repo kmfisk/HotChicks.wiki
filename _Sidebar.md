@@ -8,6 +8,7 @@ wip bear with me boys
  - [[Rabbits|rabbit]]
 
 # **[[Crops]]**
+ - [[Bush crops|crops#bush-crops]]
  - [[Crops]]
  - [[Citrus trees|fruit trees#citrus trees]]
  - [[Fruit trees|fruit trees]]
