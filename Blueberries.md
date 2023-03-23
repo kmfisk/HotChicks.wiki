@@ -1,6 +1,6 @@
 | **Blueberries** |
 | --- |
-| <img src="https://user-images.githubusercontent.com/36017380/227090995-8e57b580-2f67-4189-a3d3-e7dc16a31503.gif" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227093475-451fc5c8-145c-48d0-b2da-304edab11f1c.gif" height="200px"> |
 
 Blueberries are a [[crop|crops]] added by Click For Hot Chicks. 
 
