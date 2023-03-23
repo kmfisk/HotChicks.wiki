@@ -1,6 +1,6 @@
 | **Tomato** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227105712-cab990bd-e29f-40d1-a4df-af2878e941bd.gif" height="200px"> |
 
 Tomatoes are a [[crop|crops]] added by Click For Hot Chicks. 
 
