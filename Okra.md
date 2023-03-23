@@ -1,6 +1,6 @@
 | **Okra** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227094449-347cff9b-5632-45e3-9bc8-287c20298c0b.gif" height="200px"> |
 
 Okra is a [[crop|crops]] added by Click For Hot Chicks. 
 
