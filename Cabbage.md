@@ -1,6 +1,6 @@
 | **Cabbage** |
 | --- |
-| <img src="https://user-images.githubusercontent.com/36017380/221632998-d86992b3-4a5c-466b-a3be-f29e8fc86eac.gif" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227101490-a8e8790b-5f79-4041-a077-d19c9f54e169.gif" height="200px"> |
 
 Cabbage is a [[crop|crops]] added by Click For Hot Chicks. 
 
