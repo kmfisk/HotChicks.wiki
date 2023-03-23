@@ -1,6 +1,6 @@
 | **Garlic** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227098501-7cdf3f92-3c52-4c2b-969a-a3dcecc6161f.gif" height="200px"> |
 
 Garlic is a [[crop|crops]] added by Click For Hot Chicks. 
 
