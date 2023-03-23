@@ -1,6 +1,6 @@
 | **Lettuce** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227101553-beda4935-a499-428e-9f66-ed0ad7e61e5c.gif" height="200px"> |
 
 Lettuce is a [[crop|crops]] added by Click For Hot Chicks. 
 
