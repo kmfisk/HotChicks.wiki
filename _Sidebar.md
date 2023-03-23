@@ -9,7 +9,6 @@ wip bear with me boys
 
 # **[[Crops]]**
  - [[Bush crops|crops#bush-crops]]
- - [[Crops]]
  - [[Citrus trees|fruit trees#citrus trees]]
  - [[Fruit trees|fruit trees]]
  - [[Trellis crops|crops#trellis crops]]
@@ -29,6 +28,5 @@ wip bear with me boys
 # **[[Foods]]**
  - [[Crops]]
  - [[Dairy]]
- - [[Foods]]
  - [[Meat|livestock products#meat]]
  - [[Tree fruit|fruit trees]]
