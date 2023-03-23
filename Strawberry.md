@@ -1,6 +1,6 @@
 | **Strawberry** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227092902-7bf86533-7797-4fc6-9967-78f70175b3bf.gif" height="200px"> |
 
 Strawberries are a [[crop|crops]] added by Click For Hot Chicks. 
 
