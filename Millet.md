@@ -1,6 +1,6 @@
 | **Millet** |
 | --- |
-| <img src="" height="200px"> |
+| <img src="https://user-images.githubusercontent.com/36017380/227111654-37ff802a-22ca-4235-bb9b-54a355c01ae6.gif" height="600px"> |
 
 Millet is a [[crop|crops]] added by Click For Hot Chicks. 
 
