@@ -34,6 +34,8 @@ Cabbage can be used in cooking several [[food|foods]] items.
 | [[Kimchi\|foods#kimchi]] | 2x [[Cabbage]] + [[Peppers]] + **Garlic** | ![](https://i.imgur.com/XSIIKJ6.png) |
 | [[Pickles\|foods#pickles]] | 2x [[Cucumber]] + Seeds + **Garlic** | ![](https://i.imgur.com/2j9OM0k.png) |
 | [[Short rib BBQ\|foods#short rib bbq]] | Raw Beef + Honey + [[Apple\|red apple]] + [[Peppers]] + **Garlic** + [[Rice]] | ![](https://i.imgur.com/iPdd6pP.png) |
+| [[Split pea soup\|foods#Split pea soup]] | Carrot + [[Peas]] + **Garlic** + Cooked Pork | ![](https://i.imgur.com/47lUqrp.png) |
+| [[Veggie soup\|foods#Veggie soup]] | Carrot + Potato + [[Garlic]] + [[Peas]] + [[Tomato]] + [[Corn]] | ![](https://i.imgur.com/J8GB8CK.png) |
 
 ### Trading
 Novice-level Farmer villagers have a chance to sell 4 garlic for 1 emerald.
