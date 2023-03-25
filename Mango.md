@@ -29,3 +29,4 @@ Mangoes can be used in cooking several [[food|foods]] items.
 | [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Mango** | ![](https://i.imgur.com/DQp344Q.png) |
 | [[Peach mango protein shake\|foods#peach mango protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + [[Peach]] + **Mango** | ![](https://i.imgur.com/OFm5iR7.png) |
 | [[Smoothie\|foods#smoothie]] | Any 4 fruit (including **Mango**) + Sugar + Snowball | ![]() |
+| [[Tropical protein shake\|foods#tropical protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Banana]] + **Mango** + [[Kiwi]] | ![](https://i.imgur.com/lJxrfl8.png) |
