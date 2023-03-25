@@ -99,7 +99,7 @@ American chinchillas come in two colors: silver and gray.
 
 Amchin rabbits are optimized for fur production, with decent carcass quality and growth rate and excellent fur quality. However, they have a low litter size. Their thick fur means they are a cold-weather rabbit, and struggle in biomes that are too hot or cold.
 
-The average stats of American chinchillas (and the ones guaranteed for first-generation rabbits) are:
+The average stats of American chinchillas are:
 * [[Carcass quality|rabbit#carcass quality]]: 2
 * [[Hide quality|rabbit#carcass quality]]: 1
 * [[Growth rate|rabbit#growth rate]]: 2
@@ -118,7 +118,7 @@ California white rabbits come in a unique "Himalayan" color, with red eyes and b
 
 California rabbits have average stats across the board, with slightly below average [[hide quality|rabbit#hide quality]]. They are, however, a hot-climate breed with a high heat tolerance, and are the only rabbit breed with that trait. With crossbreeding, they are a great choice for players living in hot biomes.
 
-The average stats of California rabbits (and the ones guaranteed for first-generation rabbits) are:
+The average stats of California rabbits are:
 * [[Carcass quality|rabbit#carcass quality]]: 2
 * [[Hide quality|rabbit#carcass quality]]: 1
 * [[Growth rate|rabbit#growth rate]]: 2
@@ -137,7 +137,7 @@ As a pet breed, Dutch rabbits have been bred in a variety of ornamental colors, 
 
 Dutch rabbits are first and foremost a companion and show animal, and have poor production stats. However, they have the highest possible litter size of all domestic breeds, and are useful for crossbreeding to introduce better genetics. They are a warm-climate rabbit, and are theoretically adaptable.
 
-The average stats for Dutch rabbits (and the ones guaranteed for first-generation rabbits) are:
+The average stats for Dutch rabbits are:
 * [[Carcass quality|rabbit#carcass quality]]: 1
 * [[Hide quality|rabbit#carcass quality]]: 1
 * [[Growth rate|rabbit#growth rate]]: 1
@@ -156,7 +156,7 @@ Flemish giants come in 5 colors: black, blue, steel gray, brown and white.
 
 While they have a high carcass quality (due to their gigantic size), Flemish rabbits have incredibly poor stats otherwise. They are the slowest growing rabbit breed, with negligible hide quality and a meager 1 litter size. They are best kept as pets or for crossbreeding. Flemish rabbits are also a cold-weather breed and struggle in warm biomes.
 
-The average stats for Flemish rabbits (and the ones guaranteed for first-generation rabbits) are:
+The average stats for Flemish rabbits are:
 * [[Carcass quality|rabbit#carcass quality]]: 4
 * [[Hide quality|rabbit#carcass quality]]: 1
 * [[Growth rate|rabbit#growth rate]]: 0
@@ -175,7 +175,7 @@ While known for their red-eyed white albino color, New Zealand rabbits come in t
 
 New Zealands have above-average stats in all production aspects, except for a poor litter size. They are great meat producers, fur bearers and fast growers, but may need outside genetics to reach their full potential. Players in extremely hot or cold biomes may want to choose another breed: New Zealands are warm-weather rabbits and struggle outside of temperate climates.
 
-The average stats New Zealands (and the ones guaranteed for first-generation rabbits) are:
+The average stats New Zealands are:
 * [[Carcass quality|rabbit#carcass quality]]: 3
 * [[Hide quality|rabbit#carcass quality]]: 3
 * [[Growth rate|rabbit#growth rate]]: 3
@@ -194,7 +194,7 @@ Rex rabbits come in 9 colors: black, black otter, red, red otter, chocolate, cho
 
 Rex rabbits have the highest average hide quality, with average or below average stats otherwise. They are slow growers, and need time for their unique fur to be thick and strong enough to be valuable. Prospective players should also remember that rexes are a cold-climate only breed, and will be functionally useless if kept outside of their comfort zone.
 
-The average stats for rexes (and the ones guaranteed for first-generation rabbits) are:
+The average stats for rexes are:
 * [[Carcass quality|rabbit#carcass quality]]: 2
 * [[Hide quality|rabbit#carcass quality]]: 4
 * [[Growth rate|rabbit#growth rate]]: 1
