@@ -32,7 +32,7 @@ Cows, including aurochs, are bred with wheat. Bulls have a breeding cooldown of 
 
 When breeding, the parents' stats are averaged. There is a 20% chance that a stat will change in an offspring animal. 80% of this time, a stat will increase by 1, except tameness, which can increase by 1-10%. 20% of the time, a stat will decrease by 1, with tameness dropping by 1-5. 
 
-Cows will immediately spawn a single baby calf on being bred.
+Cows will spawn a single baby calf after roughly 1 in-game day.
 
 Breeding cows is vital to producing [[milk|livestock products#milk]], as they can only be milked after calving.
 
