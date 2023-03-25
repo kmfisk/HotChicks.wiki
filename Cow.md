@@ -1,6 +1,6 @@
 **Cows** are a livestock mob added by Click For Hot Chicks.
 
-Chickens are a potential source of [[beef|livestock products#beef]], [[milk|livestock products#milk]], [[leather|livestock products#cowhide]] and [[gelatin|livestock products#gelatin]].
+Cows are a potential source of [[beef|livestock products#beef]], [[milk|livestock products#milk]], [[leather|livestock products#cowhide]] and [[gelatin|livestock products#gelatin]].
 
 ## Spawning
 
