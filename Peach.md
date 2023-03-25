@@ -28,4 +28,5 @@ Peaches can be used in cooking several [[food|foods]] items.
 | [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Peaches**) | ![](https://i.imgur.com/ND7Ibqr.png) |
 | [[Glazed pork chop\|foods#Glazed pork chop]] | Raw pork + Honey + **Peach** + Potato + [[Peppers]] | ![](https://i.imgur.com/nUdpZLo.png) |
 | [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Peach** | ![](https://i.imgur.com/DQp344Q.png) |
+| [[Peach mango protein shake\|foods#peach mango protein shake]] | 3x Egg + 3x [[Bottled Milk\|dairy#bottled milk]] + [[Lemon]] + **Peach** + [[Mango]] | ![](https://i.imgur.com/OFm5iR7.png) |
 | [[Smoothie\|foods#smoothie]] | Any 4 fruit (including **Peach**) + Sugar + Snowball | ![]() |
