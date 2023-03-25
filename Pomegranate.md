@@ -20,7 +20,7 @@ Placing a pomegranate into a composter has a 65% chance of raising the compost l
 Pomegranates, like most other [crops](https://github.com/kmfisk/HotChicks/wiki/Crops), can be used to breed villagers.
 
 ### Crafting ingredient
-Mangoes can be used in cooking several [[food|foods]] items. 
+Figs can be used in cooking several [[food|foods]] items. 
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
