@@ -103,7 +103,7 @@ Ameraucanas come in 9 colors: black, blue, lavender, light brown, brown, wheaten
 
 With average carcass quality, a low growth rate and low egg speed, ameraucanas are primarily an egg-laying breed. Currently, ameraucanas are the only chicken breed in Click For Hot Chicks that lays blue [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
 
-The average stats of ameraucana chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of ameraucana chickens are:
 * [[Egg color|chicken#egg color]]: Blue
 * [[Carcass quality|chicken#carcass quality]]: 2
 * [[Growth rate|chicken#growth rate]]: 1
@@ -122,7 +122,7 @@ Barred rocks come in one black and white "barred" color.
 
 With solid all-around stats, barred rocks are a great all-purpose chicken that can be used for eggs and meat alike. They thrive in cold weather, and they receive stat debuffs and do not drop items when kept in too-hot climates.
 
-The average stats of barred rock chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of barred rock chickens are:
 * [[Egg color|chicken#egg color]]: White
 * [[Carcass quality|chicken#carcass quality]]: 3
 * [[Growth rate|chicken#growth rate]]: 3
@@ -141,7 +141,7 @@ Barred rocks come in one white color.
 
 Leghorns are all-or-nothing egg layers, with poor stats otherwise. They grow slowly and have a poor carcass quality, and are the best choice only for players who need lots of eggs and fast. Leghorns are a hot-weather breed, and lay eggs slower and do not drop items if they are kept in a too-cold biome.
 
-The average stats of leghorn chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of leghorn chickens are:
 * [[Egg color|chicken#egg color]]: White
 * [[Carcass quality|chicken#carcass quality]]: 1
 * [[Growth rate|chicken#growth rate]]: 1
@@ -160,7 +160,7 @@ Marans come in four colors: black copper, black birchen, cuckoo and golden cucko
 
 Marans are primarily an egg layer with higher-than-average carcass yield, and can be a good multi-purpose bird. While they have only a moderate egg speed, they are the only source of [[chocolate eggs|livestock products#egg]] and chocolate egg genetics in the mod.
 
-The average stats of marans chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of marans chickens are:
 * [[Egg color|chicken#egg color]]: Chocolate
 * [[Carcass quality|chicken#carcass quality]]: 3
 * [[Growth rate|chicken#growth rate]]: 1
@@ -179,7 +179,7 @@ Olive eggers share the same textures as ameraucana chickens, and come in 9 color
 
 Functionally identical to ameraucanas, olive eggers are decent novelty egg layers with good temperature tolerance. Currently, olive egger are the only chicken breed in Click For Hot Chicks that lays green [[eggs|livestock products#egg]]. They adapt well to most biomes, but suffer stat debuffs if they get too hot or cold.
 
-The average stats of olive egger chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of olive egger chickens are:
 * [[Egg color|chicken#egg color]]: Green
 * [[Carcass quality|chicken#carcass quality]]: 2
 * [[Growth rate|chicken#growth rate]]: 1
@@ -198,7 +198,7 @@ Orpingtons come in 4 colors: black, blue, buff and white.
 
 With a fantastic carcass quality and growth rate, the average orpington is the best choice for meat production. However, their egg speed is serviceable, and they can effectively serve a dual purpose, especially with crossbreeding. Orpingtons are a cold-weather breed, and see significant stat debuffs and a loss of drops if they get too hot.
 
-The average stats of orpington chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of orpington chickens are:
 * [[Egg color|chicken#egg color]]: Brown
 * [[Carcass quality|chicken#carcass quality]]: 3
 * [[Growth rate|chicken#growth rate]]: 3
@@ -217,7 +217,7 @@ Rhode island reds come in 3 colors: light red, red and deep red.
 
 Rhode island reds have solid average stats, and are a great dual-purpose chicken for [[eggs|livestock products#eggs]] and [[meat|livestock products#chicken]] alike. They have an average growth rate and egg rate with above-average carcass quality. Rhode islands are a warm-weather breed with good tolerance, but see a drop in productivity if they get too hot or cold.
 
-The average stats of rhode island chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of Rhode island chicken are:
 * [[Egg color|chicken#egg color]]: Brown
 * [[Carcass quality|chicken#carcass quality]]: 3
 * [[Growth rate|chicken#growth rate]]: 2
@@ -236,7 +236,7 @@ Silkie chickens come in 3 colors: black, blue, partridge, buff and white.
 
 Silkies have poor stats other than an above-average [[meat|livestock products#chicken]] [[carcass quality|chicken#carcass quality]]. This is in reference to folkloric health benefits from their highly-pigmented meat and bones. They are not a serious production breed, and make better pets for a casual farmer whose needs are already met. Their middling stats are also dropped by temperature extremes: they are a cold-weather chicken and struggle in hot biomes.
 
-The average stats of silkie chickens (and the ones guaranteed for first-generation birds) are:
+The average stats of silkie chickens are:
 * [[Egg color|chicken#egg color]]: White
 * [[Carcass quality|chicken#carcass quality]]: 3
 * [[Growth rate|chicken#growth rate]]: 1
