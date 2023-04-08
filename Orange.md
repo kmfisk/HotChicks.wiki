@@ -32,6 +32,6 @@ Oranges can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Citrus cooler\|foods#citrus cooler]] | Any 3 fruit (including **Mandarin**) + Sugar + Snowball | ![]() |
+| [[Citrus cooler\|foods#citrus cooler]] | Any 3 citrus fruit (including **Orange**) + Sugar + Snowball | ![]() |
 | [[Creamsicle protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + **Orange** + [[Grapefruit]] + [[Mandarin]] | ![](https://i.imgur.com/U0f6Bga.png) |
-| [[Farmer's breakfast\|foods#farmers breakfast]] | Raw Porkchop + 2x Egg + Bread + **Mandarin** | ![](https://i.imgur.com/MmEtc8B.png) |
+| [[Farmer's breakfast\|foods#farmers breakfast]] | Raw Porkchop + 2x Egg + Bread + **Orange** | ![](https://i.imgur.com/MmEtc8B.png) |
