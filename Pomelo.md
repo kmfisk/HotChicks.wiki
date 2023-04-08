@@ -28,7 +28,7 @@ Pomelos are a wild ancestor [[citrus fruit|fruit trees#citrus]]. Their seeds can
 | [[Orange seed\|orange]] | [[Citron]] seed + **Pomelo** seed | ![](https://i.imgur.com/r7s6B4K.png) |
 
 ### Crafting ingredient
-Citron can be used in cooking several [[food|foods]] items. 
+Pomelo can be used in cooking several [[food|foods]] items. 
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
