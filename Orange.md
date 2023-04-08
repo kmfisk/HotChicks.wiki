@@ -4,7 +4,7 @@
 
 Oranges are a [[citrus tree fruit|fruit trees#citrus]] added by Click For Hot Chicks. 
 
-When grown, an orange tree will generate with some "normal" leaves, as well as fruit leaves, which actually grow fruit. Fruiting leaves can be right-clicked to harvest 1-2 pomelo items from them, which reverts the leaves back to stage 0.
+When grown, an orange tree will generate with some "normal" leaves, as well as fruit leaves, which actually grow fruit. Fruiting leaves can be right-clicked to harvest 1-2 orange items from them, which reverts the leaves back to stage 0.
 
 Fruiting orange leaves can be harvested with shears, and used to build custom trees or grafts.
 
