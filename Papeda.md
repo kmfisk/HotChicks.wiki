@@ -1,0 +1,38 @@
+| **Papeda** |
+| --- |
+| <img src="" height="200px"> |
+
+Papeda are a [[citrus tree fruit|fruit trees#citrus]] added by Click For Hot Chicks. 
+
+When grown, a papeda tree will generate with some "normal" leaves, as well as fruit leaves, which actually grow fruit. Fruiting leaves can be right-clicked to harvest 1-2 papeda items from them, which reverts the leaves back to stage 0.
+
+Fruiting papeda leaves can be harvested with shears, and used to build custom trees or grafts.
+
+## Obtaining
+
+Papeda trees occasionally generate naturally in jungle biomes (biome dictionary type: jungle). They are average-to-large sized trees, and generate in a similar way to vanilla "big" oak trees.
+
+## Usage
+
+Eating a papeda restores 2 hunger and 0.1 hunger saturation.
+
+Placing a papeda into a composter has a 65% chance of raising the compost level by 1.
+
+Papeda, like most other [crops](https://github.com/kmfisk/HotChicks/wiki/Crops), can be used to breed villagers.
+
+Papeda are a wild ancestor [[citrus fruit|fruit trees#citrus]]. Their seeds can be used in crafting several domestic hybrid trees. To craft hybrid citrus fruit, combine two types of citrus seed in the crafting bench.
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| [[Lime seed\|lime]] | [[Citron]] seed + **Papeda** seed | ![](https://i.imgur.com/tTXPCT7.png) |
+| [[Yuzu seed\|yuzu]] | [[Mandarin]] seed + **Papeda** seed | ![](https://i.imgur.com/VWaKL7M.png) |
+
+### Crafting ingredient
+Papeda can be used in cooking several [[food|foods]] items. 
+
+| Name | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| [[Citrus cooler\|foods#citrus cooler]] | Any 3 fruit (including **Papeda**) + Sugar + Snowball | ![]() |
+| [[Farmer's breakfast\|foods#farmers breakfast]] | Raw Porkchop + 2x Egg + Bread + **Papeda** | ![](https://i.imgur.com/MmEtc8B.png) |
+| [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Papeda**) | ![](https://i.imgur.com/ND7Ibqr.png) |
+| [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Papeda** | ![](https://i.imgur.com/DQp344Q.png) |
