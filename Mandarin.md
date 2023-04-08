@@ -27,7 +27,7 @@ Mandarins are a wild ancestor [[citrus fruit|fruit trees#citrus]]. Their seeds c
 | [[Yuzu seed\|yuzu]] | **Mandarin** seed + [[Papeda]] seed | ![](https://i.imgur.com/VWaKL7M.png) |
 
 ### Crafting ingredient
-Pomelo can be used in cooking several [[food|foods]] items. 
+Mandarins can be used in cooking several [[food|foods]] items. 
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
