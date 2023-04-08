@@ -32,5 +32,5 @@ Pomelo can be used in cooking several [[food|foods]] items.
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Citrus cooler\|foods#citrus cooler]] | Any 3 fruit (including **Pomelo**) + Sugar + Snowball | ![]() |
+| [[Citrus cooler\|foods#citrus cooler]] | Any 3 citrus fruit (including **Pomelo**) + Sugar + Snowball | ![]() |
 | [[Farmer's breakfast\|foods#farmers breakfast]] | Raw Porkchop + 2x Egg + Bread + **Pomelo** | ![](https://i.imgur.com/MmEtc8B.png) |
