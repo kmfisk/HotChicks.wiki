@@ -35,5 +35,3 @@ Mandarins can be used in cooking several [[food|foods]] items.
 | [[Citrus cooler\|foods#citrus cooler]] | Any 3 fruit (including **Mandarin**) + Sugar + Snowball | ![]() |
 | [[Creamsicle protein shake\|foods#creamsicle protein shake]] | 3x Egg + 3x **Bottled Milk** + [[Orange]] + [[Grapefruit]] + **Mandarin** | ![](https://i.imgur.com/U0f6Bga.png) |
 | [[Farmer's breakfast\|foods#farmers breakfast]] | Raw Porkchop + 2x Egg + Bread + **Mandarin** | ![](https://i.imgur.com/MmEtc8B.png) |
-| [[Fruit bowl\|foods#fruit bowl]] | Any 4 fruit (including **Mandarin**) | ![](https://i.imgur.com/ND7Ibqr.png) |
-| [[Oatmeal\|foods#oatmeal]] | Bowl + [[Bottled Milk\|dairy#bottled milk]] + [[Oats]] + **Mandarin** | ![](https://i.imgur.com/DQp344Q.png) |
