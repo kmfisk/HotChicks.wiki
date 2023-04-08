@@ -17,9 +17,9 @@ Citrons are a wild ancestor [[citrus fruit|fruit trees#citrus]]. Their seeds can
 
 | Name | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| [[Lemon seed|lemon]] | **Citron** seed + [[orange]] seed | ![](https://i.imgur.com/gFrISVW.png) |
-| [[Lime seed|lime]] | **Citron** seed + [[papeda]] seed | ![](https://i.imgur.com/tTXPCT7.png) |
-| [[Orange seed|orange]] | **Citron** seed + [[pomelo]] seed | ![](https://i.imgur.com/r7s6B4K.png) |
+| [[Lemon seed\|lemon]] | **Citron** seed + [[orange]] seed | ![](https://i.imgur.com/gFrISVW.png) |
+| [[Lime seed\|lime]] | **Citron** seed + [[papeda]] seed | ![](https://i.imgur.com/tTXPCT7.png) |
+| [[Orange seed\|orange]] | **Citron** seed + [[pomelo]] seed | ![](https://i.imgur.com/r7s6B4K.png) |
 
 ### Crafting ingredient
 Citron can be used in cooking several [[food|foods]] items. 
