@@ -13,6 +13,13 @@ Fruiting citron leaves can be harvested with shears, and used to build custom tr
 Citron trees occasionally generate naturally in savanna biomes (biome dictionary type: savanna). They are small, compact trees with spreading foliage.
 
 ## Usage
+
+Eating a citron restores 2 hunger and 0.1 hunger saturation.
+
+Placing a citron into a composter has a 65% chance of raising the compost level by 1.
+
+Citron, like most other [crops](https://github.com/kmfisk/HotChicks/wiki/Crops), can be used to breed villagers.
+
 Citrons are a wild ancestor [[citrus fruit|fruit trees#citrus]]. Their seeds can be used in crafting several domestic hybrid trees. To craft hybrid citrus fruit, combine two types of citrus seed in the crafting bench.
 
 | Name | Ingredients | Crafting Recipe |
