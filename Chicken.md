@@ -15,7 +15,7 @@ Junglefowl can be lured with chicken feed items, and bred with [[corn]]. Unless 
 
 ## Care
 
-Chickens need to consume 1 food point every 12000 ticks (half of a minecraft day), and 1 water point every 8000. They have a max hunger of 6 points (3 shanks). Chickens are able to eat all seeds, wheat, [[oats]], [[corn]] and [[peas]]. 
+Chickens need to consume 1 food point every 12000 ticks (half of a minecraft day), and 1 water point every 8000. They have a max hunger of 6 points (3 shanks). Chickens are able to eat all seeds, [[millet]], [[oats]], [[corn]] and [[peas]]. 
 
 If not well-cared for, chickens will display black smoke particles. If neglected, hens will flee from the player, and roosters will charge at them. Roosters will also retaliate against the player if hit. If attacked by a chicken, players will take 2 points (1 heart) of damage.
 
