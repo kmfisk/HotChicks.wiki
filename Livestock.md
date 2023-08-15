@@ -13,7 +13,7 @@ Adults have a 0.1% chance to attempt to eat/drink if they are hungry/thirsty, ba
 
 * Chickens have max hunger and thirst of 6, and will eat: all seeds, wheat, [[oats]], [[corn]], and [[peas]].
 * Rabbits have a max hunger and thirst of 6, and will eat: wheat, [[corn]], [[oats]], [[kale]] and [[lettuce]].
-* Cows have a max hunger and thirst of 16, and will eat: wheat, [[oats]], [[corn]], [[seeds]], [[lettuce]], and saplings.
+* Cows have a max hunger and thirst of 16, and will eat: wheat, [[oats]], [[corn]], seeds, [[lettuce]], and saplings.
 
 Animals will currently only drink from water-filled [[troughs|trough]] and [[water bottles|water bottle]].
 
